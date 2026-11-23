@@ -467,14 +467,20 @@
     "tv": "NASDAQ:AMGN",
     "sector": "Health Technology",
     "strategy": "BanksSwing",
-    "status": "open",
+    "status": "closed",
     "signalT": 1791777600,
     "entryT": 1791777600,
     "entryPx": 432.49,
     "stop": 396.01,
     "target": 541.9299,
     "riskPct": 8.4,
-    "theme": null
+    "theme": null,
+    "exitT": 1794805200,
+    "exitPx": 435.4222,
+    "exitReason": "cierre < EMA8 (trailing)",
+    "retPct": 0.68,
+    "r": 0.08,
+    "weeksHeld": 4
   },
   {
     "id": "BK:ICE:1791777600",
@@ -702,6 +708,21 @@
     "stop": 153.9,
     "target": 189.35,
     "riskPct": 13.8,
+    "theme": null
+  },
+  {
+    "id": "BK:OKTA:1794805200",
+    "ticker": "OKTA",
+    "tv": "NASDAQ:OKTA",
+    "sector": "Technology Services",
+    "strategy": "BanksSwing",
+    "status": "open",
+    "signalT": 1794805200,
+    "entryT": 1794805200,
+    "entryPx": 191.46,
+    "stop": 166.5,
+    "target": 266.34,
+    "riskPct": 13,
     "theme": null
   }
 ]
