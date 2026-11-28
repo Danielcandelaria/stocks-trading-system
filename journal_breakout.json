@@ -233,15 +233,16 @@
     "tv": "NYSE:TSN",
     "sector": "Consumer Non-Durables",
     "strategy": "BreakoutRetest",
-    "status": "pending",
+    "status": "open",
     "signalT": 1794805200,
     "level": 61.62,
-    "entryPx": 61.62,
+    "entryPx": 62.8524,
     "stop": 56.6904,
-    "tp": 71.4792,
+    "tp": 75.1764,
     "breakClose": 65.12,
-    "riskPct": 8,
+    "riskPct": 9.8,
     "theme": null,
-    "themeStrength": null
+    "themeStrength": null,
+    "entryT": 1795444200
   }
 ]
