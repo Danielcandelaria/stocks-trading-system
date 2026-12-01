@@ -635,14 +635,20 @@
     "tv": "NYSE:MDT",
     "sector": "Health Technology",
     "strategy": "BanksSwing",
-    "status": "open",
+    "status": "closed",
     "signalT": 1793595600,
     "entryT": 1793595600,
     "entryPx": 101.8,
     "stop": 93.04,
     "target": 105.5,
     "riskPct": 8.6,
-    "theme": null
+    "theme": null,
+    "exitT": 1795410000,
+    "exitPx": 95.3623,
+    "exitReason": "cierre < EMA8 (trailing)",
+    "retPct": -6.32,
+    "r": -0.73,
+    "weeksHeld": 2
   },
   {
     "id": "BK:ICE:1793595600",
@@ -723,6 +729,21 @@
     "stop": 166.5,
     "target": 266.34,
     "riskPct": 13,
+    "theme": null
+  },
+  {
+    "id": "BK:MMM:1795410000",
+    "ticker": "MMM",
+    "tv": "NYSE:MMM",
+    "sector": "Producer Manufacturing",
+    "strategy": "BanksSwing",
+    "status": "open",
+    "signalT": 1795410000,
+    "entryT": 1795410000,
+    "entryPx": 191.23,
+    "stop": 177.07,
+    "target": 233.71,
+    "riskPct": 7.4,
     "theme": null
   }
 ]
