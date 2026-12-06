@@ -1953,5 +1953,19 @@
     "stop": 40.438,
     "riskPct": 18,
     "setupLow": 43.11
+  },
+  {
+    "id": "W:NBIS:1796014800",
+    "ticker": "NBIS",
+    "tv": "NASDAQ:NBIS",
+    "sector": "Technology Services",
+    "strategy": "WeeklySwing",
+    "status": "open",
+    "signalT": 1796014800,
+    "entryT": 1796014800,
+    "entryPx": 101.7008,
+    "stop": 83.3947,
+    "riskPct": 18,
+    "setupLow": 75.6
   }
 ]
