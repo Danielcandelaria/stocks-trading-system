@@ -677,14 +677,20 @@
     "tv": "NYSE:AJG",
     "sector": "Finance",
     "strategy": "BanksSwing",
-    "status": "open",
+    "status": "closed",
     "signalT": 1793595600,
     "entryT": 1793595600,
     "entryPx": 281.61,
     "stop": 255.75,
     "target": 307.38,
     "riskPct": 9.2,
-    "theme": null
+    "theme": null,
+    "exitT": 1796619600,
+    "exitPx": 276.1019,
+    "exitReason": "cierre < EMA8 (trailing)",
+    "retPct": -1.96,
+    "r": -0.21,
+    "weeksHeld": 4
   },
   {
     "id": "BK:CME:1794200400",
@@ -722,14 +728,20 @@
     "tv": "NASDAQ:OKTA",
     "sector": "Technology Services",
     "strategy": "BanksSwing",
-    "status": "open",
+    "status": "closed",
     "signalT": 1794805200,
     "entryT": 1794805200,
     "entryPx": 191.46,
     "stop": 166.5,
     "target": 266.34,
     "riskPct": 13,
-    "theme": null
+    "theme": null,
+    "exitT": 1796619600,
+    "exitPx": 195.4023,
+    "exitReason": "cierre < EMA8 (trailing)",
+    "retPct": 2.06,
+    "r": 0.16,
+    "weeksHeld": 2
   },
   {
     "id": "BK:MMM:1795410000",
@@ -744,6 +756,36 @@
     "stop": 177.07,
     "target": 233.71,
     "riskPct": 7.4,
+    "theme": null
+  },
+  {
+    "id": "BK:COR:1796619600",
+    "ticker": "COR",
+    "tv": "NYSE:COR",
+    "sector": "Distribution Services",
+    "strategy": "BanksSwing",
+    "status": "open",
+    "signalT": 1796619600,
+    "entryT": 1796619600,
+    "entryPx": 361.72,
+    "stop": 342.46,
+    "target": 374.89,
+    "riskPct": 5.3,
+    "theme": null
+  },
+  {
+    "id": "BK:FOX:1796619600",
+    "ticker": "FOX",
+    "tv": "NASDAQ:FOX",
+    "sector": "Consumer Services",
+    "strategy": "BanksSwing",
+    "status": "open",
+    "signalT": 1796619600,
+    "entryT": 1796619600,
+    "entryPx": 63.19,
+    "stop": 57.45,
+    "target": 68.175,
+    "riskPct": 9.1,
     "theme": null
   }
 ]

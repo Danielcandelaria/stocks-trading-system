@@ -916,5 +916,15 @@
   "BK:NTSK:1795410000": true,
   "BK:SAIL:1796014800": true,
   "BK:AHR:1796014800": true,
-  "BK:SJM:1796014800": true
+  "BK:SJM:1796014800": true,
+  "BK:META:1796619600": true,
+  "BK:DIS:1796619600": true,
+  "BK:SHOP:1796619600": true,
+  "BK:AMT:1796619600": true,
+  "BK:COR:1796619600": true,
+  "BK:DAL:1796619600": true,
+  "BK:FOX:1796619600": true,
+  "BK:VRSK:1796619600": true,
+  "BK:BR:1796619600": true,
+  "BK:HAS:1796619600": true
 }
