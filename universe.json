@@ -1,3966 +1,3966 @@
 {
-  "generatedAt": "2026-12-08T21:32:36.950Z",
-  "totalCount": 1058,
+  "generatedAt": "2026-12-18T11:28:38.858Z",
+  "totalCount": 1051,
   "universe": [
     {
       "tv": "NASDAQ:AAPL",
       "ticker": "AAPL",
       "sector": "Electronic Technology",
-      "ema50_tv": 344.59058603764447,
-      "ema200_tv": 313.86592915226726,
+      "ema50_tv": 342.19975175289363,
+      "ema200_tv": 315.3129955243875,
       "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NASDAQ:MSFT",
-      "ticker": "MSFT",
-      "sector": "Technology Services",
-      "ema50_tv": 500.56994716553055,
-      "ema200_tv": 472.71257996991653,
-      "nextEarnings": 1800964800
     },
     {
       "tv": "NASDAQ:GOOGL",
       "ticker": "GOOGL",
       "sector": "Technology Services",
-      "ema50_tv": 303.362286553199,
-      "ema200_tv": 319.5201837717928,
+      "ema50_tv": 295.4764352586945,
+      "ema200_tv": 316.2514501061193,
       "nextEarnings": 1801569600
     },
     {
       "tv": "NASDAQ:NVDA",
       "ticker": "NVDA",
       "sector": "Electronic Technology",
-      "ema50_tv": 178.53252103619877,
-      "ema200_tv": 195.14105603155062,
+      "ema50_tv": 165.98031155413136,
+      "ema200_tv": 190.54233204557573,
       "nextEarnings": 1803470400
+    },
+    {
+      "tv": "NASDAQ:MSFT",
+      "ticker": "MSFT",
+      "sector": "Technology Services",
+      "ema50_tv": 484.62541559483793,
+      "ema200_tv": 470.2136243999308,
+      "nextEarnings": 1800964800
     },
     {
       "tv": "NASDAQ:AMZN",
       "ticker": "AMZN",
       "sector": "Retail Trade",
-      "ema50_tv": 256.586528091616,
-      "ema200_tv": 248.6195726113298,
+      "ema50_tv": 255.81334045054214,
+      "ema200_tv": 248.94230094559305,
       "nextEarnings": 1801742400
     },
     {
       "tv": "NASDAQ:SPCX",
       "ticker": "SPCX",
       "sector": "Communications",
-      "ema50_tv": 140.32631156350047,
+      "ema50_tv": 141.65322258471255,
       "ema200_tv": null,
       "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NASDAQ:META",
-      "ticker": "META",
-      "sector": "Technology Services",
-      "ema50_tv": 639.9145957708456,
-      "ema200_tv": 638.3073853877688,
-      "nextEarnings": 1801656000
     },
     {
       "tv": "NASDAQ:AVGO",
       "ticker": "AVGO",
       "sector": "Electronic Technology",
-      "ema50_tv": 335.4379748455433,
-      "ema200_tv": 352.33157451216414,
-      "nextEarnings": 1796850900
+      "ema50_tv": 338.97280197676264,
+      "ema200_tv": 352.08280796488134,
+      "nextEarnings": 1804766400
+    },
+    {
+      "tv": "NASDAQ:META",
+      "ticker": "META",
+      "sector": "Technology Services",
+      "ema50_tv": 647.3993331401438,
+      "ema200_tv": 640.4333992791356,
+      "nextEarnings": 1801656000
     },
     {
       "tv": "NASDAQ:TSLA",
       "ticker": "TSLA",
       "sector": "Consumer Durables",
-      "ema50_tv": 383.64237276942146,
-      "ema200_tv": 380.5209474342222,
+      "ema50_tv": 377.8536647854813,
+      "ema200_tv": 379.09202051555843,
       "nextEarnings": 1801656000
     },
     {
       "tv": "NYSE:LLY",
       "ticker": "LLY",
       "sector": "Health Technology",
-      "ema50_tv": 1336.4444018746922,
-      "ema200_tv": 1174.153400673657,
+      "ema50_tv": 1341.6880469885587,
+      "ema200_tv": 1186.6786733479678,
       "nextEarnings": 1802260800
-    },
-    {
-      "tv": "NASDAQ:WMT",
-      "ticker": "WMT",
-      "sector": "Retail Trade",
-      "ema50_tv": 122.68441562211656,
-      "ema200_tv": 116.87752022786219,
-      "nextEarnings": 1802952000
     },
     {
       "tv": "NASDAQ:MU",
       "ticker": "MU",
       "sector": "Electronic Technology",
-      "ema50_tv": 797.1576111254709,
-      "ema200_tv": 757.4380511274313,
-      "nextEarnings": 1797541260
+      "ema50_tv": 789.8903421029453,
+      "ema200_tv": 757.9537694456749,
+      "nextEarnings": 1806408000
+    },
+    {
+      "tv": "NASDAQ:WMT",
+      "ticker": "WMT",
+      "sector": "Retail Trade",
+      "ema50_tv": 122.59500094859007,
+      "ema200_tv": 117.25469689648105,
+      "nextEarnings": 1802952000
+    },
+    {
+      "tv": "NASDAQ:AMD",
+      "ticker": "AMD",
+      "sector": "Electronic Technology",
+      "ema50_tv": 481.4092290409676,
+      "ema200_tv": 444.5118349118256,
+      "nextEarnings": 1801569600
     },
     {
       "tv": "NYSE:JPM",
       "ticker": "JPM",
       "sector": "Finance",
-      "ema50_tv": 330.9583748371918,
-      "ema200_tv": 327.21657171917167,
+      "ema50_tv": 323.1689537409035,
+      "ema200_tv": 325.33292906197084,
       "nextEarnings": 1799927100
     },
     {
       "tv": "NYSE:V",
       "ticker": "V",
       "sector": "Finance",
-      "ema50_tv": 409.77028471479986,
-      "ema200_tv": 370.5834329379935,
+      "ema50_tv": 413.8280708309211,
+      "ema200_tv": 374.37966998748357,
       "nextEarnings": 1801137600
-    },
-    {
-      "tv": "NASDAQ:AMD",
-      "ticker": "AMD",
-      "sector": "Electronic Technology",
-      "ema50_tv": 495.5373111324197,
-      "ema200_tv": 445.1030810108178,
-      "nextEarnings": 1801569600
     },
     {
       "tv": "NYSE:XOM",
       "ticker": "XOM",
       "sector": "Energy Minerals",
-      "ema50_tv": 165.5589443774327,
-      "ema200_tv": 155.50218274119771,
+      "ema50_tv": 162.41678398238332,
+      "ema200_tv": 155.33317869009878,
       "nextEarnings": 1801569600
     },
     {
       "tv": "NYSE:JNJ",
       "ticker": "JNJ",
       "sector": "Health Technology",
-      "ema50_tv": 269.22899795257564,
-      "ema200_tv": 250.93584726463698,
-      "nextEarnings": 1800973800
+      "ema50_tv": 266.34152953769814,
+      "ema200_tv": 251.38802271538182,
+      "nextEarnings": 1800962400
     },
     {
       "tv": "NYSE:MA",
       "ticker": "MA",
       "sector": "Finance",
-      "ema50_tv": 633.5578794737578,
-      "ema200_tv": 577.2183261088893,
+      "ema50_tv": 638.6260577576367,
+      "ema200_tv": 582.4745513992475,
       "nextEarnings": 1801137600
     },
     {
       "tv": "NYSE:ABBV",
       "ticker": "ABBV",
       "sector": "Health Technology",
-      "ema50_tv": 283.6338414341768,
-      "ema200_tv": 254.9735121049955,
+      "ema50_tv": 284.4901346292312,
+      "ema200_tv": 257.1616853888168,
       "nextEarnings": 1801656000
-    },
-    {
-      "tv": "NASDAQ:COST",
-      "ticker": "COST",
-      "sector": "Retail Trade",
-      "ema50_tv": 1041.4739197531019,
-      "ema200_tv": 985.7425566807299,
-      "nextEarnings": 1796937300
     },
     {
       "tv": "NASDAQ:CSCO",
       "ticker": "CSCO",
       "sector": "Electronic Technology",
-      "ema50_tv": 104.14872127075519,
-      "ema200_tv": 101.58253013852868,
+      "ema50_tv": 107.95061900273863,
+      "ema200_tv": 102.80142155718647,
       "nextEarnings": 1802865600
     },
     {
       "tv": "NASDAQ:PLTR",
       "ticker": "PLTR",
       "sector": "Technology Services",
-      "ema50_tv": 174.9873552838909,
-      "ema200_tv": 163.17965421698358,
+      "ema50_tv": 176.96846387886978,
+      "ema200_tv": 164.51908023447368,
       "nextEarnings": 1802865600
     },
     {
-      "tv": "NYSE:CVX",
-      "ticker": "CVX",
-      "sector": "Energy Minerals",
-      "ema50_tv": 213.28680547396294,
-      "ema200_tv": 197.8789196517768,
-      "nextEarnings": 1800619200
+      "tv": "NASDAQ:COST",
+      "ticker": "COST",
+      "sector": "Retail Trade",
+      "ema50_tv": 1040.5938503847517,
+      "ema200_tv": 989.3601712161402,
+      "nextEarnings": 1804161600
     },
     {
       "tv": "NYSE:KO",
       "ticker": "KO",
       "sector": "Consumer Non-Durables",
-      "ema50_tv": 94.04716985807516,
-      "ema200_tv": 86.03492009313604,
+      "ema50_tv": 94.01977830368072,
+      "ema200_tv": 86.57324322059671,
       "nextEarnings": 1802779200
     },
     {
       "tv": "NYSE:PG",
       "ticker": "PG",
       "sector": "Consumer Non-Durables",
-      "ema50_tv": 164.68861315120049,
-      "ema200_tv": 154.44740041792687,
+      "ema50_tv": 166.74979930760236,
+      "ema200_tv": 155.71511279564152,
+      "nextEarnings": 1800619200
+    },
+    {
+      "tv": "NYSE:CVX",
+      "ticker": "CVX",
+      "sector": "Energy Minerals",
+      "ema50_tv": 209.87779886238246,
+      "ema200_tv": 198.00193737802448,
       "nextEarnings": 1800619200
     },
     {
       "tv": "NASDAQ:PANW",
       "ticker": "PANW",
       "sector": "Technology Services",
-      "ema50_tv": 374.79837123161013,
-      "ema200_tv": 314.7690120126469,
+      "ema50_tv": 392.41702415859004,
+      "ema200_tv": 323.68435109540343,
       "nextEarnings": 1803384000
+    },
+    {
+      "tv": "NYSE:ORCL",
+      "ticker": "ORCL",
+      "sector": "Technology Services",
+      "ema50_tv": 117.03974740390406,
+      "ema200_tv": 146.03841037222202,
+      "nextEarnings": 1805112000
+    },
+    {
+      "tv": "NYSE:GE",
+      "ticker": "GE",
+      "sector": "Electronic Technology",
+      "ema50_tv": 326.76227157247143,
+      "ema200_tv": 321.1630131412806,
+      "nextEarnings": 1800532800
     },
     {
       "tv": "NYSE:MRK",
       "ticker": "MRK",
       "sector": "Health Technology",
-      "ema50_tv": 143.05517555429765,
-      "ema200_tv": 131.36847216004963,
+      "ema50_tv": 141.8427123143545,
+      "ema200_tv": 131.8302695851625,
       "nextEarnings": 1801567800
     },
     {
       "tv": "NYSE:HD",
       "ticker": "HD",
       "sector": "Retail Trade",
-      "ema50_tv": 336.69316693359764,
-      "ema200_tv": 335.42704649242773,
+      "ema50_tv": 337.0127609036766,
+      "ema200_tv": 335.6329309062666,
       "nextEarnings": 1803380400
-    },
-    {
-      "tv": "NYSE:GE",
-      "ticker": "GE",
-      "sector": "Electronic Technology",
-      "ema50_tv": 324.1763896761668,
-      "ema200_tv": 320.1491846012237,
-      "nextEarnings": 1800532800
-    },
-    {
-      "tv": "NYSE:UNH",
-      "ticker": "UNH",
-      "sector": "Health Services",
-      "ema50_tv": 378.2354387151299,
-      "ema200_tv": 377.4769615062467,
-      "nextEarnings": 1800446400
     },
     {
       "tv": "NYSE:BAC",
       "ticker": "BAC",
       "sector": "Finance",
-      "ema50_tv": 50.91411210878276,
-      "ema200_tv": 53.74525585240169,
+      "ema50_tv": 49.51624870571743,
+      "ema200_tv": 53.167722198121474,
       "nextEarnings": 1800013500
     },
     {
-      "tv": "NYSE:ORCL",
-      "ticker": "ORCL",
-      "sector": "Technology Services",
-      "ema50_tv": 120.84390960981155,
-      "ema200_tv": 149.02764044768017,
-      "nextEarnings": 1797249600
+      "tv": "NYSE:UNH",
+      "ticker": "UNH",
+      "sector": "Health Services",
+      "ema50_tv": 369.98313719967524,
+      "ema200_tv": 375.25734520770385,
+      "nextEarnings": 1800446400
     },
     {
       "tv": "NASDAQ:INTC",
       "ticker": "INTC",
       "sector": "Electronic Technology",
-      "ema50_tv": 72.5798253502548,
-      "ema200_tv": 80.49792671661945,
+      "ema50_tv": 68.1452828682342,
+      "ema200_tv": 78.73457514738782,
       "nextEarnings": 1801137600
     },
     {
       "tv": "NYSE:PM",
       "ticker": "PM",
       "sector": "Consumer Non-Durables",
-      "ema50_tv": 192.3982934435802,
-      "ema200_tv": 184.89457559492365,
+      "ema50_tv": 189.57950886391683,
+      "ema200_tv": 184.63136425933757,
       "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NYSE:ANET",
+      "ticker": "ANET",
+      "sector": "Electronic Technology",
+      "ema50_tv": 189.74653534993755,
+      "ema200_tv": 174.8395183222549,
+      "nextEarnings": 1802692800
+    },
+    {
+      "tv": "NASDAQ:TXN",
+      "ticker": "TXN",
+      "sector": "Electronic Technology",
+      "ema50_tv": 282.8383131381109,
+      "ema200_tv": 267.1707586472491,
+      "nextEarnings": 1800964800
     },
     {
       "tv": "NYSE:RTX",
       "ticker": "RTX",
       "sector": "Electronic Technology",
-      "ema50_tv": 197.5046262443732,
-      "ema200_tv": 192.57382196889762,
+      "ema50_tv": 198.54514808980926,
+      "ema200_tv": 193.20975942328596,
       "nextEarnings": 1800964800
-    },
-    {
-      "tv": "NYSE:IBM",
-      "ticker": "IBM",
-      "sector": "Technology Services",
-      "ema50_tv": 245.6333991823038,
-      "ema200_tv": 247.91450725982116,
-      "nextEarnings": 1801051200
-    },
-    {
-      "tv": "NASDAQ:CRWD",
-      "ticker": "CRWD",
-      "sector": "Technology Services",
-      "ema50_tv": 236.8090211364151,
-      "ema200_tv": 197.00800465781492,
-      "nextEarnings": 1804593600
     },
     {
       "tv": "NYSE:TMO",
       "ticker": "TMO",
       "sector": "Health Technology",
-      "ema50_tv": 680.6287291114114,
-      "ema200_tv": 603.4335885412013,
+      "ema50_tv": 681.5551676991817,
+      "ema200_tv": 608.8811118357663,
       "nextEarnings": 1801742400
     },
     {
       "tv": "NYSE:MS",
       "ticker": "MS",
       "sector": "Finance",
-      "ema50_tv": 183.05851075754023,
-      "ema200_tv": 189.23835884677766,
+      "ema50_tv": 178.1435860655817,
+      "ema200_tv": 187.46181651087144,
       "nextEarnings": 1799929800
-    },
-    {
-      "tv": "NASDAQ:AMGN",
-      "ticker": "AMGN",
-      "sector": "Health Technology",
-      "ema50_tv": 450.53804485816977,
-      "ema200_tv": 398.8384296189473,
-      "nextEarnings": 1802174400
     },
     {
       "tv": "NYSE:CAT",
       "ticker": "CAT",
       "sector": "Producer Manufacturing",
-      "ema50_tv": 644.0105712255182,
-      "ema200_tv": 726.127428004252,
+      "ema50_tv": 619.6826052320779,
+      "ema200_tv": 713.8354205736741,
       "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NASDAQ:TXN",
-      "ticker": "TXN",
-      "sector": "Electronic Technology",
-      "ema50_tv": 285.7990652463903,
-      "ema200_tv": 266.70361498639795,
-      "nextEarnings": 1800964800
     },
     {
       "tv": "NASDAQ:AMAT",
       "ticker": "AMAT",
       "sector": "Producer Manufacturing",
-      "ema50_tv": 381.5098772319961,
-      "ema200_tv": 411.87426283016237,
+      "ema50_tv": 363.4075767615168,
+      "ema200_tv": 404.8093037320033,
       "nextEarnings": 1802952000
     },
     {
-      "tv": "NYSE:ANET",
-      "ticker": "ANET",
-      "sector": "Electronic Technology",
-      "ema50_tv": 187.33142467648935,
-      "ema200_tv": 173.25134535182553,
-      "nextEarnings": 1802692800
+      "tv": "NYSE:IBM",
+      "ticker": "IBM",
+      "sector": "Technology Services",
+      "ema50_tv": 252.26656628785034,
+      "ema200_tv": 249.6158779844891,
+      "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NASDAQ:AMGN",
+      "ticker": "AMGN",
+      "sector": "Health Technology",
+      "ema50_tv": 455.7040934144268,
+      "ema200_tv": 403.77697885112633,
+      "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NASDAQ:LRCX",
+      "ticker": "LRCX",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 222.07945057208872,
+      "ema200_tv": 252.88963735514233,
+      "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NASDAQ:CRWD",
+      "ticker": "CRWD",
+      "sector": "Technology Services",
+      "ema50_tv": 236.44384749344886,
+      "ema200_tv": 199.6008915230998,
+      "nextEarnings": 1804593600
     },
     {
       "tv": "NASDAQ:NFLX",
       "ticker": "NFLX",
       "sector": "Technology Services",
-      "ema50_tv": 64.16274548364241,
-      "ema200_tv": 76.66863901639866,
-      "nextEarnings": 1800964800
+      "ema50_tv": 63.13846899010449,
+      "ema200_tv": 75.540329991816,
+      "nextEarnings": 1800565260
+    },
+    {
+      "tv": "NYSE:GS",
+      "ticker": "GS",
+      "sector": "Finance",
+      "ema50_tv": 859.351780068066,
+      "ema200_tv": 910.5701076179035,
+      "nextEarnings": 1800361800
     },
     {
       "tv": "NYSE:WFC",
       "ticker": "WFC",
       "sector": "Finance",
-      "ema50_tv": 82.77265383230713,
-      "ema200_tv": 83.39534417894863,
+      "ema50_tv": 81.03441812289019,
+      "ema200_tv": 82.87609334451399,
       "nextEarnings": 1799928000
     },
     {
       "tv": "NASDAQ:LIN",
       "ticker": "LIN",
       "sector": "Process Industries",
-      "ema50_tv": 510.5832410847103,
-      "ema200_tv": 494.5119181678452,
+      "ema50_tv": 507.8480531232541,
+      "ema200_tv": 494.88125304867594,
       "nextEarnings": 1802347200
-    },
-    {
-      "tv": "NASDAQ:LRCX",
-      "ticker": "LRCX",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 234.60502964251705,
-      "ema200_tv": 257.94379578193093,
-      "nextEarnings": 1801051200
-    },
-    {
-      "tv": "NYSE:GS",
-      "ticker": "GS",
-      "sector": "Finance",
-      "ema50_tv": 880.4530137939862,
-      "ema200_tv": 919.0148598312351,
-      "nextEarnings": 1800361800
-    },
-    {
-      "tv": "NYSE:DIS",
-      "ticker": "DIS",
-      "sector": "Consumer Services",
-      "ema50_tv": 118.14753534485591,
-      "ema200_tv": 109.1356814568394,
-      "nextEarnings": 1802260800
     },
     {
       "tv": "NYSE:DELL",
       "ticker": "DELL",
       "sector": "Electronic Technology",
-      "ema50_tv": 393.72212411183347,
-      "ema200_tv": 364.115027824927,
+      "ema50_tv": 376.18344061483685,
+      "ema200_tv": 361.2667844147876,
       "nextEarnings": 1804161600
     },
     {
-      "tv": "NASDAQ:GILD",
-      "ticker": "GILD",
-      "sector": "Health Technology",
-      "ema50_tv": 164.28720120620594,
-      "ema200_tv": 145.99036269524785,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NYSE:AXP",
-      "ticker": "AXP",
-      "sector": "Finance",
-      "ema50_tv": 316.3870274894629,
-      "ema200_tv": 323.23696584355633,
-      "nextEarnings": 1800619200
-    },
-    {
-      "tv": "NYSE:VZ",
-      "ticker": "VZ",
-      "sector": "Communications",
-      "ema50_tv": 46.57234979765981,
-      "ema200_tv": 46.149793850059154,
-      "nextEarnings": 1800964800
-    },
-    {
-      "tv": "NYSE:MCD",
-      "ticker": "MCD",
+      "tv": "NYSE:DIS",
+      "ticker": "DIS",
       "sector": "Consumer Services",
-      "ema50_tv": 267.9562398875212,
-      "ema200_tv": 274.41575361231895,
-      "nextEarnings": 1801137600
-    },
-    {
-      "tv": "NYSE:GEV",
-      "ticker": "GEV",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 835.0322989654959,
-      "ema200_tv": 877.1282410774566,
-      "nextEarnings": 1801051200
+      "ema50_tv": 121.0571119287637,
+      "ema200_tv": 110.5604669654273,
+      "nextEarnings": 1802260800
     },
     {
       "tv": "NASDAQ:SHOP",
       "ticker": "SHOP",
       "sector": "Commercial Services",
-      "ema50_tv": 146.7626879177666,
-      "ema200_tv": 138.80884122633736,
+      "ema50_tv": 150.43968751203073,
+      "ema200_tv": 140.3389358205283,
       "nextEarnings": 1802865600
     },
     {
-      "tv": "NYSE:APH",
-      "ticker": "APH",
-      "sector": "Electronic Technology",
-      "ema50_tv": 78.84129298025717,
-      "ema200_tv": 75.74015403182788,
-      "nextEarnings": 1801060200
-    },
-    {
-      "tv": "NYSE:C",
-      "ticker": "C",
-      "sector": "Finance",
-      "ema50_tv": 121.6010930189493,
-      "ema200_tv": 123.23182571371582,
-      "nextEarnings": 1799931600
-    },
-    {
-      "tv": "NASDAQ:PEP",
-      "ticker": "PEP",
-      "sector": "Consumer Non-Durables",
-      "ema50_tv": 138.54276548389652,
-      "ema200_tv": 141.33094174203572,
-      "nextEarnings": 1802257200
-    },
-    {
-      "tv": "NYSE:WELL",
-      "ticker": "WELL",
-      "sector": "Finance",
-      "ema50_tv": 241.7063138514182,
-      "ema200_tv": 224.61468583827065,
-      "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NYSE:ABT",
-      "ticker": "ABT",
-      "sector": "Health Technology",
-      "ema50_tv": 105.42190366624455,
-      "ema200_tv": 105.55730026882992,
+      "tv": "NYSE:GEV",
+      "ticker": "GEV",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 809.5631587652193,
+      "ema200_tv": 867.1220508763377,
       "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NYSE:VZ",
+      "ticker": "VZ",
+      "sector": "Communications",
+      "ema50_tv": 46.9549338763808,
+      "ema200_tv": 46.284319579557966,
+      "nextEarnings": 1800964800
+    },
+    {
+      "tv": "NYSE:AXP",
+      "ticker": "AXP",
+      "sector": "Finance",
+      "ema50_tv": 311.974920693237,
+      "ema200_tv": 321.5745718330845,
+      "nextEarnings": 1801224000
+    },
+    {
+      "tv": "NYSE:MCD",
+      "ticker": "MCD",
+      "sector": "Consumer Services",
+      "ema50_tv": 271.51114432402915,
+      "ema200_tv": 274.96841017067527,
+      "nextEarnings": 1801137600
     },
     {
       "tv": "NASDAQ:KLAC",
       "ticker": "KLAC",
       "sector": "Electronic Technology",
-      "ema50_tv": 156.94701085378668,
-      "ema200_tv": 168.43084893013148,
+      "ema50_tv": 152.91867867505803,
+      "ema200_tv": 166.53196724101878,
       "nextEarnings": 1801742400
     },
     {
-      "tv": "NYSE:NEE",
-      "ticker": "NEE",
-      "sector": "Utilities",
-      "ema50_tv": 84.02721123213556,
-      "ema200_tv": 84.34962642287536,
-      "nextEarnings": 1800964800
+      "tv": "NASDAQ:GILD",
+      "ticker": "GILD",
+      "sector": "Health Technology",
+      "ema50_tv": 163.4991093616287,
+      "ema200_tv": 147.03534773368455,
+      "nextEarnings": 1801742400
     },
     {
-      "tv": "NYSE:DE",
-      "ticker": "DE",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 653.9071289103913,
-      "ema200_tv": 615.3843808934317,
-      "nextEarnings": 1802961000
+      "tv": "NYSE:APH",
+      "ticker": "APH",
+      "sector": "Electronic Technology",
+      "ema50_tv": 77.7000131450672,
+      "ema200_tv": 75.6344868308613,
+      "nextEarnings": 1801060200
     },
     {
-      "tv": "NASDAQ:TMUS",
-      "ticker": "TMUS",
-      "sector": "Communications",
-      "ema50_tv": 166.06287662141696,
-      "ema200_tv": 180.41195743390986,
-      "nextEarnings": 1801656000
+      "tv": "NYSE:WELL",
+      "ticker": "WELL",
+      "sector": "Finance",
+      "ema50_tv": 244.35159124544276,
+      "ema200_tv": 226.49915116652932,
+      "nextEarnings": 1802779200
     },
     {
-      "tv": "NYSE:UNP",
-      "ticker": "UNP",
-      "sector": "Transportation",
-      "ema50_tv": 294.7443165196581,
-      "ema200_tv": 278.2801183369249,
-      "nextEarnings": 1801137600
+      "tv": "NASDAQ:PEP",
+      "ticker": "PEP",
+      "sector": "Consumer Non-Durables",
+      "ema50_tv": 137.97847354868205,
+      "ema200_tv": 140.98417688828533,
+      "nextEarnings": 1802257200
     },
     {
       "tv": "NASDAQ:QCOM",
       "ticker": "QCOM",
       "sector": "Electronic Technology",
-      "ema50_tv": 170.27531772830972,
-      "ema200_tv": 172.13589768623567,
+      "ema50_tv": 166.68832767304866,
+      "ema200_tv": 171.00981634151256,
       "nextEarnings": 1801656000
     },
     {
-      "tv": "NYSE:DHR",
-      "ticker": "DHR",
+      "tv": "NYSE:ABT",
+      "ticker": "ABT",
       "sector": "Health Technology",
-      "ema50_tv": 226.15271515257976,
-      "ema200_tv": 212.0579963194261,
+      "ema50_tv": 105.07116190138379,
+      "ema200_tv": 105.4514785826911,
       "nextEarnings": 1801051200
     },
     {
-      "tv": "NYSE:PFE",
-      "ticker": "PFE",
-      "sector": "Health Technology",
-      "ema50_tv": 28.632347686875004,
-      "ema200_tv": 27.34939671515879,
-      "nextEarnings": 1801569600
+      "tv": "NYSE:C",
+      "ticker": "C",
+      "sector": "Finance",
+      "ema50_tv": 118.16269970915718,
+      "ema200_tv": 122.17625764561451,
+      "nextEarnings": 1799931600
     },
     {
       "tv": "NASDAQ:ADI",
       "ticker": "ADI",
       "sector": "Electronic Technology",
-      "ema50_tv": 376.8520009944864,
-      "ema200_tv": 365.89224233920424,
+      "ema50_tv": 367.38706352901676,
+      "ema200_tv": 363.9943287804103,
       "nextEarnings": 1802865600
+    },
+    {
+      "tv": "NYSE:NEE",
+      "ticker": "NEE",
+      "sector": "Utilities",
+      "ema50_tv": 83.31072774352441,
+      "ema200_tv": 84.13397685768939,
+      "nextEarnings": 1800964800
+    },
+    {
+      "tv": "NASDAQ:TMUS",
+      "ticker": "TMUS",
+      "sector": "Communications",
+      "ema50_tv": 164.07564108123995,
+      "ema200_tv": 178.90235896244226,
+      "nextEarnings": 1801170300
+    },
+    {
+      "tv": "NYSE:UNP",
+      "ticker": "UNP",
+      "sector": "Transportation",
+      "ema50_tv": 291.8343414771771,
+      "ema200_tv": 278.6070936394543,
+      "nextEarnings": 1801137600
+    },
+    {
+      "tv": "NYSE:DE",
+      "ticker": "DE",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 646.8240093089505,
+      "ema200_tv": 616.0933371501093,
+      "nextEarnings": 1802961000
+    },
+    {
+      "tv": "NYSE:DHR",
+      "ticker": "DHR",
+      "sector": "Health Technology",
+      "ema50_tv": 226.30021843783123,
+      "ema200_tv": 213.042847984309,
+      "nextEarnings": 1801051200
     },
     {
       "tv": "NYSE:SCHW",
       "ticker": "SCHW",
       "sector": "Finance",
-      "ema50_tv": 94.0705502213723,
-      "ema200_tv": 96.31086593228312,
+      "ema50_tv": 93.3356339964722,
+      "ema200_tv": 95.95912226925745,
       "nextEarnings": 1800360000
     },
     {
-      "tv": "NYSE:COP",
-      "ticker": "COP",
-      "sector": "Energy Minerals",
-      "ema50_tv": 137.18202388831494,
-      "ema200_tv": 125.44065324905965,
-      "nextEarnings": 1802347200
+      "tv": "NASDAQ:MRVL",
+      "ticker": "MRVL",
+      "sector": "Electronic Technology",
+      "ema50_tv": 174.4983039326197,
+      "ema200_tv": 182.53100233923385,
+      "nextEarnings": 1804766400
     },
     {
       "tv": "NYSE:T",
       "ticker": "T",
       "sector": "Communications",
-      "ema50_tv": 22.844790786395734,
-      "ema200_tv": 24.055928308688756,
+      "ema50_tv": 22.757430447864177,
+      "ema200_tv": 23.949576555569188,
       "nextEarnings": 1801060200
     },
     {
       "tv": "NYSE:TJX",
       "ticker": "TJX",
       "sector": "Retail Trade",
-      "ema50_tv": 139.08753342021265,
-      "ema200_tv": 144.2787936485742,
+      "ema50_tv": 138.60570534585293,
+      "ema200_tv": 143.78905569618564,
       "nextEarnings": 1803472200
     },
     {
-      "tv": "NYSE:ACN",
-      "ticker": "ACN",
-      "sector": "Technology Services",
-      "ema50_tv": 231.1478305197587,
-      "ema200_tv": 211.1473533128169,
-      "nextEarnings": 1797507540
+      "tv": "NYSE:COP",
+      "ticker": "COP",
+      "sector": "Energy Minerals",
+      "ema50_tv": 134.95435519819526,
+      "ema200_tv": 125.63353048773703,
+      "nextEarnings": 1801742400
     },
     {
-      "tv": "NYSE:BX",
-      "ticker": "BX",
-      "sector": "Finance",
-      "ema50_tv": 119.80700991217597,
-      "ema200_tv": 126.00138369778261,
-      "nextEarnings": 1801137600
+      "tv": "NASDAQ:APP",
+      "ticker": "APP",
+      "sector": "Technology Services",
+      "ema50_tv": 376.5394094898307,
+      "ema200_tv": 394.859781486036,
+      "nextEarnings": 1802865600
+    },
+    {
+      "tv": "NYSE:PFE",
+      "ticker": "PFE",
+      "sector": "Health Technology",
+      "ema50_tv": 28.260236671483707,
+      "ema200_tv": 27.33703411091875,
+      "nextEarnings": 1801568700
+    },
+    {
+      "tv": "NASDAQ:STX",
+      "ticker": "STX",
+      "sector": "Electronic Technology",
+      "ema50_tv": 596.9251299044006,
+      "ema200_tv": 643.1225991015314,
+      "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NASDAQ:WDC",
+      "ticker": "WDC",
+      "sector": "Electronic Technology",
+      "ema50_tv": 338.1841612109765,
+      "ema200_tv": 371.67527051218207,
+      "nextEarnings": 1801656000
     },
     {
       "tv": "NASDAQ:ISRG",
       "ticker": "ISRG",
       "sector": "Health Technology",
-      "ema50_tv": 424.04596748919,
-      "ema200_tv": 430.6726419373411,
+      "ema50_tv": 419.60742402522584,
+      "ema200_tv": 428.99130091357904,
       "nextEarnings": 1800964800
     },
     {
-      "tv": "NYSE:CRM",
-      "ticker": "CRM",
-      "sector": "Technology Services",
-      "ema50_tv": 209.3202275249791,
-      "ema200_tv": 211.37437383970095,
-      "nextEarnings": 1804075200
+      "tv": "NYSE:BX",
+      "ticker": "BX",
+      "sector": "Finance",
+      "ema50_tv": 117.86426929603147,
+      "ema200_tv": 125.05441576197956,
+      "nextEarnings": 1801137600
+    },
+    {
+      "tv": "NASDAQ:IBKR",
+      "ticker": "IBKR",
+      "sector": "Finance",
+      "ema50_tv": 79.6209397585736,
+      "ema200_tv": 81.01243020549177,
+      "nextEarnings": 1800360000
     },
     {
       "tv": "NYSE:CB",
       "ticker": "CB",
       "sector": "Finance",
-      "ema50_tv": 364.53600335875103,
-      "ema200_tv": 341.72420039730446,
+      "ema50_tv": 362.5926785026542,
+      "ema200_tv": 342.75701605392703,
       "nextEarnings": 1801569600
     },
     {
       "tv": "NYSE:LMT",
       "ticker": "LMT",
       "sector": "Electronic Technology",
-      "ema50_tv": 584.8382585607992,
-      "ema200_tv": 558.0732595168929,
+      "ema50_tv": 588.5830334056424,
+      "ema200_tv": 560.9829528626566,
       "nextEarnings": 1800964800
-    },
-    {
-      "tv": "NASDAQ:APP",
-      "ticker": "APP",
-      "sector": "Technology Services",
-      "ema50_tv": 355.6411644371656,
-      "ema200_tv": 391.51325103457265,
-      "nextEarnings": 1802865600
-    },
-    {
-      "tv": "NYSE:SPGI",
-      "ticker": "SPGI",
-      "sector": "Commercial Services",
-      "ema50_tv": 450.0939202729143,
-      "ema200_tv": 434.8642458723619,
-      "nextEarnings": 1802174400
     },
     {
       "tv": "NASDAQ:VRTX",
       "ticker": "VRTX",
       "sector": "Health Technology",
-      "ema50_tv": 531.1330038211267,
-      "ema200_tv": 498.4530952666958,
+      "ema50_tv": 529.794083281535,
+      "ema200_tv": 500.3070062809817,
       "nextEarnings": 1802174400
     },
     {
       "tv": "NASDAQ:FTNT",
       "ticker": "FTNT",
       "sector": "Technology Services",
-      "ema50_tv": 151.72994253448744,
-      "ema200_tv": 139.23301250567454,
+      "ema50_tv": 157.04868088194146,
+      "ema200_tv": 141.54527976709326,
       "nextEarnings": 1802174400
     },
     {
-      "tv": "NYSE:NET",
-      "ticker": "NET",
-      "sector": "Technology Services",
-      "ema50_tv": 315.45761961646065,
-      "ema200_tv": 274.73103495704146,
-      "nextEarnings": 1802347200
+      "tv": "NYSE:SPGI",
+      "ticker": "SPGI",
+      "sector": "Commercial Services",
+      "ema50_tv": 451.103666545892,
+      "ema200_tv": 436.20350198632923,
+      "nextEarnings": 1802174400
     },
     {
       "tv": "NYSE:PGR",
       "ticker": "PGR",
       "sector": "Finance",
-      "ema50_tv": 227.0988170090954,
-      "ema200_tv": 219.6354033767158,
+      "ema50_tv": 226.40629869586778,
+      "ema200_tv": 219.9553967147524,
       "nextEarnings": 1801051200
     },
     {
-      "tv": "NYSE:SPOT",
-      "ticker": "SPOT",
+      "tv": "NYSE:NET",
+      "ticker": "NET",
       "sector": "Technology Services",
-      "ema50_tv": 584.2741176622667,
-      "ema200_tv": 541.8930006942373,
-      "nextEarnings": 1802174400
+      "ema50_tv": 320.9139140370408,
+      "ema200_tv": 278.95769808862246,
+      "nextEarnings": 1802347200
     },
     {
-      "tv": "NASDAQ:IBKR",
-      "ticker": "IBKR",
-      "sector": "Finance",
-      "ema50_tv": 80.25436994412306,
-      "ema200_tv": 81.25484412272993,
-      "nextEarnings": 1800360000
+      "tv": "NYSE:ETN",
+      "ticker": "ETN",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 353.5853071296535,
+      "ema200_tv": 380.1539027817386,
+      "nextEarnings": 1801224000
+    },
+    {
+      "tv": "NYSE:CRM",
+      "ticker": "CRM",
+      "sector": "Technology Services",
+      "ema50_tv": 198.22896330259536,
+      "ema200_tv": 208.1869852504667,
+      "nextEarnings": 1804075200
+    },
+    {
+      "tv": "NYSE:ACN",
+      "ticker": "ACN",
+      "sector": "Technology Services",
+      "ema50_tv": 230.99673179704033,
+      "ema200_tv": 212.49813717554358,
+      "nextEarnings": 1805976000
     },
     {
       "tv": "NYSE:MO",
       "ticker": "MO",
       "sector": "Consumer Non-Durables",
-      "ema50_tv": 75.02862332804243,
-      "ema200_tv": 70.3920749927172,
+      "ema50_tv": 75.22059780064018,
+      "ema200_tv": 70.7629725508714,
       "nextEarnings": 1801742400
     },
     {
-      "tv": "NYSE:BA",
-      "ticker": "BA",
-      "sector": "Electronic Technology",
-      "ema50_tv": 177.5802183018862,
-      "ema200_tv": 200.1176324296985,
+      "tv": "NYSE:PLD",
+      "ticker": "PLD",
+      "sector": "Finance",
+      "ema50_tv": 128.4736651245001,
+      "ema200_tv": 132.47139476137946,
+      "nextEarnings": 1800532800
+    },
+    {
+      "tv": "NASDAQ:ADP",
+      "ticker": "ADP",
+      "sector": "Technology Services",
+      "ema50_tv": 301.5456136117249,
+      "ema200_tv": 272.2051906460516,
       "nextEarnings": 1801051200
     },
     {
       "tv": "NYSE:LOW",
       "ticker": "LOW",
       "sector": "Retail Trade",
-      "ema50_tv": 218.91977402458144,
-      "ema200_tv": 219.91771056989643,
+      "ema50_tv": 219.92687632874566,
+      "ema200_tv": 220.15670209059112,
       "nextEarnings": 1803466800
     },
     {
-      "tv": "NASDAQ:MRVL",
-      "ticker": "MRVL",
+      "tv": "NYSE:BA",
+      "ticker": "BA",
       "sector": "Electronic Technology",
-      "ema50_tv": 180.8268664436862,
-      "ema200_tv": 184.56463504113532,
-      "nextEarnings": 1804766400
-    },
-    {
-      "tv": "NYSE:ETN",
-      "ticker": "ETN",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 364.1529751312173,
-      "ema200_tv": 384.4410192866647,
-      "nextEarnings": 1801224000
+      "ema50_tv": 171.96707824124243,
+      "ema200_tv": 197.0559666206464,
+      "nextEarnings": 1801051200
     },
     {
       "tv": "NYSE:UBER",
       "ticker": "UBER",
       "sector": "Transportation",
-      "ema50_tv": 67.77163810326752,
-      "ema200_tv": 72.54068549564437,
+      "ema50_tv": 65.7673789066399,
+      "ema200_tv": 71.6678227820313,
       "nextEarnings": 1802260800
     },
     {
-      "tv": "NASDAQ:ADP",
-      "ticker": "ADP",
+      "tv": "NYSE:SPOT",
+      "ticker": "SPOT",
       "sector": "Technology Services",
-      "ema50_tv": 298.95397699241107,
-      "ema200_tv": 269.47212395581107,
-      "nextEarnings": 1801051200
-    },
-    {
-      "tv": "NYSE:BMY",
-      "ticker": "BMY",
-      "sector": "Health Technology",
-      "ema50_tv": 61.988969215076516,
-      "ema200_tv": 59.99418821203861,
-      "nextEarnings": 1801742400
+      "ema50_tv": 592.8075869117793,
+      "ema200_tv": 547.197838198918,
+      "nextEarnings": 1802174400
     },
     {
       "tv": "NYSE:SCCO",
       "ticker": "SCCO",
       "sector": "Non-Energy Minerals",
-      "ema50_tv": 167.78084916125863,
-      "ema200_tv": 172.927607613834,
+      "ema50_tv": 160.9884634191771,
+      "ema200_tv": 170.71897382125752,
       "nextEarnings": 1801569600
-    },
-    {
-      "tv": "NYSE:PLD",
-      "ticker": "PLD",
-      "sector": "Finance",
-      "ema50_tv": 129.06162891948566,
-      "ema200_tv": 132.89623818437843,
-      "nextEarnings": 1801051200
     },
     {
       "tv": "NASDAQ:SBUX",
       "ticker": "SBUX",
       "sector": "Consumer Services",
-      "ema50_tv": 104.95497724862646,
-      "ema200_tv": 100.77981207267577,
+      "ema50_tv": 104.6118137030815,
+      "ema200_tv": 100.97358367130232,
       "nextEarnings": 1801569600
-    },
-    {
-      "tv": "NASDAQ:STX",
-      "ticker": "STX",
-      "sector": "Electronic Technology",
-      "ema50_tv": 614.2360868278392,
-      "ema200_tv": 650.4873950020175,
-      "nextEarnings": 1801051200
-    },
-    {
-      "tv": "NYSE:SYK",
-      "ticker": "SYK",
-      "sector": "Health Technology",
-      "ema50_tv": 310.8434972375102,
-      "ema200_tv": 319.8912558578786,
-      "nextEarnings": 1801569600
-    },
-    {
-      "tv": "NYSE:NEM",
-      "ticker": "NEM",
-      "sector": "Non-Energy Minerals",
-      "ema50_tv": 111.59166048456763,
-      "ema200_tv": 108.52076717451095,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NASDAQ:CME",
-      "ticker": "CME",
-      "sector": "Finance",
-      "ema50_tv": 302.3378705312598,
-      "ema200_tv": 283.6317301612836,
-      "nextEarnings": 1802260800
     },
     {
       "tv": "NYSE:MDT",
       "ticker": "MDT",
       "sector": "Health Technology",
-      "ema50_tv": 95.63039137683472,
-      "ema200_tv": 91.19428426452743,
+      "ema50_tv": 94.95909516543648,
+      "ema200_tv": 91.30451588327087,
       "nextEarnings": 1803384000
+    },
+    {
+      "tv": "NYSE:SYK",
+      "ticker": "SYK",
+      "sector": "Health Technology",
+      "ema50_tv": 307.06395183224214,
+      "ema200_tv": 318.2504119718494,
+      "nextEarnings": 1801569600
+    },
+    {
+      "tv": "NYSE:BMY",
+      "ticker": "BMY",
+      "sector": "Health Technology",
+      "ema50_tv": 60.7062514027621,
+      "ema200_tv": 59.787354218862596,
+      "nextEarnings": 1801569600
     },
     {
       "tv": "NASDAQ:BKNG",
       "ticker": "BKNG",
       "sector": "Consumer Services",
-      "ema50_tv": 157.9405023388025,
-      "ema200_tv": 173.81327960426438,
+      "ema50_tv": 156.10662490332913,
+      "ema200_tv": 172.24453039594258,
       "nextEarnings": 1803556800
     },
     {
-      "tv": "NASDAQ:WDC",
-      "ticker": "WDC",
+      "tv": "NASDAQ:SNDK",
+      "ticker": "SNDK",
       "sector": "Electronic Technology",
-      "ema50_tv": 342.00130538558943,
-      "ema200_tv": 375.0578867390368,
+      "ema50_tv": 119.5261134330933,
+      "ema200_tv": 139.71622533547122,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NASDAQ:CME",
+      "ticker": "CME",
+      "sector": "Finance",
+      "ema50_tv": 305.1517157823969,
+      "ema200_tv": 285.69792012866037,
       "nextEarnings": 1801656000
-    },
-    {
-      "tv": "NASDAQ:MAR",
-      "ticker": "MAR",
-      "sector": "Consumer Services",
-      "ema50_tv": 403.77613545281866,
-      "ema200_tv": 366.7054230714443,
-      "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NYSE:SO",
-      "ticker": "SO",
-      "sector": "Utilities",
-      "ema50_tv": 92.59315747172927,
-      "ema200_tv": 91.83741784947964,
-      "nextEarnings": 1802952000
     },
     {
       "tv": "NASDAQ:ABNB",
       "ticker": "ABNB",
       "sector": "Consumer Services",
-      "ema50_tv": 175.3721253402553,
-      "ema200_tv": 158.28216329120428,
+      "ema50_tv": 177.63450329152744,
+      "ema200_tv": 160.07373451476943,
       "nextEarnings": 1802779200
     },
     {
-      "tv": "NYSE:CVS",
-      "ticker": "CVS",
-      "sector": "Retail Trade",
-      "ema50_tv": 86.80266531994225,
-      "ema200_tv": 88.04580572188259,
-      "nextEarnings": 1802865600
+      "tv": "NYSE:NEM",
+      "ticker": "NEM",
+      "sector": "Non-Energy Minerals",
+      "ema50_tv": 110.24752157278208,
+      "ema200_tv": 108.36871495345835,
+      "nextEarnings": 1803556800
     },
     {
-      "tv": "NYSE:SNOW",
-      "ticker": "SNOW",
-      "sector": "Technology Services",
-      "ema50_tv": 298.67456707739507,
-      "ema200_tv": 271.44631030201134,
-      "nextEarnings": 1804075200
+      "tv": "NYSE:SO",
+      "ticker": "SO",
+      "sector": "Utilities",
+      "ema50_tv": 92.54087807502158,
+      "ema200_tv": 91.8785601408757,
+      "nextEarnings": 1802952000
+    },
+    {
+      "tv": "NASDAQ:MAR",
+      "ticker": "MAR",
+      "sector": "Consumer Services",
+      "ema50_tv": 404.9718299568788,
+      "ema200_tv": 369.58722969265284,
+      "nextEarnings": 1802779200
     },
     {
       "tv": "NYSE:COF",
       "ticker": "COF",
       "sector": "Finance",
-      "ema50_tv": 192.604509505152,
-      "ema200_tv": 200.42605990567344,
-      "nextEarnings": 1800964800
+      "ema50_tv": 186.62885792973162,
+      "ema200_tv": 198.25212776016087,
+      "nextEarnings": 1800997500
+    },
+    {
+      "tv": "NYSE:SNOW",
+      "ticker": "SNOW",
+      "sector": "Technology Services",
+      "ema50_tv": 294.2036131319866,
+      "ema200_tv": 272.0491214644663,
+      "nextEarnings": 1804075200
+    },
+    {
+      "tv": "NYSE:HCA",
+      "ticker": "HCA",
+      "sector": "Health Services",
+      "ema50_tv": 470.67815162827424,
+      "ema200_tv": 446.10253855352295,
+      "nextEarnings": 1801569600
+    },
+    {
+      "tv": "NYSE:CVS",
+      "ticker": "CVS",
+      "sector": "Retail Trade",
+      "ema50_tv": 85.0500880922571,
+      "ema200_tv": 87.4850219216649,
+      "nextEarnings": 1802865600
+    },
+    {
+      "tv": "NYSE:PWR",
+      "ticker": "PWR",
+      "sector": "Industrial Services",
+      "ema50_tv": 616.0964286835033,
+      "ema200_tv": 606.9603639690712,
+      "nextEarnings": 1803556800
     },
     {
       "tv": "NASDAQ:MRNA",
       "ticker": "MRNA",
       "sector": "Health Technology",
-      "ema50_tv": 215.58374180517993,
-      "ema200_tv": 134.63854004892687,
+      "ema50_tv": 219.8001563164537,
+      "ema200_tv": 141.29899426073482,
       "nextEarnings": 1803556800
     },
     {
       "tv": "NYSE:MRSH",
       "ticker": "MRSH",
       "sector": "Finance",
-      "ema50_tv": 201.23489661616844,
-      "ema200_tv": 188.29908741256077,
+      "ema50_tv": 202.94358450519417,
+      "ema200_tv": 189.65559633183332,
       "nextEarnings": 1801137600
-    },
-    {
-      "tv": "NASDAQ:SNDK",
-      "ticker": "SNDK",
-      "sector": "Electronic Technology",
-      "ema50_tv": 129.42390322824423,
-      "ema200_tv": 143.40761156867956,
-      "nextEarnings": 1801742400
     },
     {
       "tv": "NYSE:DUK",
       "ticker": "DUK",
       "sector": "Utilities",
-      "ema50_tv": 126.85997361317922,
-      "ema200_tv": 124.14413863706662,
+      "ema50_tv": 126.7884124414733,
+      "ema200_tv": 124.3151705870286,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NYSE:ICE",
+      "ticker": "ICE",
+      "sector": "Finance",
+      "ema50_tv": 171.25221774907317,
+      "ema200_tv": 160.99035542207156,
       "nextEarnings": 1802347200
     },
     {
       "tv": "NYSE:GD",
       "ticker": "GD",
       "sector": "Electronic Technology",
-      "ema50_tv": 359.33329898024556,
-      "ema200_tv": 353.6683642247921,
+      "ema50_tv": 361.5660225508741,
+      "ema200_tv": 354.6998414753709,
       "nextEarnings": 1801051200
-    },
-    {
-      "tv": "NYSE:ICE",
-      "ticker": "ICE",
-      "sector": "Finance",
-      "ema50_tv": 169.17739707551598,
-      "ema200_tv": 159.76538382922055,
-      "nextEarnings": 1802347200
-    },
-    {
-      "tv": "NYSE:BNY",
-      "ticker": "BNY",
-      "sector": "Finance",
-      "ema50_tv": 148.49679769804447,
-      "ema200_tv": 141.80103902545758,
-      "nextEarnings": 1800012600
-    },
-    {
-      "tv": "NYSE:MMM",
-      "ticker": "MMM",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 180.74452446512834,
-      "ema200_tv": 168.57050214843503,
-      "nextEarnings": 1800964800
-    },
-    {
-      "tv": "NYSE:MPC",
-      "ticker": "MPC",
-      "sector": "Energy Minerals",
-      "ema50_tv": 392.3842512135738,
-      "ema200_tv": 330.49186013686,
-      "nextEarnings": 1801569600
-    },
-    {
-      "tv": "NYSE:UPS",
-      "ticker": "UPS",
-      "sector": "Transportation",
-      "ema50_tv": 108.38009485632504,
-      "ema200_tv": 104.82894720997527,
-      "nextEarnings": 1801569600
-    },
-    {
-      "tv": "NYSE:HCA",
-      "ticker": "HCA",
-      "sector": "Health Services",
-      "ema50_tv": 468.2373029670399,
-      "ema200_tv": 443.77801364574447,
-      "nextEarnings": 1801569600
-    },
-    {
-      "tv": "NASDAQ:CMCSA",
-      "ticker": "CMCSA",
-      "sector": "Consumer Services",
-      "ema50_tv": 24.37342314431156,
-      "ema200_tv": 25.323131610103527,
-      "nextEarnings": 1801137600
-    },
-    {
-      "tv": "NYSE:WM",
-      "ticker": "WM",
-      "sector": "Industrial Services",
-      "ema50_tv": 234.96233320898054,
-      "ema200_tv": 226.98122640561195,
-      "nextEarnings": 1801656000
     },
     {
       "tv": "NYSE:VLO",
       "ticker": "VLO",
       "sector": "Energy Minerals",
-      "ema50_tv": 365.82239196743524,
-      "ema200_tv": 314.77110226692025,
+      "ema50_tv": 358.9336018279254,
+      "ema200_tv": 316.32272310520534,
       "nextEarnings": 1801135800
-    },
-    {
-      "tv": "NYSE:PSX",
-      "ticker": "PSX",
-      "sector": "Energy Minerals",
-      "ema50_tv": 254.990079714601,
-      "ema200_tv": 219.62034144384856,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NASDAQ:CSX",
-      "ticker": "CSX",
-      "sector": "Transportation",
-      "ema50_tv": 50.50994860881381,
-      "ema200_tv": 46.942480874816205,
-      "nextEarnings": 1801051200
-    },
-    {
-      "tv": "NYSE:PWR",
-      "ticker": "PWR",
-      "sector": "Industrial Services",
-      "ema50_tv": 618.257444582035,
-      "ema200_tv": 606.7986340351956,
-      "nextEarnings": 1803556800
     },
     {
       "tv": "NYSE:GLW",
       "ticker": "GLW",
       "sector": "Electronic Technology",
-      "ema50_tv": 123.1373558426762,
-      "ema200_tv": 137.40972115113334,
+      "ema50_tv": 118.50400962136872,
+      "ema200_tv": 135.15672764836157,
       "nextEarnings": 1801656000
     },
     {
-      "tv": "NYSE:WMB",
-      "ticker": "WMB",
-      "sector": "Industrial Services",
-      "ema50_tv": 70.14315438371874,
-      "ema200_tv": 70.24214275993671,
-      "nextEarnings": 1803297600
-    },
-    {
-      "tv": "NYSE:MSI",
-      "ticker": "MSI",
-      "sector": "Electronic Technology",
-      "ema50_tv": 510.65135218916515,
-      "ema200_tv": 463.10069369295917,
-      "nextEarnings": 1802347200
+      "tv": "NYSE:MPC",
+      "ticker": "MPC",
+      "sector": "Energy Minerals",
+      "ema50_tv": 381.7350177919908,
+      "ema200_tv": 331.7523314300161,
+      "nextEarnings": 1801569600
     },
     {
       "tv": "NYSE:HWM",
       "ticker": "HWM",
       "sector": "Electronic Technology",
-      "ema50_tv": 222.36165294762802,
-      "ema200_tv": 233.0607540337645,
+      "ema50_tv": 225.27561269984696,
+      "ema200_tv": 233.12947018691992,
       "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NYSE:TT",
-      "ticker": "TT",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 427.218958140598,
-      "ema200_tv": 441.39333730330776,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NYSE:NOW",
-      "ticker": "NOW",
-      "sector": "Technology Services",
-      "ema50_tv": 108.42665942348968,
-      "ema200_tv": 121.20835376643255,
-      "nextEarnings": 1801051200
-    },
-    {
-      "tv": "NYSE:EMR",
-      "ticker": "EMR",
-      "sector": "Electronic Technology",
-      "ema50_tv": 161.61175639083964,
-      "ema200_tv": 151.4230255827586,
-      "nextEarnings": 1802260800
-    },
-    {
-      "tv": "NYSE:RCL",
-      "ticker": "RCL",
-      "sector": "Consumer Services",
-      "ema50_tv": 307.438192633416,
-      "ema200_tv": 291.9879848218575,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NASDAQ:CTAS",
-      "ticker": "CTAS",
-      "sector": "Commercial Services",
-      "ema50_tv": 217.49139004304578,
-      "ema200_tv": 201.9379570287052,
-      "nextEarnings": 1797514200
-    },
-    {
-      "tv": "NYSE:USB",
-      "ticker": "USB",
-      "sector": "Finance",
-      "ema50_tv": 58.86443497036509,
-      "ema200_tv": 57.93284469160483,
-      "nextEarnings": 1800013500
-    },
-    {
-      "tv": "NYSE:ECL",
-      "ticker": "ECL",
-      "sector": "Process Industries",
-      "ema50_tv": 298.8675915673992,
-      "ema200_tv": 282.5791457936367,
-      "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NYSE:AMT",
-      "ticker": "AMT",
-      "sector": "Finance",
-      "ema50_tv": 182.93915053172273,
-      "ema200_tv": 180.4360348621789,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:BAM",
-      "ticker": "BAM",
-      "sector": "Finance",
-      "ema50_tv": 50.60895305452902,
-      "ema200_tv": 49.45634005884306,
-      "nextEarnings": 1802260800
-    },
-    {
-      "tv": "NASDAQ:MNST",
-      "ticker": "MNST",
-      "sector": "Consumer Non-Durables",
-      "ema50_tv": 44.68778316352444,
-      "ema200_tv": 43.24393928773219,
-      "nextEarnings": 1804161600
-    },
-    {
-      "tv": "NASDAQ:ADBE",
-      "ticker": "ADBE",
-      "sector": "Technology Services",
-      "ema50_tv": 236.75683428953977,
-      "ema200_tv": 257.0056384953043,
-      "nextEarnings": 1796850300
-    },
-    {
-      "tv": "NYSE:SHW",
-      "ticker": "SHW",
-      "sector": "Process Industries",
-      "ema50_tv": 345.6636385269731,
-      "ema200_tv": 337.5851722171368,
-      "nextEarnings": 1801137600
-    },
-    {
-      "tv": "NYSE:CVNA",
-      "ticker": "CVNA",
-      "sector": "Retail Trade",
-      "ema50_tv": 68.95654492145307,
-      "ema200_tv": 68.47893562444483,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NASDAQ:MDLZ",
-      "ticker": "MDLZ",
-      "sector": "Consumer Non-Durables",
-      "ema50_tv": 65.03083890770759,
-      "ema200_tv": 62.32904782557337,
-      "nextEarnings": 1801137600
     },
     {
       "tv": "NASDAQ:CEG",
       "ticker": "CEG",
       "sector": "Utilities",
-      "ema50_tv": 259.66986500958774,
-      "ema200_tv": 275.42188279331356,
+      "ema50_tv": 255.7317243271837,
+      "ema200_tv": 273.22745089240544,
       "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NYSE:PSX",
+      "ticker": "PSX",
+      "sector": "Energy Minerals",
+      "ema50_tv": 251.00740556066856,
+      "ema200_tv": 220.9237122995611,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NYSE:MMM",
+      "ticker": "MMM",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 181.3204451353681,
+      "ema200_tv": 169.56796693119713,
+      "nextEarnings": 1800964800
+    },
+    {
+      "tv": "NYSE:BNY",
+      "ticker": "BNY",
+      "sector": "Finance",
+      "ema50_tv": 145.84251313969236,
+      "ema200_tv": 141.52548247915925,
+      "nextEarnings": 1800012600
+    },
+    {
+      "tv": "NYSE:WM",
+      "ticker": "WM",
+      "sector": "Industrial Services",
+      "ema50_tv": 235.84889021730973,
+      "ema200_tv": 227.7798361889951,
+      "nextEarnings": 1801656000
+    },
+    {
+      "tv": "NYSE:UPS",
+      "ticker": "UPS",
+      "sector": "Transportation",
+      "ema50_tv": 108.58441664510757,
+      "ema200_tv": 105.13099749245193,
+      "nextEarnings": 1801569600
+    },
+    {
+      "tv": "NYSE:MSI",
+      "ticker": "MSI",
+      "sector": "Electronic Technology",
+      "ema50_tv": 519.7716925065904,
+      "ema200_tv": 468.8410139449165,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NYSE:AMT",
+      "ticker": "AMT",
+      "sector": "Finance",
+      "ema50_tv": 185.08357959213515,
+      "ema200_tv": 181.18877691012,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NASDAQ:CMCSA",
+      "ticker": "CMCSA",
+      "sector": "Consumer Services",
+      "ema50_tv": 24.79122152924908,
+      "ema200_tv": 25.376537189331653,
+      "nextEarnings": 1801137600
+    },
+    {
+      "tv": "NASDAQ:SNPS",
+      "ticker": "SNPS",
+      "sector": "Technology Services",
+      "ema50_tv": 440.43528126680235,
+      "ema200_tv": 444.64713381844354,
+      "nextEarnings": 1802865600
+    },
+    {
+      "tv": "NASDAQ:CTAS",
+      "ticker": "CTAS",
+      "sector": "Commercial Services",
+      "ema50_tv": 218.3554305062381,
+      "ema200_tv": 203.23057745088047,
+      "nextEarnings": 1806494400
     },
     {
       "tv": "NASDAQ:CDNS",
       "ticker": "CDNS",
       "sector": "Technology Services",
-      "ema50_tv": 315.4446387344002,
-      "ema200_tv": 325.198116976681,
+      "ema50_tv": 313.38537765620686,
+      "ema200_tv": 323.9524777331512,
       "nextEarnings": 1803384000
     },
     {
-      "tv": "NYSE:TRV",
-      "ticker": "TRV",
-      "sector": "Finance",
-      "ema50_tv": 392.8623881371587,
-      "ema200_tv": 352.74675842045247,
+      "tv": "NYSE:WMB",
+      "ticker": "WMB",
+      "sector": "Industrial Services",
+      "ema50_tv": 70.09207159657295,
+      "ema200_tv": 70.22519182308483,
+      "nextEarnings": 1803297600
+    },
+    {
+      "tv": "NYSE:EMR",
+      "ticker": "EMR",
+      "sector": "Electronic Technology",
+      "ema50_tv": 160.15746934757038,
+      "ema200_tv": 151.70947258403731,
+      "nextEarnings": 1802260800
+    },
+    {
+      "tv": "NASDAQ:CSX",
+      "ticker": "CSX",
+      "sector": "Transportation",
+      "ema50_tv": 49.85226207005921,
+      "ema200_tv": 47.00493583920526,
       "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NASDAQ:MNST",
+      "ticker": "MNST",
+      "sector": "Consumer Non-Durables",
+      "ema50_tv": 44.374243170846064,
+      "ema200_tv": 43.25411112350242,
+      "nextEarnings": 1804161600
+    },
+    {
+      "tv": "NYSE:CVNA",
+      "ticker": "CVNA",
+      "sector": "Retail Trade",
+      "ema50_tv": 70.85644858962604,
+      "ema200_tv": 69.03498241541081,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NYSE:TT",
+      "ticker": "TT",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 419.52732083921944,
+      "ema200_tv": 438.3320514832925,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NYSE:JCI",
+      "ticker": "JCI",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 141.20624814644864,
+      "ema200_tv": 139.06260450733592,
+      "nextEarnings": 1801656000
+    },
+    {
+      "tv": "NYSE:ECL",
+      "ticker": "ECL",
+      "sector": "Process Industries",
+      "ema50_tv": 299.239202518622,
+      "ema200_tv": 283.79681254041,
+      "nextEarnings": 1802779200
+    },
+    {
+      "tv": "NYSE:NOW",
+      "ticker": "NOW",
+      "sector": "Technology Services",
+      "ema50_tv": 101.09950334854959,
+      "ema200_tv": 118.32178806133876,
+      "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NYSE:RCL",
+      "ticker": "RCL",
+      "sector": "Consumer Services",
+      "ema50_tv": 310.0353227575701,
+      "ema200_tv": 293.79451010097927,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NYSE:SHW",
+      "ticker": "SHW",
+      "sector": "Process Industries",
+      "ema50_tv": 345.04144161824905,
+      "ema200_tv": 337.9889245540948,
+      "nextEarnings": 1801137600
+    },
+    {
+      "tv": "NYSE:USB",
+      "ticker": "USB",
+      "sector": "Finance",
+      "ema50_tv": 57.22373529775935,
+      "ema200_tv": 57.546727012595596,
+      "nextEarnings": 1800013500
+    },
+    {
+      "tv": "NYSE:KKR",
+      "ticker": "KKR",
+      "sector": "Finance",
+      "ema50_tv": 93.53764759392898,
+      "ema200_tv": 99.83378532611319,
+      "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NYSE:BAM",
+      "ticker": "BAM",
+      "sector": "Finance",
+      "ema50_tv": 50.549236781454624,
+      "ema200_tv": 49.522407358072954,
+      "nextEarnings": 1802260800
+    },
+    {
+      "tv": "NYSE:ELV",
+      "ticker": "ELV",
+      "sector": "Health Services",
+      "ema50_tv": 396.2126686439782,
+      "ema200_tv": 388.42291297436475,
+      "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NASDAQ:MDLZ",
+      "ticker": "MDLZ",
+      "sector": "Consumer Non-Durables",
+      "ema50_tv": 64.75158251140397,
+      "ema200_tv": 62.4396628240826,
+      "nextEarnings": 1801137600
+    },
+    {
+      "tv": "NASDAQ:ADBE",
+      "ticker": "ADBE",
+      "sector": "Technology Services",
+      "ema50_tv": 228.66932472065207,
+      "ema200_tv": 253.40726492641156,
+      "nextEarnings": 1805284800
     },
     {
       "tv": "NASDAQ:HLT",
       "ticker": "HLT",
       "sector": "Consumer Services",
-      "ema50_tv": 356.52339707233756,
-      "ema200_tv": 328.9637699289331,
+      "ema50_tv": 357.08279042223677,
+      "ema200_tv": 331.01310781245655,
       "nextEarnings": 1802865600
     },
     {
       "tv": "NYSE:PNC",
       "ticker": "PNC",
       "sector": "Finance",
-      "ema50_tv": 223.81788276105388,
-      "ema200_tv": 225.45583431027768,
+      "ema50_tv": 217.1335440886767,
+      "ema200_tv": 223.5120388348999,
       "nextEarnings": 1800012600
     },
     {
-      "tv": "NYSE:KKR",
-      "ticker": "KKR",
+      "tv": "NYSE:TRV",
+      "ticker": "TRV",
       "sector": "Finance",
-      "ema50_tv": 95.24124713045929,
-      "ema200_tv": 100.66679659880162,
-      "nextEarnings": 1802174400
-    },
-    {
-      "tv": "NYSE:ELV",
-      "ticker": "ELV",
-      "sector": "Health Services",
-      "ema50_tv": 405.31505913300845,
-      "ema200_tv": 389.86543956796766,
-      "nextEarnings": 1801051200
-    },
-    {
-      "tv": "NYSE:JCI",
-      "ticker": "JCI",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 142.94079953781713,
-      "ema200_tv": 139.29933880487516,
-      "nextEarnings": 1801656000
+      "ema50_tv": 390.0230227930099,
+      "ema200_tv": 354.70952513117606,
+      "nextEarnings": 1801051020
     },
     {
       "tv": "NYSE:ITW",
       "ticker": "ITW",
       "sector": "Producer Manufacturing",
-      "ema50_tv": 280.2900777758186,
-      "ema200_tv": 272.4547130655448,
+      "ema50_tv": 278.4738183055588,
+      "ema200_tv": 272.50079585974623,
       "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NASDAQ:SNPS",
-      "ticker": "SNPS",
-      "sector": "Technology Services",
-      "ema50_tv": 436.684362231001,
-      "ema200_tv": 444.1375339749625,
-      "nextEarnings": 1802865600
     },
     {
       "tv": "NYSE:CL",
       "ticker": "CL",
       "sector": "Consumer Non-Durables",
-      "ema50_tv": 95.74575636045616,
-      "ema200_tv": 91.20464500349846,
+      "ema50_tv": 95.82260423941534,
+      "ema200_tv": 91.54020371623635,
       "nextEarnings": 1800619200
-    },
-    {
-      "tv": "NYSE:TGT",
-      "ticker": "TGT",
-      "sector": "Retail Trade",
-      "ema50_tv": 163.2038941004583,
-      "ema200_tv": 144.029881105139,
-      "nextEarnings": 1803988800
-    },
-    {
-      "tv": "NYSE:EOG",
-      "ticker": "EOG",
-      "sector": "Energy Minerals",
-      "ema50_tv": 150.63399512182943,
-      "ema200_tv": 141.22340602164655,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:RSG",
-      "ticker": "RSG",
-      "sector": "Industrial Services",
-      "ema50_tv": 240.6478547621188,
-      "ema200_tv": 225.7616711687236,
-      "nextEarnings": 1803384000
     },
     {
       "tv": "NASDAQ:DASH",
       "ticker": "DASH",
       "sector": "Transportation",
-      "ema50_tv": 178.40141310893011,
-      "ema200_tv": 187.66099194196912,
+      "ema50_tv": 176.24558492079228,
+      "ema200_tv": 186.44194527793283,
+      "nextEarnings": 1802952000
+    },
+    {
+      "tv": "NYSE:TGT",
+      "ticker": "TGT",
+      "sector": "Retail Trade",
+      "ema50_tv": 163.352230174458,
+      "ema200_tv": 145.37744622743855,
+      "nextEarnings": 1803988800
+    },
+    {
+      "tv": "NYSE:RSG",
+      "ticker": "RSG",
+      "sector": "Industrial Services",
+      "ema50_tv": 241.46067429847787,
+      "ema200_tv": 227.0047728695947,
+      "nextEarnings": 1803384000
+    },
+    {
+      "tv": "NYSE:VRT",
+      "ticker": "VRT",
+      "sector": "Electronic Technology",
+      "ema50_tv": 201.00765652952055,
+      "ema200_tv": 233.07310620502514,
+      "nextEarnings": 1803470400
+    },
+    {
+      "tv": "NASDAQ:DDOG",
+      "ticker": "DDOG",
+      "sector": "Technology Services",
+      "ema50_tv": 200.54752282451676,
+      "ema200_tv": 205.09134370317656,
       "nextEarnings": 1802952000
     },
     {
       "tv": "NYSE:FCX",
       "ticker": "FCX",
       "sector": "Non-Energy Minerals",
-      "ema50_tv": 59.420150308883976,
-      "ema200_tv": 61.832730881667345,
+      "ema50_tv": 57.1433135634865,
+      "ema200_tv": 61.0449475503454,
       "nextEarnings": 1801051200
     },
     {
       "tv": "NASDAQ:INTU",
       "ticker": "INTU",
       "sector": "Technology Services",
-      "ema50_tv": 306.9126542581497,
-      "ema200_tv": 363.5860739234457,
+      "ema50_tv": 299.36444919027997,
+      "ema200_tv": 357.6807565445311,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NYSE:EOG",
+      "ticker": "EOG",
+      "sector": "Energy Minerals",
+      "ema50_tv": 148.12090447406933,
+      "ema200_tv": 141.18271400531532,
       "nextEarnings": 1803556800
     },
     {
       "tv": "NYSE:SPG",
       "ticker": "SPG",
       "sector": "Finance",
-      "ema50_tv": 222.92499550778572,
-      "ema200_tv": 210.4974677593893,
+      "ema50_tv": 223.27274351104944,
+      "ema200_tv": 211.44885521189158,
       "nextEarnings": 1802088000
-    },
-    {
-      "tv": "NYSE:AJG",
-      "ticker": "AJG",
-      "sector": "Finance",
-      "ema50_tv": 272.2502886198509,
-      "ema200_tv": 253.63508499475975,
-      "nextEarnings": 1801137600
     },
     {
       "tv": "NYSE:KMI",
       "ticker": "KMI",
       "sector": "Industrial Services",
-      "ema50_tv": 32.165343266907286,
-      "ema200_tv": 31.532329989957464,
+      "ema50_tv": 31.996922154007926,
+      "ema200_tv": 31.53007659030849,
       "nextEarnings": 1800446400
+    },
+    {
+      "tv": "NYSE:AJG",
+      "ticker": "AJG",
+      "sector": "Finance",
+      "ema50_tv": 273.3145302068047,
+      "ema200_tv": 255.19742938062467,
+      "nextEarnings": 1801137600
     },
     {
       "tv": "NYSE:NSC",
       "ticker": "NSC",
       "sector": "Transportation",
-      "ema50_tv": 328.17570863214667,
-      "ema200_tv": 318.07709006699537,
+      "ema50_tv": 325.527618993743,
+      "ema200_tv": 318.0495991986637,
       "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NASDAQ:GM",
+      "ticker": "GM",
+      "sector": "Consumer Durables",
+      "ema50_tv": 83.50223583839764,
+      "ema200_tv": 80.5811406406457,
+      "nextEarnings": 1801049400
+    },
+    {
+      "tv": "NYSE:FDX",
+      "ticker": "FDX",
+      "sector": "Transportation",
+      "ema50_tv": 308.23910652925395,
+      "ema200_tv": 298.83882743676077,
+      "nextEarnings": 1801569600
     },
     {
       "tv": "NASDAQ:HON",
       "ticker": "HON",
       "sector": "Producer Manufacturing",
-      "ema50_tv": 222.74629350118323,
-      "ema200_tv": 223.50634623658127,
+      "ema50_tv": 222.99015925761327,
+      "ema200_tv": 223.544374882607,
       "nextEarnings": 1801742400
     },
     {
       "tv": "NASDAQ:ORLY",
       "ticker": "ORLY",
       "sector": "Retail Trade",
-      "ema50_tv": 90.84177792211466,
-      "ema200_tv": 90.47505297274029,
+      "ema50_tv": 90.30248816151901,
+      "ema200_tv": 90.3583401831557,
       "nextEarnings": 1802260800
-    },
-    {
-      "tv": "NYSE:FDX",
-      "ticker": "FDX",
-      "sector": "Transportation",
-      "ema50_tv": 311.88179952903636,
-      "ema200_tv": 298.9609351800292,
-      "nextEarnings": 1801569600
-    },
-    {
-      "tv": "NYSE:AON",
-      "ticker": "AON",
-      "sector": "Finance",
-      "ema50_tv": 325.8179488340007,
-      "ema200_tv": 328.14989738018414,
-      "nextEarnings": 1801224000
-    },
-    {
-      "tv": "NYSE:SLB",
-      "ticker": "SLB",
-      "sector": "Industrial Services",
-      "ema50_tv": 49.97514168701668,
-      "ema200_tv": 49.6497743854358,
-      "nextEarnings": 1800014400
-    },
-    {
-      "tv": "NASDAQ:GM",
-      "ticker": "GM",
-      "sector": "Consumer Durables",
-      "ema50_tv": 83.76036989299291,
-      "ema200_tv": 80.42706006552922,
-      "nextEarnings": 1801049400
-    },
-    {
-      "tv": "NYSE:CI",
-      "ticker": "CI",
-      "sector": "Health Services",
-      "ema50_tv": 283.0750918874575,
-      "ema200_tv": 284.2749169396282,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NYSE:APO",
-      "ticker": "APO",
-      "sector": "Finance",
-      "ema50_tv": 119.90593567772218,
-      "ema200_tv": 123.97092575177834,
-      "nextEarnings": 1802347200
-    },
-    {
-      "tv": "NYSE:COR",
-      "ticker": "COR",
-      "sector": "Distribution Services",
-      "ema50_tv": 340.31585718813153,
-      "ema200_tv": 322.39850550134344,
-      "nextEarnings": 1801656000
-    },
-    {
-      "tv": "NYSE:APD",
-      "ticker": "APD",
-      "sector": "Process Industries",
-      "ema50_tv": 306.9463653182089,
-      "ema200_tv": 295.0571763992205,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NYSE:VRT",
-      "ticker": "VRT",
-      "sector": "Electronic Technology",
-      "ema50_tv": 208.74319737870798,
-      "ema200_tv": 237.1453191240259,
-      "nextEarnings": 1803470400
-    },
-    {
-      "tv": "NASDAQ:AEP",
-      "ticker": "AEP",
-      "sector": "Utilities",
-      "ema50_tv": 127.02604871965896,
-      "ema200_tv": 125.72543940259514,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NASDAQ:DDOG",
-      "ticker": "DDOG",
-      "sector": "Technology Services",
-      "ema50_tv": 206.30781299115063,
-      "ema200_tv": 206.74386537171767,
-      "nextEarnings": 1802952000
-    },
-    {
-      "tv": "NYSE:TRGP",
-      "ticker": "TRGP",
-      "sector": "Utilities",
-      "ema50_tv": 291.7744314357196,
-      "ema200_tv": 266.45231075989705,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:LNG",
-      "ticker": "LNG",
-      "sector": "Industrial Services",
-      "ema50_tv": 298.52230755132337,
-      "ema200_tv": 269.6364338594098,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NASDAQ:KMB",
-      "ticker": "KMB",
-      "sector": "Consumer Non-Durables",
-      "ema50_tv": 106.9648328305995,
-      "ema200_tv": 106.34000574099713,
-      "nextEarnings": 1801051200
-    },
-    {
-      "tv": "NYSE:ALL",
-      "ticker": "ALL",
-      "sector": "Finance",
-      "ema50_tv": 258.68654457998724,
-      "ema200_tv": 240.14259710555277,
-      "nextEarnings": 1801656000
-    },
-    {
-      "tv": "NASDAQ:NDAQ",
-      "ticker": "NDAQ",
-      "sector": "Finance",
-      "ema50_tv": 104.49013120526907,
-      "ema200_tv": 95.69898956951661,
-      "nextEarnings": 1801656000
     },
     {
       "tv": "NASDAQ:NXPI",
       "ticker": "NXPI",
       "sector": "Electronic Technology",
-      "ema50_tv": 251.56688494611663,
-      "ema200_tv": 246.4203642970696,
+      "ema50_tv": 252.02567084405464,
+      "ema200_tv": 246.88650875672369,
       "nextEarnings": 1801483200
+    },
+    {
+      "tv": "NASDAQ:AEP",
+      "ticker": "AEP",
+      "sector": "Utilities",
+      "ema50_tv": 126.04747117685058,
+      "ema200_tv": 125.54732125726933,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NYSE:AON",
+      "ticker": "AON",
+      "sector": "Finance",
+      "ema50_tv": 324.225265872382,
+      "ema200_tv": 327.5720732335495,
+      "nextEarnings": 1801224000
+    },
+    {
+      "tv": "NYSE:APO",
+      "ticker": "APO",
+      "sector": "Finance",
+      "ema50_tv": 117.59184666321606,
+      "ema200_tv": 123.06478073183423,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NYSE:CI",
+      "ticker": "CI",
+      "sector": "Health Services",
+      "ema50_tv": 276.56876241578647,
+      "ema200_tv": 282.4179909813523,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NYSE:COR",
+      "ticker": "COR",
+      "sector": "Distribution Services",
+      "ema50_tv": 343.9835589163955,
+      "ema200_tv": 324.64206742513835,
+      "nextEarnings": 1801656000
     },
     {
       "tv": "NYSE:BSX",
       "ticker": "BSX",
       "sector": "Health Technology",
-      "ema50_tv": 44.363901339969246,
-      "ema200_tv": 53.947609397269396,
-      "nextEarnings": 1801656000
-    },
-    {
-      "tv": "NYSE:DLR",
-      "ticker": "DLR",
-      "sector": "Finance",
-      "ema50_tv": 175.08832301422873,
-      "ema200_tv": 179.2852890505602,
-      "nextEarnings": 1802952000
-    },
-    {
-      "tv": "NYSE:MET",
-      "ticker": "MET",
-      "sector": "Finance",
-      "ema50_tv": 99.31699671847264,
-      "ema200_tv": 91.81396452985588,
+      "ema50_tv": 44.44563171494899,
+      "ema200_tv": 53.31884127952346,
       "nextEarnings": 1801656000
     },
     {
       "tv": "NASDAQ:HOOD",
       "ticker": "HOOD",
       "sector": "Finance",
-      "ema50_tv": 83.68662930449517,
-      "ema200_tv": 93.01085140730218,
+      "ema50_tv": 79.92235733440927,
+      "ema200_tv": 91.3432456539023,
       "nextEarnings": 1802779200
     },
     {
-      "tv": "NYSE:CAH",
-      "ticker": "CAH",
-      "sector": "Distribution Services",
-      "ema50_tv": 261.21666816914154,
-      "ema200_tv": 232.32885338296407,
+      "tv": "NYSE:DLR",
+      "ticker": "DLR",
+      "sector": "Finance",
+      "ema50_tv": 172.84801613876078,
+      "ema200_tv": 178.3753560375192,
+      "nextEarnings": 1802952000
+    },
+    {
+      "tv": "NYSE:APD",
+      "ticker": "APD",
+      "sector": "Process Industries",
+      "ema50_tv": 303.26683480321134,
+      "ema200_tv": 294.8717433634817,
       "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NYSE:TRGP",
+      "ticker": "TRGP",
+      "sector": "Utilities",
+      "ema50_tv": 293.1971737335422,
+      "ema200_tv": 268.57890092243275,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NYSE:SLB",
+      "ticker": "SLB",
+      "sector": "Industrial Services",
+      "ema50_tv": 48.51597950464658,
+      "ema200_tv": 49.27552947293592,
+      "nextEarnings": 1800014400
+    },
+    {
+      "tv": "NASDAQ:LITE",
+      "ticker": "LITE",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 663.4539741550858,
+      "ema200_tv": 711.9416911079974,
+      "nextEarnings": 1802347200
     },
     {
       "tv": "NASDAQ:ROST",
       "ticker": "ROST",
       "sector": "Retail Trade",
-      "ema50_tv": 223.74928959528046,
-      "ema200_tv": 219.3794736617206,
+      "ema50_tv": 216.4867023516124,
+      "ema200_tv": 217.65622596086692,
       "nextEarnings": 1804593600
+    },
+    {
+      "tv": "NASDAQ:KMB",
+      "ticker": "KMB",
+      "sector": "Consumer Non-Durables",
+      "ema50_tv": 106.22165778013806,
+      "ema200_tv": 106.1816412186259,
+      "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NYSE:BE",
+      "ticker": "BE",
+      "sector": "Electronic Technology",
+      "ema50_tv": 202.92806484076002,
+      "ema200_tv": 206.31648562436263,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NYSE:LNG",
+      "ticker": "LNG",
+      "sector": "Industrial Services",
+      "ema50_tv": 301.47833340848246,
+      "ema200_tv": 272.43552323370955,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NYSE:ALL",
+      "ticker": "ALL",
+      "sector": "Finance",
+      "ema50_tv": 257.161603561284,
+      "ema200_tv": 240.99526029438516,
+      "nextEarnings": 1801656000
     },
     {
       "tv": "NYSE:HPE",
       "ticker": "HPE",
       "sector": "Electronic Technology",
-      "ema50_tv": 50.6074561781882,
-      "ema200_tv": 45.43128959294258,
+      "ema50_tv": 49.02009995679472,
+      "ema200_tv": 45.340991523959815,
       "nextEarnings": 1803988800
     },
     {
-      "tv": "NYSE:AFL",
-      "ticker": "AFL",
+      "tv": "NASDAQ:NDAQ",
+      "ticker": "NDAQ",
       "sector": "Finance",
-      "ema50_tv": 122.95712608139753,
-      "ema200_tv": 118.13671981349403,
+      "ema50_tv": 106.05429618260023,
+      "ema200_tv": 96.73326638730613,
       "nextEarnings": 1801656000
     },
     {
-      "tv": "NYSE:CRH",
-      "ticker": "CRH",
-      "sector": "Non-Energy Minerals",
-      "ema50_tv": 92.14752173826635,
-      "ema200_tv": 98.30213489753177,
-      "nextEarnings": 1804161600
+      "tv": "NYSE:NU",
+      "ticker": "NU",
+      "sector": "Finance",
+      "ema50_tv": 12.790113915260614,
+      "ema200_tv": 13.703388813277291,
+      "nextEarnings": 1803556800
     },
     {
       "tv": "NYSE:EW",
       "ticker": "EW",
       "sector": "Health Technology",
-      "ema50_tv": 98.95919687291553,
-      "ema200_tv": 90.10654823158698,
+      "ema50_tv": 100.62262982836971,
+      "ema200_tv": 91.16483247028708,
       "nextEarnings": 1801051200
     },
     {
-      "tv": "NASDAQ:FAST",
-      "ticker": "FAST",
+      "tv": "NYSE:CAH",
+      "ticker": "CAH",
       "sector": "Distribution Services",
-      "ema50_tv": 52.419260197741444,
-      "ema200_tv": 48.95456605183102,
-      "nextEarnings": 1800360000
+      "ema50_tv": 262.284731289731,
+      "ema200_tv": 234.583307929366,
+      "nextEarnings": 1801742400
     },
     {
       "tv": "NYSE:TEL",
       "ticker": "TEL",
       "sector": "Electronic Technology",
-      "ema50_tv": 213.43890654292665,
-      "ema200_tv": 211.19995520200231,
+      "ema50_tv": 211.3055071980466,
+      "ema200_tv": 210.75926197138423,
       "nextEarnings": 1801051200
     },
     {
       "tv": "NYSE:CMI",
       "ticker": "CMI",
       "sector": "Producer Manufacturing",
-      "ema50_tv": 478.7229239461986,
-      "ema200_tv": 539.9154943898714,
+      "ema50_tv": 466.33810977232366,
+      "ema200_tv": 532.3548985445552,
       "nextEarnings": 1802174400
     },
     {
-      "tv": "NYSE:D",
-      "ticker": "D",
-      "sector": "Utilities",
-      "ema50_tv": 66.74253168230727,
-      "ema200_tv": 65.11400940028086,
-      "nextEarnings": 1801828800
+      "tv": "NASDAQ:FAST",
+      "ticker": "FAST",
+      "sector": "Distribution Services",
+      "ema50_tv": 52.299406502894975,
+      "ema200_tv": 49.157535807509795,
+      "nextEarnings": 1800360000
     },
     {
       "tv": "NYSE:NUE",
       "ticker": "NUE",
       "sector": "Non-Energy Minerals",
-      "ema50_tv": 256.8346944673212,
-      "ema200_tv": 233.74570803019992,
-      "nextEarnings": 1801483200
+      "ema50_tv": 255.206090222597,
+      "ema200_tv": 234.8740842387874,
+      "nextEarnings": 1801085400
     },
     {
-      "tv": "NYSE:OKE",
-      "ticker": "OKE",
+      "tv": "NYSE:D",
+      "ticker": "D",
       "sector": "Utilities",
-      "ema50_tv": 90.07788214661065,
-      "ema200_tv": 88.64908185307313,
-      "nextEarnings": 1803902400
+      "ema50_tv": 66.16354714091318,
+      "ema200_tv": 65.0675451155268,
+      "nextEarnings": 1801828800
     },
     {
-      "tv": "NASDAQ:PCAR",
-      "ticker": "PCAR",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 109.44246057463049,
-      "ema200_tv": 114.29827031837864,
-      "nextEarnings": 1800964800
-    },
-    {
-      "tv": "NYSE:BDX",
-      "ticker": "BDX",
-      "sector": "Health Technology",
-      "ema50_tv": 204.69339115259612,
-      "ema200_tv": 179.7375074850552,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NYSE:NU",
-      "ticker": "NU",
-      "sector": "Finance",
-      "ema50_tv": 12.866356799522912,
-      "ema200_tv": 13.786403999206037,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:O",
-      "ticker": "O",
-      "sector": "Finance",
-      "ema50_tv": 58.55446530725406,
-      "ema200_tv": 59.78396077891315,
-      "nextEarnings": 1803384000
-    },
-    {
-      "tv": "NYSE:BE",
-      "ticker": "BE",
-      "sector": "Electronic Technology",
-      "ema50_tv": 207.9212909080438,
-      "ema200_tv": 207.70976774895445,
-      "nextEarnings": 1802347200
-    },
-    {
-      "tv": "NYSE:OXY",
-      "ticker": "OXY",
-      "sector": "Energy Minerals",
-      "ema50_tv": 57.18059074539715,
-      "ema200_tv": 55.80860451052605,
-      "nextEarnings": 1803470400
-    },
-    {
-      "tv": "NYSE:TFC",
-      "ticker": "TFC",
-      "sector": "Finance",
-      "ema50_tv": 48.02479506928583,
-      "ema200_tv": 48.611409628426266,
-      "nextEarnings": 1800455400
-    },
-    {
-      "tv": "NYSE:AME",
-      "ticker": "AME",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 239.0297632260237,
-      "ema200_tv": 232.85985797170434,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NASDAQ:CCEP",
-      "ticker": "CCEP",
-      "sector": "Consumer Non-Durables",
-      "ema50_tv": 114.1334253873496,
-      "ema200_tv": 104.95134593770717,
-      "nextEarnings": 1802934000
-    },
-    {
-      "tv": "NYSE:SRE",
-      "ticker": "SRE",
-      "sector": "Utilities",
-      "ema50_tv": 80.97069543312132,
-      "ema200_tv": 85.27248334733449,
-      "nextEarnings": 1803988800
-    },
-    {
-      "tv": "NASDAQ:MDLN",
-      "ticker": "MDLN",
-      "sector": "Health Technology",
-      "ema50_tv": 37.67822235256573,
-      "ema200_tv": 39.290870623165375,
-      "nextEarnings": 1804075200
-    },
-    {
-      "tv": "NASDAQ:HONA",
-      "ticker": "HONA",
-      "sector": "Electronic Technology",
-      "ema50_tv": 164.11724849248327,
-      "ema200_tv": null,
-      "nextEarnings": 1803470400
-    },
-    {
-      "tv": "NYSE:DAL",
-      "ticker": "DAL",
-      "sector": "Transportation",
-      "ema50_tv": 83.16294989936743,
-      "ema200_tv": 78.74784301034694,
-      "nextEarnings": 1799409600
-    },
-    {
-      "tv": "NYSE:A",
-      "ticker": "A",
-      "sector": "Health Technology",
-      "ema50_tv": 173.82525263648122,
-      "ema200_tv": 151.9549152975893,
-      "nextEarnings": 1803988800
-    },
-    {
-      "tv": "NASDAQ:XEL",
-      "ticker": "XEL",
-      "sector": "Utilities",
-      "ema50_tv": 78.98435048956001,
-      "ema200_tv": 77.71988233210739,
-      "nextEarnings": 1801137600
-    },
-    {
-      "tv": "NYSE:NKE",
-      "ticker": "NKE",
-      "sector": "Consumer Non-Durables",
-      "ema50_tv": 36.76798798554302,
-      "ema200_tv": 43.523453942036,
-      "nextEarnings": 1797542100
-    },
-    {
-      "tv": "NYSE:VMRK",
-      "ticker": "VMRK",
-      "sector": "Finance",
-      "ema50_tv": 64.01657423902367,
-      "ema200_tv": 64.2398471410567,
-      "nextEarnings": 1802347200
-    },
-    {
-      "tv": "NYSE:ETR",
-      "ticker": "ETR",
-      "sector": "Utilities",
-      "ema50_tv": 107.61609007839425,
-      "ema200_tv": 105.78889571598955,
-      "nextEarnings": 1803470400
-    },
-    {
-      "tv": "NYSE:HUM",
-      "ticker": "HUM",
-      "sector": "Health Services",
-      "ema50_tv": 413.1009649407462,
-      "ema200_tv": 358.83944870999596,
-      "nextEarnings": 1802257200
-    },
-    {
-      "tv": "NASDAQ:FANG",
-      "ticker": "FANG",
-      "sector": "Energy Minerals",
-      "ema50_tv": 186.9570809997309,
-      "ema200_tv": 186.2070645193015,
-      "nextEarnings": 1803384000
-    },
-    {
-      "tv": "NASDAQ:LITE",
-      "ticker": "LITE",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 682.9760537396562,
-      "ema200_tv": 720.0026496019997,
-      "nextEarnings": 1802347200
-    },
-    {
-      "tv": "NYSE:KEYS",
-      "ticker": "KEYS",
-      "sector": "Electronic Technology",
-      "ema50_tv": 306.9377826898905,
-      "ema200_tv": 304.6693465123674,
-      "nextEarnings": 1803384000
-    },
-    {
-      "tv": "NYSE:FERG",
-      "ticker": "FERG",
-      "sector": "Distribution Services",
-      "ema50_tv": 244.623344114353,
-      "ema200_tv": 236.51356200852697,
-      "nextEarnings": 1803384000
-    },
-    {
-      "tv": "NASDAQ:ADSK",
-      "ticker": "ADSK",
-      "sector": "Technology Services",
-      "ema50_tv": 244.87336550055528,
-      "ema200_tv": 243.2270827353853,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:DVN",
-      "ticker": "DVN",
-      "sector": "Energy Minerals",
-      "ema50_tv": 45.41162954789575,
-      "ema200_tv": 44.9101897717702,
-      "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NYSE:RBLX",
-      "ticker": "RBLX",
-      "sector": "Technology Services",
-      "ema50_tv": 51.77902315400861,
-      "ema200_tv": 54.81356730910557,
-      "nextEarnings": 1802347200
-    },
-    {
-      "tv": "NYSE:LHX",
-      "ticker": "LHX",
-      "sector": "Electronic Technology",
-      "ema50_tv": 261.5428600283652,
-      "ema200_tv": 278.1446496355223,
-      "nextEarnings": 1801137600
-    },
-    {
-      "tv": "NYSE:VTR",
-      "ticker": "VTR",
-      "sector": "Finance",
-      "ema50_tv": 87.76866185348983,
-      "ema200_tv": 85.89666847537441,
-      "nextEarnings": 1802865600
-    },
-    {
-      "tv": "NYSE:CMG",
-      "ticker": "CMG",
-      "sector": "Consumer Services",
-      "ema50_tv": 35.0205734729706,
-      "ema200_tv": 34.99335529962921,
-      "nextEarnings": 1802174400
-    },
-    {
-      "tv": "NASDAQ:BKR",
-      "ticker": "BKR",
-      "sector": "Industrial Services",
-      "ema50_tv": 51.39622748832003,
-      "ema200_tv": 55.42430635005347,
-      "nextEarnings": 1801051200
-    },
-    {
-      "tv": "NASDAQ:EBAY",
-      "ticker": "EBAY",
-      "sector": "Retail Trade",
-      "ema50_tv": 114.43800692976315,
-      "ema200_tv": 107.20819522312968,
-      "nextEarnings": 1803470400
-    },
-    {
-      "tv": "NASDAQ:PYPL",
-      "ticker": "PYPL",
-      "sector": "Commercial Services",
-      "ema50_tv": 57.08444957503204,
-      "ema200_tv": 55.06727541080617,
-      "nextEarnings": 1802174400
-    },
-    {
-      "tv": "NASDAQ:ZS",
-      "ticker": "ZS",
-      "sector": "Technology Services",
-      "ema50_tv": 226.26549060391795,
-      "ema200_tv": 197.85041057882404,
-      "nextEarnings": 1804161600
-    },
-    {
-      "tv": "NYSE:F",
-      "ticker": "F",
-      "sector": "Consumer Durables",
-      "ema50_tv": 12.199981094926189,
-      "ema200_tv": 12.857045005452573,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NASDAQ:KDP",
-      "ticker": "KDP",
-      "sector": "Consumer Non-Durables",
-      "ema50_tv": 34.477712085993616,
-      "ema200_tv": 31.939420287513016,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:XYZ",
-      "ticker": "XYZ",
-      "sector": "Commercial Services",
-      "ema50_tv": 78.35422177573882,
-      "ema200_tv": 75.23230574731794,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NASDAQ:EXC",
-      "ticker": "EXC",
-      "sector": "Utilities",
-      "ema50_tv": 45.076737368462766,
-      "ema200_tv": 44.971084518632,
-      "nextEarnings": 1803470400
-    },
-    {
-      "tv": "NYSE:VEEV",
-      "ticker": "VEEV",
-      "sector": "Technology Services",
-      "ema50_tv": 282.415414585958,
-      "ema200_tv": 247.09667167678745,
-      "nextEarnings": 1804075200
-    },
-    {
-      "tv": "NASDAQ:NTRA",
-      "ticker": "NTRA",
-      "sector": "Health Technology",
-      "ema50_tv": 335.5563420411397,
-      "ema200_tv": 295.1090145043428,
+      "tv": "NYSE:CRH",
+      "ticker": "CRH",
+      "sector": "Non-Energy Minerals",
+      "ema50_tv": 91.14098756031181,
+      "ema200_tv": 97.6211108448674,
       "nextEarnings": 1804161600
     },
     {
       "tv": "NYSE:COHR",
       "ticker": "COHR",
       "sector": "Electronic Technology",
-      "ema50_tv": 242.09288933727265,
-      "ema200_tv": 262.5159143813941,
+      "ema50_tv": 245.50753085611302,
+      "ema200_tv": 262.0289697539074,
       "nextEarnings": 1802260800
     },
     {
-      "tv": "NYSE:LYV",
-      "ticker": "LYV",
-      "sector": "Consumer Services",
-      "ema50_tv": 179.91055701352266,
-      "ema200_tv": 170.77954853872495,
+      "tv": "NYSE:BDX",
+      "ticker": "BDX",
+      "sector": "Health Technology",
+      "ema50_tv": 205.4044784349867,
+      "ema200_tv": 181.6253791850971,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NYSE:KEYS",
+      "ticker": "KEYS",
+      "sector": "Electronic Technology",
+      "ema50_tv": 306.7022257132383,
+      "ema200_tv": 304.71288162947445,
+      "nextEarnings": 1803384000
+    },
+    {
+      "tv": "NYSE:AFL",
+      "ticker": "AFL",
+      "sector": "Finance",
+      "ema50_tv": 121.1398971702154,
+      "ema200_tv": 117.97481371118802,
+      "nextEarnings": 1801688700
+    },
+    {
+      "tv": "NYSE:MET",
+      "ticker": "MET",
+      "sector": "Finance",
+      "ema50_tv": 96.89267390302015,
+      "ema200_tv": 91.66275776623047,
+      "nextEarnings": 1801656000
+    },
+    {
+      "tv": "NYSE:OKE",
+      "ticker": "OKE",
+      "sector": "Industrial Services",
+      "ema50_tv": 89.69819732679282,
+      "ema200_tv": 88.64846760154295,
+      "nextEarnings": 1803902400
+    },
+    {
+      "tv": "NYSE:O",
+      "ticker": "O",
+      "sector": "Finance",
+      "ema50_tv": 58.58543161193612,
+      "ema200_tv": 59.710431101760264,
+      "nextEarnings": 1803384000
+    },
+    {
+      "tv": "NASDAQ:MDLN",
+      "ticker": "MDLN",
+      "sector": "Health Technology",
+      "ema50_tv": 38.475298533555545,
+      "ema200_tv": 39.400279586420744,
+      "nextEarnings": 1804075200
+    },
+    {
+      "tv": "NYSE:AME",
+      "ticker": "AME",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 236.84358237560315,
+      "ema200_tv": 232.6689404618602,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NASDAQ:HONA",
+      "ticker": "HONA",
+      "sector": "Electronic Technology",
+      "ema50_tv": 164.43079901170913,
+      "ema200_tv": null,
+      "nextEarnings": 1803470400
+    },
+    {
+      "tv": "NASDAQ:PCAR",
+      "ticker": "PCAR",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 108.24059584672857,
+      "ema200_tv": 113.60154605654779,
+      "nextEarnings": 1800964800
+    },
+    {
+      "tv": "NYSE:DAL",
+      "ticker": "DAL",
+      "sector": "Transportation",
+      "ema50_tv": 82.70295573001529,
+      "ema200_tv": 78.92281151618381,
+      "nextEarnings": 1799409600
+    },
+    {
+      "tv": "NYSE:A",
+      "ticker": "A",
+      "sector": "Health Technology",
+      "ema50_tv": 175.16806949859568,
+      "ema200_tv": 153.79868065343103,
+      "nextEarnings": 1803988800
+    },
+    {
+      "tv": "NYSE:HUM",
+      "ticker": "HUM",
+      "sector": "Health Services",
+      "ema50_tv": 414.98600822085905,
+      "ema200_tv": 363.02323567502503,
+      "nextEarnings": 1802257200
+    },
+    {
+      "tv": "NYSE:SRE",
+      "ticker": "SRE",
+      "sector": "Utilities",
+      "ema50_tv": 80.33959559797646,
+      "ema200_tv": 84.81041410792379,
+      "nextEarnings": 1803988800
+    },
+    {
+      "tv": "NYSE:VMRK",
+      "ticker": "VMRK",
+      "sector": "Finance",
+      "ema50_tv": 64.51718714587892,
+      "ema200_tv": 64.36250571343331,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NASDAQ:CCEP",
+      "ticker": "CCEP",
+      "sector": "Consumer Non-Durables",
+      "ema50_tv": 115.06802088750882,
+      "ema200_tv": 105.83607001653492,
+      "nextEarnings": 1802934000
+    },
+    {
+      "tv": "NYSE:RBLX",
+      "ticker": "RBLX",
+      "sector": "Technology Services",
+      "ema50_tv": 56.38732625431409,
+      "ema200_tv": 55.88286155437048,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NYSE:NKE",
+      "ticker": "NKE",
+      "sector": "Consumer Non-Durables",
+      "ema50_tv": 36.13450751626579,
+      "ema200_tv": 42.89283042385701,
+      "nextEarnings": 1805976000
+    },
+    {
+      "tv": "NYSE:TFC",
+      "ticker": "TFC",
+      "sector": "Finance",
+      "ema50_tv": 46.52233431786073,
+      "ema200_tv": 48.15972748091477,
+      "nextEarnings": 1800455400
+    },
+    {
+      "tv": "NASDAQ:XEL",
+      "ticker": "XEL",
+      "sector": "Utilities",
+      "ema50_tv": 78.5639154389621,
+      "ema200_tv": 77.69058927705699,
+      "nextEarnings": 1801137600
+    },
+    {
+      "tv": "NYSE:ETR",
+      "ticker": "ETR",
+      "sector": "Utilities",
+      "ema50_tv": 106.3292209052638,
+      "ema200_tv": 105.56091950475299,
+      "nextEarnings": 1803470400
+    },
+    {
+      "tv": "NYSE:OXY",
+      "ticker": "OXY",
+      "sector": "Energy Minerals",
+      "ema50_tv": 55.44856972531731,
+      "ema200_tv": 55.42932093070627,
+      "nextEarnings": 1803470400
+    },
+    {
+      "tv": "NYSE:VTR",
+      "ticker": "VTR",
+      "sector": "Finance",
+      "ema50_tv": 88.0036062630124,
+      "ema200_tv": 86.08764517287362,
+      "nextEarnings": 1802865600
+    },
+    {
+      "tv": "NYSE:LHX",
+      "ticker": "LHX",
+      "sector": "Electronic Technology",
+      "ema50_tv": 261.70917449565985,
+      "ema200_tv": 277.0794547937279,
+      "nextEarnings": 1801137600
+    },
+    {
+      "tv": "NASDAQ:NTRA",
+      "ticker": "NTRA",
+      "sector": "Health Technology",
+      "ema50_tv": 327.23102922957764,
+      "ema200_tv": 295.4862722025697,
+      "nextEarnings": 1804161600
+    },
+    {
+      "tv": "NASDAQ:KDP",
+      "ticker": "KDP",
+      "sector": "Consumer Non-Durables",
+      "ema50_tv": 34.093818092611656,
+      "ema200_tv": 32.006552052292705,
       "nextEarnings": 1803556800
     },
     {
-      "tv": "NYSE:YUM",
-      "ticker": "YUM",
-      "sector": "Consumer Services",
-      "ema50_tv": 158.10235736422385,
-      "ema200_tv": 153.26167007028675,
-      "nextEarnings": 1802260800
+      "tv": "NASDAQ:FANG",
+      "ticker": "FANG",
+      "sector": "Energy Minerals",
+      "ema50_tv": 182.7110306643869,
+      "ema200_tv": 185.10798983487697,
+      "nextEarnings": 1803384000
     },
     {
-      "tv": "NYSE:VIK",
-      "ticker": "VIK",
-      "sector": "Consumer Services",
-      "ema50_tv": 92.66748862029844,
-      "ema200_tv": 86.18193023170727,
-      "nextEarnings": 1805198400
+      "tv": "NYSE:F",
+      "ticker": "F",
+      "sector": "Consumer Durables",
+      "ema50_tv": 12.03217549184638,
+      "ema200_tv": 12.766169938348572,
+      "nextEarnings": 1801742400
     },
     {
-      "tv": "NYSE:ED",
-      "ticker": "ED",
-      "sector": "Utilities",
-      "ema50_tv": 116.02511988964389,
-      "ema200_tv": 110.35532252910586,
-      "nextEarnings": 1802952000
-    },
-    {
-      "tv": "NYSE:FITB",
-      "ticker": "FITB",
-      "sector": "Finance",
-      "ema50_tv": 52.07864656688588,
-      "ema200_tv": 51.67218227270385,
-      "nextEarnings": 1800358200
+      "tv": "NYSE:FERG",
+      "ticker": "FERG",
+      "sector": "Distribution Services",
+      "ema50_tv": 244.2637222651303,
+      "ema200_tv": 236.98813647242,
+      "nextEarnings": 1803384000
     },
     {
       "tv": "NYSE:VST",
       "ticker": "VST",
       "sector": "Utilities",
-      "ema50_tv": 134.61136236648497,
-      "ema200_tv": 147.54507726636697,
+      "ema50_tv": 133.7235823575729,
+      "ema200_tv": 146.42527176297267,
       "nextEarnings": 1804075200
     },
     {
-      "tv": "NASDAQ:TTWO",
-      "ticker": "TTWO",
+      "tv": "NASDAQ:ADSK",
+      "ticker": "ADSK",
       "sector": "Technology Services",
-      "ema50_tv": 218.77732298929578,
-      "ema200_tv": 221.41995438305895,
-      "nextEarnings": 1802088000
+      "ema50_tv": 239.91446601214344,
+      "ema200_tv": 241.99371090267718,
+      "nextEarnings": 1803556800
     },
     {
-      "tv": "NASDAQ:BIIB",
-      "ticker": "BIIB",
-      "sector": "Health Technology",
-      "ema50_tv": 252.6676706150153,
-      "ema200_tv": 217.0660249773783,
-      "nextEarnings": 1802865600
+      "tv": "NYSE:DVN",
+      "ticker": "DVN",
+      "sector": "Energy Minerals",
+      "ema50_tv": 44.29869595135603,
+      "ema200_tv": 44.6415511564779,
+      "nextEarnings": 1802779200
     },
     {
-      "tv": "NYSE:STT",
-      "ticker": "STT",
-      "sector": "Finance",
-      "ema50_tv": 169.15566429793594,
-      "ema200_tv": 162.5774300207372,
-      "nextEarnings": 1800016200
+      "tv": "NASDAQ:BKR",
+      "ticker": "BKR",
+      "sector": "Industrial Services",
+      "ema50_tv": 49.99327074210624,
+      "ema200_tv": 54.76820588025139,
+      "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NASDAQ:PYPL",
+      "ticker": "PYPL",
+      "sector": "Commercial Services",
+      "ema50_tv": 56.461692971603746,
+      "ema200_tv": 55.03463474225147,
+      "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NASDAQ:EXC",
+      "ticker": "EXC",
+      "sector": "Utilities",
+      "ema50_tv": 44.70728955636323,
+      "ema200_tv": 44.87870972546572,
+      "nextEarnings": 1803470400
+    },
+    {
+      "tv": "NYSE:XYZ",
+      "ticker": "XYZ",
+      "sector": "Commercial Services",
+      "ema50_tv": 77.25852163556404,
+      "ema200_tv": 75.14463179055971,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NYSE:LYV",
+      "ticker": "LYV",
+      "sector": "Consumer Services",
+      "ema50_tv": 183.0557998121464,
+      "ema200_tv": 172.2737004946376,
+      "nextEarnings": 1803556800
     },
     {
       "tv": "NYSE:IQV",
       "ticker": "IQV",
       "sector": "Health Technology",
-      "ema50_tv": 260.58581438070513,
-      "ema200_tv": 233.10680281837983,
+      "ema50_tv": 260.5348604497006,
+      "ema200_tv": 234.93534968413556,
       "nextEarnings": 1802347200
     },
     {
-      "tv": "NYSE:CARR",
-      "ticker": "CARR",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 54.90788036551378,
-      "ema200_tv": 59.20024388628305,
-      "nextEarnings": 1802174400
+      "tv": "NASDAQ:ZS",
+      "ticker": "ZS",
+      "sector": "Technology Services",
+      "ema50_tv": 235.13375537749195,
+      "ema200_tv": 202.23037512928255,
+      "nextEarnings": 1804161600
+    },
+    {
+      "tv": "NYSE:YUM",
+      "ticker": "YUM",
+      "sector": "Consumer Services",
+      "ema50_tv": 160.41985795241172,
+      "ema200_tv": 154.23707924374196,
+      "nextEarnings": 1802260800
+    },
+    {
+      "tv": "NASDAQ:BIIB",
+      "ticker": "BIIB",
+      "sector": "Health Technology",
+      "ema50_tv": 264.0303938051624,
+      "ema200_tv": 222.62661736433185,
+      "nextEarnings": 1802865600
+    },
+    {
+      "tv": "NYSE:CMG",
+      "ticker": "CMG",
+      "sector": "Consumer Services",
+      "ema50_tv": 35.673980919564706,
+      "ema200_tv": 35.18460582318907,
+      "nextEarnings": 1801602600
+    },
+    {
+      "tv": "NASDAQ:EBAY",
+      "ticker": "EBAY",
+      "sector": "Retail Trade",
+      "ema50_tv": 111.51157151285224,
+      "ema200_tv": 106.89465661118463,
+      "nextEarnings": 1803470400
+    },
+    {
+      "tv": "NYSE:VEEV",
+      "ticker": "VEEV",
+      "sector": "Technology Services",
+      "ema50_tv": 278.6694365715794,
+      "ema200_tv": 248.45928959213938,
+      "nextEarnings": 1804075200
     },
     {
       "tv": "NYSE:RKT",
       "ticker": "RKT",
       "sector": "Finance",
-      "ema50_tv": 13.72581581352343,
-      "ema200_tv": 14.198174605590877,
+      "ema50_tv": 14.12929554305502,
+      "ema200_tv": 14.277822601420999,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NYSE:VIK",
+      "ticker": "VIK",
+      "sector": "Consumer Services",
+      "ema50_tv": 93.870512757145,
+      "ema200_tv": 86.96398179650167,
+      "nextEarnings": 1805198400
+    },
+    {
+      "tv": "NYSE:P",
+      "ticker": "P",
+      "sector": "Electronic Technology",
+      "ema50_tv": 111.94321792431401,
+      "ema200_tv": 97.75518901373867,
+      "nextEarnings": 1804075200
+    },
+    {
+      "tv": "NYSE:ED",
+      "ticker": "ED",
+      "sector": "Utilities",
+      "ema50_tv": 115.9775523204305,
+      "ema200_tv": 110.7334076687942,
+      "nextEarnings": 1802952000
+    },
+    {
+      "tv": "NYSE:CIEN",
+      "ticker": "CIEN",
+      "sector": "Electronic Technology",
+      "ema50_tv": 294.1574649954968,
+      "ema200_tv": 339.10575132253797,
+      "nextEarnings": 1804507200
+    },
+    {
+      "tv": "NYSE:STT",
+      "ticker": "STT",
+      "sector": "Finance",
+      "ema50_tv": 165.39882051701852,
+      "ema200_tv": 161.98989366525905,
+      "nextEarnings": 1800016200
+    },
+    {
+      "tv": "NASDAQ:ALAB",
+      "ticker": "ALAB",
+      "sector": "Electronic Technology",
+      "ema50_tv": 232.01141406792811,
+      "ema200_tv": 251.5520219323201,
+      "nextEarnings": 1802779200
+    },
+    {
+      "tv": "NYSE:FITB",
+      "ticker": "FITB",
+      "sector": "Finance",
+      "ema50_tv": 50.63106057771315,
+      "ema200_tv": 51.30297763539863,
+      "nextEarnings": 1800358200
+    },
+    {
+      "tv": "NYSE:CARR",
+      "ticker": "CARR",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 53.8035734642694,
+      "ema200_tv": 58.6101060078468,
+      "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NASDAQ:TER",
+      "ticker": "TER",
+      "sector": "Electronic Technology",
+      "ema50_tv": 266.50032639888815,
+      "ema200_tv": 304.53358510724206,
+      "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NYSE:TKO",
+      "ticker": "TKO",
+      "sector": "Consumer Services",
+      "ema50_tv": 196.91976708198,
+      "ema200_tv": 191.2759738332485,
+      "nextEarnings": 1804075200
+    },
+    {
+      "tv": "NYSE:CCL",
+      "ticker": "CCL",
+      "sector": "Consumer Services",
+      "ema50_tv": 28.173030929807155,
+      "ema200_tv": 27.249019060531637,
+      "nextEarnings": 1797603300
+    },
+    {
+      "tv": "NYSE:KR",
+      "ticker": "KR",
+      "sector": "Retail Trade",
+      "ema50_tv": 66.57386814830434,
+      "ema200_tv": 64.13680498682164,
+      "nextEarnings": 1804161600
+    },
+    {
+      "tv": "NASDAQ:RVMD",
+      "ticker": "RVMD",
+      "sector": "Health Technology",
+      "ema50_tv": 182.79081607952492,
+      "ema200_tv": 165.1327566070152,
+      "nextEarnings": 1803902400
+    },
+    {
+      "tv": "NYSE:CBRE",
+      "ticker": "CBRE",
+      "sector": "Finance",
+      "ema50_tv": 134.38438907817684,
+      "ema200_tv": 138.81483181107552,
       "nextEarnings": 1803556800
     },
     {
       "tv": "NASDAQ:WDAY",
       "ticker": "WDAY",
       "sector": "Technology Services",
-      "ema50_tv": 184.703223704397,
-      "ema200_tv": 177.56363547488684,
+      "ema50_tv": 179.64707680727207,
+      "ema200_tv": 176.65921065234997,
       "nextEarnings": 1803902400
     },
     {
-      "tv": "NYSE:EL",
-      "ticker": "EL",
-      "sector": "Consumer Non-Durables",
-      "ema50_tv": 106.7493115462571,
-      "ema200_tv": 96.64374528226574,
-      "nextEarnings": 1801652400
+      "tv": "NASDAQ:TTWO",
+      "ticker": "TTWO",
+      "sector": "Technology Services",
+      "ema50_tv": 218.24288880242494,
+      "ema200_tv": 221.14427531177876,
+      "nextEarnings": 1802088000
     },
     {
       "tv": "NASDAQ:PAYX",
       "ticker": "PAYX",
       "sector": "Technology Services",
-      "ema50_tv": 113.91105157486287,
-      "ema200_tv": 111.37242380689977,
-      "nextEarnings": 1797508800
-    },
-    {
-      "tv": "NYSE:AIG",
-      "ticker": "AIG",
-      "sector": "Finance",
-      "ema50_tv": 79.89297333746306,
-      "ema200_tv": 78.27635997563358,
-      "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NASDAQ:RPRX",
-      "ticker": "RPRX",
-      "sector": "Health Technology",
-      "ema50_tv": 66.51657845381982,
-      "ema200_tv": 57.347669190715926,
-      "nextEarnings": 1802779200
+      "ema50_tv": 112.88051682524767,
+      "ema200_tv": 111.26960335253017,
+      "nextEarnings": 1797946200
     },
     {
       "tv": "NYSE:AU",
       "ticker": "AU",
       "sector": "Non-Energy Minerals",
-      "ema50_tv": 86.2339067447059,
-      "ema200_tv": 89.13623723041758,
+      "ema50_tv": 83.92219792193956,
+      "ema200_tv": 88.3098262167608,
       "nextEarnings": 1803038400
     },
     {
-      "tv": "NYSE:SYY",
-      "ticker": "SYY",
-      "sector": "Distribution Services",
-      "ema50_tv": 80.24707475037103,
-      "ema200_tv": 79.80677539962056,
-      "nextEarnings": 1801569600
+      "tv": "NASDAQ:RPRX",
+      "ticker": "RPRX",
+      "sector": "Health Technology",
+      "ema50_tv": 67.00461282634006,
+      "ema200_tv": 58.10962422576434,
+      "nextEarnings": 1802779200
+    },
+    {
+      "tv": "NYSE:AIG",
+      "ticker": "AIG",
+      "sector": "Finance",
+      "ema50_tv": 78.59211657363359,
+      "ema200_tv": 78.03163467642369,
+      "nextEarnings": 1802779200
+    },
+    {
+      "tv": "NYSE:EL",
+      "ticker": "EL",
+      "sector": "Consumer Non-Durables",
+      "ema50_tv": 106.93663707375201,
+      "ema200_tv": 97.38708815533255,
+      "nextEarnings": 1801652400
     },
     {
       "tv": "CBOE:CBOE",
       "ticker": "CBOE",
       "sector": "Finance",
-      "ema50_tv": 341.2773908303497,
-      "ema200_tv": 303.5855267730446,
+      "ema50_tv": 348.5572298057428,
+      "ema200_tv": 308.1716459886505,
       "nextEarnings": 1801224000
-    },
-    {
-      "tv": "NYSE:KR",
-      "ticker": "KR",
-      "sector": "Retail Trade",
-      "ema50_tv": 66.30765268125108,
-      "ema200_tv": 63.89931368059949,
-      "nextEarnings": 1804161600
-    },
-    {
-      "tv": "NYSE:PRU",
-      "ticker": "PRU",
-      "sector": "Finance",
-      "ema50_tv": 119.00064446991924,
-      "ema200_tv": 113.93872595708166,
-      "nextEarnings": 1802174400
-    },
-    {
-      "tv": "NYSE:CBRE",
-      "ticker": "CBRE",
-      "sector": "Finance",
-      "ema50_tv": 134.6566215564178,
-      "ema200_tv": 139.18958207356144,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:TKO",
-      "ticker": "TKO",
-      "sector": "Consumer Services",
-      "ema50_tv": 190.90086690482062,
-      "ema200_tv": 189.52328178587723,
-      "nextEarnings": 1804075200
-    },
-    {
-      "tv": "NASDAQ:OKTA",
-      "ticker": "OKTA",
-      "sector": "Technology Services",
-      "ema50_tv": 198.24500455025043,
-      "ema200_tv": 154.946581982269,
-      "nextEarnings": 1804075200
     },
     {
       "tv": "NYSE:WEC",
       "ticker": "WEC",
       "sector": "Utilities",
-      "ema50_tv": 114.26812100330649,
-      "ema200_tv": 111.39517034619743,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NYSE:CCL",
-      "ticker": "CCL",
-      "sector": "Consumer Services",
-      "ema50_tv": 27.906159954723122,
-      "ema200_tv": 27.121161114833995,
-      "nextEarnings": 1797595200
-    },
-    {
-      "tv": "NYSE:DHI",
-      "ticker": "DHI",
-      "sector": "Consumer Durables",
-      "ema50_tv": 146.47519737784887,
-      "ema200_tv": 146.78073631517046,
-      "nextEarnings": 1800358200
-    },
-    {
-      "tv": "NASDAQ:FOX",
-      "ticker": "FOX",
-      "sector": "Consumer Services",
-      "ema50_tv": 58.935991515851384,
-      "ema200_tv": 56.82670076536551,
-      "nextEarnings": 1802260800
-    },
-    {
-      "tv": "NASDAQ:RVMD",
-      "ticker": "RVMD",
-      "sector": "Health Technology",
-      "ema50_tv": 183.96436707927603,
-      "ema200_tv": 164.1080744713713,
-      "nextEarnings": 1803902400
-    },
-    {
-      "tv": "NYSE:PEG",
-      "ticker": "PEG",
-      "sector": "Utilities",
-      "ema50_tv": 74.02746362027402,
-      "ema200_tv": 76.17056115070562,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:BIP",
-      "ticker": "BIP",
-      "sector": "Utilities",
-      "ema50_tv": 41.159315672713596,
-      "ema200_tv": 38.216480464881755,
+      "ema50_tv": 114.47397551220051,
+      "ema200_tv": 111.65268474940368,
       "nextEarnings": 1801742400
     },
     {
       "tv": "NASDAQ:INSM",
       "ticker": "INSM",
       "sector": "Health Technology",
-      "ema50_tv": 133.56616902570008,
-      "ema200_tv": 125.63622097769942,
+      "ema50_tv": 142.5203852847413,
+      "ema200_tv": 128.65108253563656,
       "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:P",
-      "ticker": "P",
-      "sector": "Electronic Technology",
-      "ema50_tv": 111.45765626828538,
-      "ema200_tv": 96.6397484728521,
-      "nextEarnings": 1804075200
-    },
-    {
-      "tv": "NASDAQ:GEHC",
-      "ticker": "GEHC",
-      "sector": "Health Technology",
-      "ema50_tv": 78.0171206786319,
-      "ema200_tv": 72.82528257632842,
-      "nextEarnings": 1802260800
-    },
-    {
-      "tv": "NYSE:CIEN",
-      "ticker": "CIEN",
-      "sector": "Electronic Technology",
-      "ema50_tv": 305.1033833089031,
-      "ema200_tv": 344.88406090290704,
-      "nextEarnings": 1796904000
-    },
-    {
-      "tv": "NYSE:HSY",
-      "ticker": "HSY",
-      "sector": "Consumer Non-Durables",
-      "ema50_tv": 174.2268601493575,
-      "ema200_tv": 179.3311684786388,
-      "nextEarnings": 1801742400
     },
     {
       "tv": "NYSE:CCI",
       "ticker": "CCI",
       "sector": "Finance",
-      "ema50_tv": 82.88514974582314,
-      "ema200_tv": 82.88378852107773,
+      "ema50_tv": 83.81085732144594,
+      "ema200_tv": 83.13822897845483,
       "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NYSE:SYY",
+      "ticker": "SYY",
+      "sector": null,
+      "ema50_tv": 79.56802003101333,
+      "ema200_tv": 79.65481521015708,
+      "nextEarnings": 1801569600
+    },
+    {
+      "tv": "NASDAQ:NTAP",
+      "ticker": "NTAP",
+      "sector": "Electronic Technology",
+      "ema50_tv": 182.74287733491738,
+      "ema200_tv": 167.69978115952873,
+      "nextEarnings": 1804194060
+    },
+    {
+      "tv": "NASDAQ:OKTA",
+      "ticker": "OKTA",
+      "sector": "Technology Services",
+      "ema50_tv": 199.63722934624278,
+      "ema200_tv": 158.2438732532223,
+      "nextEarnings": 1804075200
+    },
+    {
+      "tv": "NASDAQ:FOX",
+      "ticker": "FOX",
+      "sector": "Consumer Services",
+      "ema50_tv": 59.77672378291987,
+      "ema200_tv": 57.20587729257056,
+      "nextEarnings": 1802260800
+    },
+    {
+      "tv": "NYSE:BIP",
+      "ticker": "BIP",
+      "sector": "Utilities",
+      "ema50_tv": 42.5720277437786,
+      "ema200_tv": 38.80746393325286,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NYSE:PRU",
+      "ticker": "PRU",
+      "sector": "Finance",
+      "ema50_tv": 116.14825938659101,
+      "ema200_tv": 113.5041570597707,
+      "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NYSE:PEG",
+      "ticker": "PEG",
+      "sector": "Utilities",
+      "ema50_tv": 73.72532551839559,
+      "ema200_tv": 75.94560978040428,
+      "nextEarnings": 1803556800
     },
     {
       "tv": "NASDAQ:RKLB",
       "ticker": "RKLB",
       "sector": "Electronic Technology",
-      "ema50_tv": 58.287693308303425,
-      "ema200_tv": 68.11728857076977,
+      "ema50_tv": 57.82371274383917,
+      "ema200_tv": 67.32671752463219,
       "nextEarnings": 1804161600
     },
     {
-      "tv": "NYSE:HIG",
-      "ticker": "HIG",
-      "sector": "Finance",
-      "ema50_tv": 135.22071227779642,
-      "ema200_tv": 134.4628190867655,
-      "nextEarnings": 1801742400
+      "tv": "NYSE:VMC",
+      "ticker": "VMC",
+      "sector": "Non-Energy Minerals",
+      "ema50_tv": 277.314186571676,
+      "ema200_tv": 276.65072664126876,
+      "nextEarnings": 1802952000
     },
     {
-      "tv": "NASDAQ:ODFL",
-      "ticker": "ODFL",
-      "sector": "Transportation",
-      "ema50_tv": 179.4041207590089,
-      "ema200_tv": 189.1844303776354,
-      "nextEarnings": 1801656000
+      "tv": "NYSE:DHI",
+      "ticker": "DHI",
+      "sector": "Consumer Durables",
+      "ema50_tv": 144.5744614190867,
+      "ema200_tv": 146.25644630083877,
+      "nextEarnings": 1800358200
     },
     {
       "tv": "NYSE:SN",
       "ticker": "SN",
       "sector": "Consumer Durables",
-      "ema50_tv": 217.05297811068405,
-      "ema200_tv": 169.5107308357936,
+      "ema50_tv": 223.71915060692356,
+      "ema200_tv": 174.57178369279103,
       "nextEarnings": 1802952000
     },
     {
       "tv": "NYSE:QSR",
       "ticker": "QSR",
       "sector": "Consumer Services",
-      "ema50_tv": 75.68704164993214,
-      "ema200_tv": 74.15893567384556,
+      "ema50_tv": 76.3955193572229,
+      "ema200_tv": 74.46123075564374,
       "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NYSE:VMC",
-      "ticker": "VMC",
-      "sector": "Non-Energy Minerals",
-      "ema50_tv": 275.8645360513924,
-      "ema200_tv": 276.25999103766475,
-      "nextEarnings": 1802952000
-    },
-    {
-      "tv": "NASDAQ:TEAM",
-      "ticker": "TEAM",
-      "sector": "Technology Services",
-      "ema50_tv": 162.45371912315062,
-      "ema200_tv": 147.6084100455567,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NASDAQ:TER",
-      "ticker": "TER",
-      "sector": "Electronic Technology",
-      "ema50_tv": 278.6731347026848,
-      "ema200_tv": 310.0626103083673,
-      "nextEarnings": 1801051200
-    },
-    {
-      "tv": "NASDAQ:NTAP",
-      "ticker": "NTAP",
-      "sector": "Electronic Technology",
-      "ema50_tv": 185.35521975932951,
-      "ema200_tv": 167.2106374572269,
-      "nextEarnings": 1804194060
-    },
-    {
-      "tv": "NYSE:SUNB",
-      "ticker": "SUNB",
-      "sector": "Finance",
-      "ema50_tv": 78.92416793333159,
-      "ema200_tv": null,
-      "nextEarnings": 1804593600
-    },
-    {
-      "tv": "NYSE:ZTS",
-      "ticker": "ZTS",
-      "sector": "Health Technology",
-      "ema50_tv": 79.91735262618268,
-      "ema200_tv": 89.69670346252046,
-      "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NASDAQ:ACGL",
-      "ticker": "ACGL",
-      "sector": "Finance",
-      "ema50_tv": 104.68101936802873,
-      "ema200_tv": 99.35616668640805,
-      "nextEarnings": 1802692800
-    },
-    {
-      "tv": "NASDAQ:ROIV",
-      "ticker": "ROIV",
-      "sector": "Health Technology",
-      "ema50_tv": 40.02514562770637,
-      "ema200_tv": 33.662619151878445,
-      "nextEarnings": 1802692800
-    },
-    {
-      "tv": "NYSE:RMD",
-      "ticker": "RMD",
-      "sector": "Health Technology",
-      "ema50_tv": 236.18152255491086,
-      "ema200_tv": 229.95431568498958,
-      "nextEarnings": 1801137600
-    },
-    {
-      "tv": "NYSE:EXR",
-      "ticker": "EXR",
-      "sector": "Finance",
-      "ema50_tv": 152.41985137282845,
-      "ema200_tv": 145.71487044921702,
-      "nextEarnings": 1803470400
-    },
-    {
-      "tv": "NYSE:IR",
-      "ticker": "IR",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 82.25527419757765,
-      "ema200_tv": 80.70356785539892,
-      "nextEarnings": 1802952000
-    },
-    {
-      "tv": "NASDAQ:UAL",
-      "ticker": "UAL",
-      "sector": "Transportation",
-      "ema50_tv": 107.94986581916999,
-      "ema200_tv": 108.01371652228642,
-      "nextEarnings": 1800446400
     },
     {
       "tv": "NASDAQ:ILMN",
       "ticker": "ILMN",
       "sector": "Health Technology",
-      "ema50_tv": 224.56579496235034,
-      "ema200_tv": 195.69085093851058,
+      "ema50_tv": 221.51991763356622,
+      "ema200_tv": 196.7648270812916,
       "nextEarnings": 1802347200
     },
     {
-      "tv": "NASDAQ:AXON",
-      "ticker": "AXON",
-      "sector": "Electronic Technology",
-      "ema50_tv": 382.35193628109414,
-      "ema200_tv": 463.5554572165401,
-      "nextEarnings": 1803988800
+      "tv": "NASDAQ:GEHC",
+      "ticker": "GEHC",
+      "sector": "Health Technology",
+      "ema50_tv": 77.89277022754021,
+      "ema200_tv": 73.14614206151182,
+      "nextEarnings": 1802260800
     },
     {
       "tv": "NASDAQ:MCHP",
       "ticker": "MCHP",
       "sector": "Electronic Technology",
-      "ema50_tv": 67.13491993048733,
-      "ema200_tv": 73.9089416332704,
+      "ema50_tv": 65.19506608784967,
+      "ema200_tv": 72.91092210480122,
       "nextEarnings": 1801742400
     },
     {
-      "tv": "NASDAQ:ALAB",
-      "ticker": "ALAB",
+      "tv": "NASDAQ:ODFL",
+      "ticker": "ODFL",
+      "sector": "Transportation",
+      "ema50_tv": 176.50490224778372,
+      "ema200_tv": 187.7338174409521,
+      "nextEarnings": 1801656000
+    },
+    {
+      "tv": "NASDAQ:UAL",
+      "ticker": "UAL",
+      "sector": "Transportation",
+      "ema50_tv": 107.69394366516676,
+      "ema200_tv": 107.939819644843,
+      "nextEarnings": 1800446400
+    },
+    {
+      "tv": "NYSE:HSY",
+      "ticker": "HSY",
+      "sector": "Consumer Non-Durables",
+      "ema50_tv": 174.31473980583388,
+      "ema200_tv": 179.02728329133149,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NASDAQ:AXON",
+      "ticker": "AXON",
       "sector": "Electronic Technology",
-      "ema50_tv": 243.09232786230808,
-      "ema200_tv": 255.51727463528664,
-      "nextEarnings": 1802779200
+      "ema50_tv": 385.97579973578473,
+      "ema200_tv": 459.0602947145546,
+      "nextEarnings": 1803988800
     },
     {
-      "tv": "NASDAQ:STLD",
-      "ticker": "STLD",
-      "sector": "Non-Energy Minerals",
-      "ema50_tv": 230.74810745898742,
-      "ema200_tv": 223.05784778173157,
-      "nextEarnings": 1801051200
-    },
-    {
-      "tv": "NYSE:EQT",
-      "ticker": "EQT",
-      "sector": "Energy Minerals",
-      "ema50_tv": 51.923139541447156,
-      "ema200_tv": 53.47976200201068,
-      "nextEarnings": 1802865600
-    },
-    {
-      "tv": "NYSE:PCG",
-      "ticker": "PCG",
-      "sector": "Utilities",
-      "ema50_tv": 13.882457091482872,
-      "ema200_tv": 15.16000145879487,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:AWK",
-      "ticker": "AWK",
-      "sector": "Utilities",
-      "ema50_tv": 146.0727784508408,
-      "ema200_tv": 137.7154053193125,
-      "nextEarnings": 1803470400
+      "tv": "NYSE:RMD",
+      "ticker": "RMD",
+      "sector": "Health Technology",
+      "ema50_tv": 236.36339472842567,
+      "ema200_tv": 230.42303889219593,
+      "nextEarnings": 1801137600
     },
     {
       "tv": "NYSE:IRM",
       "ticker": "IRM",
       "sector": "Finance",
-      "ema50_tv": 110.74953574255738,
-      "ema200_tv": 112.81632886238975,
+      "ema50_tv": 109.55817704071963,
+      "ema200_tv": 112.3371718288588,
       "nextEarnings": 1803556800
     },
     {
-      "tv": "NYSE:CPNG",
-      "ticker": "CPNG",
-      "sector": "Retail Trade",
-      "ema50_tv": 15.468523662253551,
-      "ema200_tv": 17.29488884415367,
-      "nextEarnings": 1803988800
-    },
-    {
-      "tv": "NYSE:AEE",
-      "ticker": "AEE",
-      "sector": "Utilities",
-      "ema50_tv": 110.60314777787879,
-      "ema200_tv": 107.9802879468892,
-      "nextEarnings": 1802952000
-    },
-    {
-      "tv": "NASDAQ:NTRS",
-      "ticker": "NTRS",
+      "tv": "NYSE:HIG",
+      "ticker": "HIG",
       "sector": "Finance",
-      "ema50_tv": 171.63594082297325,
-      "ema200_tv": 166.43738279357996,
-      "nextEarnings": 1800541800
-    },
-    {
-      "tv": "NYSE:ADM",
-      "ticker": "ADM",
-      "sector": "Process Industries",
-      "ema50_tv": 72.5615195194782,
-      "ema200_tv": 74.38267570905361,
-      "nextEarnings": 1800964800
-    },
-    {
-      "tv": "NYSE:RJF",
-      "ticker": "RJF",
-      "sector": "Finance",
-      "ema50_tv": 162.5771698321546,
-      "ema200_tv": 162.01893680240872,
-      "nextEarnings": 1801051200
-    },
-    {
-      "tv": "NYSE:CNC",
-      "ticker": "CNC",
-      "sector": "Health Services",
-      "ema50_tv": 66.61494270955838,
-      "ema200_tv": 60.381153559004474,
-      "nextEarnings": 1802174400
-    },
-    {
-      "tv": "NYSE:KHC",
-      "ticker": "KHC",
-      "sector": "Consumer Non-Durables",
-      "ema50_tv": 24.79899039355308,
-      "ema200_tv": 24.573828559555043,
-      "nextEarnings": 1802865600
-    },
-    {
-      "tv": "NYSE:DG",
-      "ticker": "DG",
-      "sector": "Retail Trade",
-      "ema50_tv": 132.6672324413985,
-      "ema200_tv": 125.45776773476211,
-      "nextEarnings": 1805371200
-    },
-    {
-      "tv": "NASDAQ:EXPE",
-      "ticker": "EXPE",
-      "sector": "Consumer Services",
-      "ema50_tv": 263.9814578096034,
-      "ema200_tv": 262.037516598837,
-      "nextEarnings": 1802347200
-    },
-    {
-      "tv": "NYSE:ARES",
-      "ticker": "ARES",
-      "sector": "Finance",
-      "ema50_tv": 130.1391835546218,
-      "ema200_tv": 131.07514063215763,
-      "nextEarnings": 1802347200
-    },
-    {
-      "tv": "NASDAQ:TW",
-      "ticker": "TW",
-      "sector": "Finance",
-      "ema50_tv": 122.34651492857033,
-      "ema200_tv": 113.73971718030184,
+      "ema50_tv": 132.99162719173162,
+      "ema200_tv": 133.90988016539185,
       "nextEarnings": 1801742400
     },
     {
-      "tv": "NASDAQ:DXCM",
-      "ticker": "DXCM",
-      "sector": "Health Technology",
-      "ema50_tv": 81.89536087599777,
-      "ema200_tv": 78.56590660767411,
-      "nextEarnings": 1802347200
-    },
-    {
-      "tv": "NYSE:ATO",
-      "ticker": "ATO",
-      "sector": "Utilities",
-      "ema50_tv": 170.35739072246596,
-      "ema200_tv": 170.61355776637276,
-      "nextEarnings": 1802174400
-    },
-    {
-      "tv": "NYSE:VLTO",
-      "ticker": "VLTO",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 111.53075704850079,
-      "ema200_tv": 100.68530653628017,
-      "nextEarnings": 1802174400
-    },
-    {
-      "tv": "NYSE:VG",
-      "ticker": "VG",
-      "sector": "Industrial Services",
-      "ema50_tv": 12.705293604811828,
-      "ema200_tv": 12.70450848610508,
-      "nextEarnings": 1804766400
-    },
-    {
-      "tv": "NASDAQ:CTSH",
-      "ticker": "CTSH",
-      "sector": "Technology Services",
-      "ema50_tv": 62.47896597658029,
-      "ema200_tv": 61.1360197073644,
-      "nextEarnings": 1802260800
-    },
-    {
-      "tv": "NYSE:WRB",
-      "ticker": "WRB",
+      "tv": "NYSE:SUNB",
+      "ticker": "SUNB",
       "sector": "Finance",
-      "ema50_tv": 75.22233332507189,
-      "ema200_tv": 71.65277018311981,
-      "nextEarnings": 1801137600
+      "ema50_tv": 78.90856762645296,
+      "ema200_tv": 75.47212410067617,
+      "nextEarnings": 1804593600
     },
     {
-      "tv": "NYSE:TWLO",
-      "ticker": "TWLO",
+      "tv": "NASDAQ:TEAM",
+      "ticker": "TEAM",
       "sector": "Technology Services",
-      "ema50_tv": 214.4952148369704,
-      "ema200_tv": 201.33656593218706,
-      "nextEarnings": 1802865600
+      "ema50_tv": 153.56633570872827,
+      "ema200_tv": 146.1586117410134,
+      "nextEarnings": 1801742400
     },
     {
-      "tv": "NYSE:DTE",
-      "ticker": "DTE",
+      "tv": "NYSE:PCG",
+      "ticker": "PCG",
       "sector": "Utilities",
-      "ema50_tv": 135.5140144262744,
-      "ema200_tv": 137.4986773966516,
-      "nextEarnings": 1802433600
+      "ema50_tv": 13.995695958115624,
+      "ema200_tv": 15.104011633195366,
+      "nextEarnings": 1803556800
     },
     {
-      "tv": "NASDAQ:HBAN",
-      "ticker": "HBAN",
+      "tv": "NASDAQ:ACGL",
+      "ticker": "ACGL",
       "sector": "Finance",
-      "ema50_tv": 15.307763580890581,
-      "ema200_tv": 16.181200212712692,
-      "nextEarnings": 1801137600
+      "ema50_tv": 103.6538700688067,
+      "ema200_tv": 99.43740259299737,
+      "nextEarnings": 1802692800
     },
     {
-      "tv": "NYSE:OTIS",
-      "ticker": "OTIS",
-      "sector": "Industrial Services",
-      "ema50_tv": 75.28687187902284,
-      "ema200_tv": 76.13362051830529,
-      "nextEarnings": 1801656000
-    },
-    {
-      "tv": "NASDAQ:BSP",
-      "ticker": "BSP",
+      "tv": "NASDAQ:CBRS",
+      "ticker": "CBRS",
       "sector": "Technology Services",
-      "ema50_tv": 42.32473229777568,
+      "ema50_tv": 119.90605984178357,
       "ema200_tv": null,
       "nextEarnings": 1803556800
     },
     {
-      "tv": "NASDAQ:DLTR",
-      "ticker": "DLTR",
-      "sector": "Retail Trade",
-      "ema50_tv": 136.59465352929234,
-      "ema200_tv": 122.86754762615286,
-      "nextEarnings": 1804075200
-    },
-    {
-      "tv": "NASDAQ:FISV",
-      "ticker": "FISV",
-      "sector": "Commercial Services",
-      "ema50_tv": 55.04938995400103,
-      "ema200_tv": 60.801687386066796,
-      "nextEarnings": 1802174400
-    },
-    {
-      "tv": "NASDAQ:ZM",
-      "ticker": "ZM",
-      "sector": "Technology Services",
-      "ema50_tv": 92.5258588401057,
-      "ema200_tv": 92.05295839286228,
-      "nextEarnings": 1803902400
-    },
-    {
-      "tv": "NYSE:ATI",
-      "ticker": "ATI",
-      "sector": "Non-Energy Minerals",
-      "ema50_tv": 185.52062321826511,
-      "ema200_tv": 173.28170544207896,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NYSE:HPQ",
-      "ticker": "HPQ",
-      "sector": "Electronic Technology",
-      "ema50_tv": 30.281137471509744,
-      "ema200_tv": 27.701126612246497,
-      "nextEarnings": 1803988800
-    },
-    {
-      "tv": "NASDAQ:ECHO",
-      "ticker": "ECHO",
-      "sector": "Consumer Services",
-      "ema50_tv": 93.25020478588513,
-      "ema200_tv": 95.09314082834244,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NASDAQ:CPRT",
-      "ticker": "CPRT",
-      "sector": "Retail Trade",
-      "ema50_tv": 30.3077188006767,
-      "ema200_tv": 32.44883949383935,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:DOV",
-      "ticker": "DOV",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 203.8802521660885,
-      "ema200_tv": 203.34791467888456,
-      "nextEarnings": 1801137600
-    },
-    {
-      "tv": "NYSE:CNP",
-      "ticker": "CNP",
-      "sector": "Utilities",
-      "ema50_tv": 40.50126915492384,
-      "ema200_tv": 40.5709434569484,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NASDAQ:MSTR",
-      "ticker": "MSTR",
+      "tv": "NYSE:EXR",
+      "ticker": "EXR",
       "sector": "Finance",
-      "ema50_tv": 108.72784158184913,
-      "ema200_tv": 139.14650515419817,
-      "nextEarnings": 1802260800
-    },
-    {
-      "tv": "NYSE:PPG",
-      "ticker": "PPG",
-      "sector": "Process Industries",
-      "ema50_tv": 118.52000516641291,
-      "ema200_tv": 113.79159167096756,
-      "nextEarnings": 1800532800
-    },
-    {
-      "tv": "NYSE:DRI",
-      "ticker": "DRI",
-      "sector": "Consumer Services",
-      "ema50_tv": 226.87111900783992,
-      "ema200_tv": 211.87770355908063,
-      "nextEarnings": 1797595200
-    },
-    {
-      "tv": "NASDAQ:NBIS",
-      "ticker": "NBIS",
-      "sector": "Technology Services",
-      "ema50_tv": 140.74709791980496,
-      "ema200_tv": 164.5714643805868,
-      "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NASDAQ:VRSK",
-      "ticker": "VRSK",
-      "sector": "Technology Services",
-      "ema50_tv": 196.61321791962732,
-      "ema200_tv": 195.77948490996465,
-      "nextEarnings": 1803384000
-    },
-    {
-      "tv": "NYSE:FE",
-      "ticker": "FE",
-      "sector": "Utilities",
-      "ema50_tv": 46.62825513185104,
-      "ema200_tv": 46.562085160112844,
-      "nextEarnings": 1802347200
-    },
-    {
-      "tv": "NYSE:ES",
-      "ticker": "ES",
-      "sector": "Utilities",
-      "ema50_tv": 70.14482196391738,
-      "ema200_tv": 69.57180348342919,
-      "nextEarnings": 1802865600
-    },
-    {
-      "tv": "NYSE:VICI",
-      "ticker": "VICI",
-      "sector": "Finance",
-      "ema50_tv": 24.485474857681137,
-      "ema200_tv": 26.136496498067437,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:CHD",
-      "ticker": "CHD",
-      "sector": "Consumer Non-Durables",
-      "ema50_tv": 108.05120040047399,
-      "ema200_tv": 100.8223755104529,
-      "nextEarnings": 1801224000
-    },
-    {
-      "tv": "NYSE:EXPD",
-      "ticker": "EXPD",
-      "sector": "Transportation",
-      "ema50_tv": 195.91437698568444,
-      "ema200_tv": 176.29410165932464,
-      "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NYSE:PPL",
-      "ticker": "PPL",
-      "sector": "Utilities",
-      "ema50_tv": 35.09592385712333,
-      "ema200_tv": 35.38286640022643,
-      "nextEarnings": 1802433600
-    },
-    {
-      "tv": "NYSE:AER",
-      "ticker": "AER",
-      "sector": "Finance",
-      "ema50_tv": 163.59895199186744,
-      "ema200_tv": 149.25691945697378,
-      "nextEarnings": 1804075200
-    },
-    {
-      "tv": "NASDAQ:COIN",
-      "ticker": "COIN",
-      "sector": "Finance",
-      "ema50_tv": 134.37751248448637,
-      "ema200_tv": 172.8800377521306,
-      "nextEarnings": 1802952000
-    },
-    {
-      "tv": "NYSE:HAL",
-      "ticker": "HAL",
-      "sector": "Industrial Services",
-      "ema50_tv": 32.76130628264689,
-      "ema200_tv": 33.53086755675085,
-      "nextEarnings": 1800964800
-    },
-    {
-      "tv": "NYSE:OMC",
-      "ticker": "OMC",
-      "sector": "Commercial Services",
-      "ema50_tv": 86.10895886086469,
-      "ema200_tv": 81.20273068050983,
-      "nextEarnings": 1802174400
+      "ema50_tv": 153.3160429416749,
+      "ema200_tv": 146.42291300355043,
+      "nextEarnings": 1803470400
     },
     {
       "tv": "NASDAQ:FLEX",
       "ticker": "FLEX",
       "sector": "Electronic Technology",
-      "ema50_tv": 84.80294294460343,
-      "ema200_tv": 95.58134199026979,
+      "ema50_tv": 82.4919841529501,
+      "ema200_tv": 94.18927715365716,
       "nextEarnings": 1801051200
     },
     {
-      "tv": "NYSE:IOT",
-      "ticker": "IOT",
-      "sector": "Technology Services",
-      "ema50_tv": 40.77836479795536,
-      "ema200_tv": 37.938355889118654,
-      "nextEarnings": 1804766400
+      "tv": "NYSE:ZTS",
+      "ticker": "ZTS",
+      "sector": "Health Technology",
+      "ema50_tv": 79.88563247218325,
+      "ema200_tv": 89.03499296239873,
+      "nextEarnings": 1802779200
     },
     {
-      "tv": "NYSE:BRO",
-      "ticker": "BRO",
-      "sector": "Finance",
-      "ema50_tv": 71.71202653667883,
-      "ema200_tv": 70.83450088340227,
-      "nextEarnings": 1800878400
-    },
-    {
-      "tv": "NYSE:RBRK",
-      "ticker": "RBRK",
-      "sector": "Technology Services",
-      "ema50_tv": 111.69452526801675,
-      "ema200_tv": 92.98048218333261,
-      "nextEarnings": 1805371200
-    },
-    {
-      "tv": "NASDAQ:CRWV",
-      "ticker": "CRWV",
-      "sector": "Technology Services",
-      "ema50_tv": 58.12016538651768,
-      "ema200_tv": 79.95433245338891,
-      "nextEarnings": 1804161600
-    },
-    {
-      "tv": "NYSE:STZ",
-      "ticker": "STZ",
-      "sector": "Consumer Non-Durables",
-      "ema50_tv": 137.7616869346872,
-      "ema200_tv": 139.39640931302714,
-      "nextEarnings": 1799323200
-    },
-    {
-      "tv": "NYSE:GPN",
-      "ticker": "GPN",
-      "sector": "Technology Services",
-      "ema50_tv": 90.48254968708405,
-      "ema200_tv": 83.7941950228746,
-      "nextEarnings": 1802347200
-    },
-    {
-      "tv": "NYSE:CFG",
-      "ticker": "CFG",
-      "sector": "Finance",
-      "ema50_tv": 63.35141094824735,
-      "ema200_tv": 63.91045919244473,
-      "nextEarnings": 1800444000
-    },
-    {
-      "tv": "NYSE:EIX",
-      "ticker": "EIX",
-      "sector": "Utilities",
-      "ema50_tv": 61.1721836981773,
-      "ema200_tv": 63.90511230322553,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:USFD",
-      "ticker": "USFD",
-      "sector": "Distribution Services",
-      "ema50_tv": 106.45414676332905,
-      "ema200_tv": 97.46971651502162,
+      "tv": "NYSE:IR",
+      "ticker": "IR",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 82.5481252469192,
+      "ema200_tv": 80.89557991913203,
       "nextEarnings": 1802952000
     },
     {
       "tv": "NYSE:JBL",
       "ticker": "JBL",
       "sector": "Producer Manufacturing",
-      "ema50_tv": 265.0124346140411,
-      "ema200_tv": 285.6237710784354,
-      "nextEarnings": 1797424200
+      "ema50_tv": 262.5264366224554,
+      "ema200_tv": 283.4465461237374,
+      "nextEarnings": 1805371200
+    },
+    {
+      "tv": "NYSE:CPNG",
+      "ticker": "CPNG",
+      "sector": "Retail Trade",
+      "ema50_tv": 15.951787901793528,
+      "ema200_tv": 17.304818611426786,
+      "nextEarnings": 1803988800
+    },
+    {
+      "tv": "NYSE:CNC",
+      "ticker": "CNC",
+      "sector": "Health Services",
+      "ema50_tv": 65.25225360658715,
+      "ema200_tv": 60.428978585268254,
+      "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NYSE:DG",
+      "ticker": "DG",
+      "sector": "Retail Trade",
+      "ema50_tv": 133.8538366224729,
+      "ema200_tv": 126.26756628016022,
+      "nextEarnings": 1805371200
+    },
+    {
+      "tv": "NASDAQ:ROIV",
+      "ticker": "ROIV",
+      "sector": "Health Technology",
+      "ema50_tv": 40.874030011774906,
+      "ema200_tv": 34.33124797664839,
+      "nextEarnings": 1802692800
+    },
+    {
+      "tv": "NYSE:AWK",
+      "ticker": "AWK",
+      "sector": "Utilities",
+      "ema50_tv": 148.50400366438993,
+      "ema200_tv": 138.9603741006006,
+      "nextEarnings": 1803470400
+    },
+    {
+      "tv": "NASDAQ:NBIS",
+      "ticker": "NBIS",
+      "sector": "Technology Services",
+      "ema50_tv": 128.73772674807162,
+      "ema200_tv": 159.63125841390385,
+      "nextEarnings": 1802779200
+    },
+    {
+      "tv": "NYSE:DGX",
+      "ticker": "DGX",
+      "sector": "Health Services",
+      "ema50_tv": 256.60093431996023,
+      "ema200_tv": 228.97638885571354,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NASDAQ:DXCM",
+      "ticker": "DXCM",
+      "sector": "Health Technology",
+      "ema50_tv": 80.85898590906616,
+      "ema200_tv": 78.50183012042291,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NYSE:AEE",
+      "ticker": "AEE",
+      "sector": "Utilities",
+      "ema50_tv": 109.61417331911888,
+      "ema200_tv": 107.88961887975162,
+      "nextEarnings": 1802952000
+    },
+    {
+      "tv": "NYSE:ADM",
+      "ticker": "ADM",
+      "sector": "Process Industries",
+      "ema50_tv": 69.95732252747595,
+      "ema200_tv": 73.54191772187858,
+      "nextEarnings": 1800964800
+    },
+    {
+      "tv": "NASDAQ:STLD",
+      "ticker": "STLD",
+      "sector": "Non-Energy Minerals",
+      "ema50_tv": 225.68930862165772,
+      "ema200_tv": 222.19770225423542,
+      "nextEarnings": 1801083600
+    },
+    {
+      "tv": "NASDAQ:ECHO",
+      "ticker": "ECHO",
+      "sector": "Consumer Services",
+      "ema50_tv": 93.7948021728216,
+      "ema200_tv": 95.11546969408779,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NASDAQ:CRWV",
+      "ticker": "CRWV",
+      "sector": "Technology Services",
+      "ema50_tv": 54.81403864030153,
+      "ema200_tv": 77.55635755856302,
+      "nextEarnings": 1804161600
+    },
+    {
+      "tv": "NYSE:RJF",
+      "ticker": "RJF",
+      "sector": "Finance",
+      "ema50_tv": 159.7794124188326,
+      "ema200_tv": 161.29467443125097,
+      "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NYSE:EQT",
+      "ticker": "EQT",
+      "sector": "Energy Minerals",
+      "ema50_tv": 50.97571989549245,
+      "ema200_tv": 53.12089715486634,
+      "nextEarnings": 1802865600
+    },
+    {
+      "tv": "NYSE:ATI",
+      "ticker": "ATI",
+      "sector": "Non-Energy Minerals",
+      "ema50_tv": 190.32022975200235,
+      "ema200_tv": 175.43570103728936,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NASDAQ:TW",
+      "ticker": "TW",
+      "sector": "Finance",
+      "ema50_tv": 123.05409159721836,
+      "ema200_tv": 114.52631924511024,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NASDAQ:CPRT",
+      "ticker": "CPRT",
+      "sector": "Retail Trade",
+      "ema50_tv": 30.78177974411803,
+      "ema200_tv": 32.43292534073353,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NYSE:ARES",
+      "ticker": "ARES",
+      "sector": "Finance",
+      "ema50_tv": 129.2789767474788,
+      "ema200_tv": 130.78643156382336,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NYSE:VLTO",
+      "ticker": "VLTO",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 112.5102513100714,
+      "ema200_tv": 101.69341975314639,
+      "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NASDAQ:NTRS",
+      "ticker": "NTRS",
+      "sector": "Finance",
+      "ema50_tv": 167.2177335623235,
+      "ema200_tv": 165.5733790940034,
+      "nextEarnings": 1800541800
+    },
+    {
+      "tv": "NYSE:DTE",
+      "ticker": "DTE",
+      "sector": "Utilities",
+      "ema50_tv": 135.0991838352688,
+      "ema200_tv": 137.25413537793793,
+      "nextEarnings": 1802433600
+    },
+    {
+      "tv": "NYSE:KHC",
+      "ticker": "KHC",
+      "sector": "Consumer Non-Durables",
+      "ema50_tv": 24.629703485372932,
+      "ema200_tv": 24.544430532395822,
+      "nextEarnings": 1802865600
+    },
+    {
+      "tv": "NASDAQ:EXPE",
+      "ticker": "EXPE",
+      "sector": "Consumer Services",
+      "ema50_tv": 258.52808041594227,
+      "ema200_tv": 260.7001602228682,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NYSE:ATO",
+      "ticker": "ATO",
+      "sector": "Utilities",
+      "ema50_tv": 168.9816709336573,
+      "ema200_tv": 170.22603263433086,
+      "nextEarnings": 1802174400
     },
     {
       "tv": "NASDAQ:ON",
       "ticker": "ON",
       "sector": "Electronic Technology",
-      "ema50_tv": 70.77263674621682,
-      "ema200_tv": 76.1360159376683,
+      "ema50_tv": 69.11517582466305,
+      "ema200_tv": 75.30791222265107,
       "nextEarnings": 1802088000
     },
     {
-      "tv": "NYSE:TPR",
-      "ticker": "TPR",
+      "tv": "NASDAQ:DLTR",
+      "ticker": "DLTR",
       "sector": "Retail Trade",
-      "ema50_tv": 125.66833364852381,
-      "ema200_tv": 128.08619479892934,
-      "nextEarnings": 1802347200
+      "ema50_tv": 138.85657075061184,
+      "ema200_tv": 124.42052216224177,
+      "nextEarnings": 1804075200
     },
     {
-      "tv": "NYSE:FTI",
-      "ticker": "FTI",
+      "tv": "NYSE:TWLO",
+      "ticker": "TWLO",
+      "sector": "Technology Services",
+      "ema50_tv": 204.62970895950224,
+      "ema200_tv": 199.48904247422718,
+      "nextEarnings": 1802865600
+    },
+    {
+      "tv": "NYSE:VG",
+      "ticker": "VG",
       "sector": "Industrial Services",
-      "ema50_tv": 65.35166955700511,
-      "ema200_tv": 65.5415989476832,
+      "ema50_tv": 12.219180370601926,
+      "ema200_tv": 12.571407739192614,
+      "nextEarnings": 1804766400
+    },
+    {
+      "tv": "NYSE:WRB",
+      "ticker": "WRB",
+      "sector": "Finance",
+      "ema50_tv": 74.76301531949456,
+      "ema200_tv": 71.7735129628013,
+      "nextEarnings": 1801137600
+    },
+    {
+      "tv": "NASDAQ:BSP",
+      "ticker": "BSP",
+      "sector": "Technology Services",
+      "ema50_tv": 41.86951922945146,
+      "ema200_tv": null,
       "nextEarnings": 1803556800
     },
     {
-      "tv": "NASDAQ:ALNY",
-      "ticker": "ALNY",
-      "sector": "Health Technology",
-      "ema50_tv": 187.7421768938037,
-      "ema200_tv": 253.19653879791926,
-      "nextEarnings": 1802952000
-    },
-    {
-      "tv": "NASDAQ:INCY",
-      "ticker": "INCY",
-      "sector": "Health Technology",
-      "ema50_tv": 118.80653758624273,
-      "ema200_tv": 111.67095609135835,
-      "nextEarnings": 1802174400
-    },
-    {
-      "tv": "NYSE:AMRZ",
-      "ticker": "AMRZ",
-      "sector": "Non-Energy Minerals",
-      "ema50_tv": 41.59587711834798,
-      "ema200_tv": 45.97865449834155,
+      "tv": "NASDAQ:VRSK",
+      "ticker": "VRSK",
+      "sector": "Technology Services",
+      "ema50_tv": 199.56216676356516,
+      "ema200_tv": 196.65920063489096,
       "nextEarnings": 1803384000
     },
     {
-      "tv": "NYSE:LVS",
-      "ticker": "LVS",
+      "tv": "NYSE:DRI",
+      "ticker": "DRI",
       "sector": "Consumer Services",
-      "ema50_tv": 39.012319932638604,
-      "ema200_tv": 44.92974926978446,
-      "nextEarnings": 1801051200
+      "ema50_tv": 227.89198272314025,
+      "ema200_tv": 213.18016331284895,
+      "nextEarnings": 1797595200
     },
     {
-      "tv": "NYSE:XPO",
-      "ticker": "XPO",
-      "sector": "Transportation",
-      "ema50_tv": 187.07025585581658,
-      "ema200_tv": 186.4536464200416,
-      "nextEarnings": 1802260800
-    },
-    {
-      "tv": "NYSE:U",
-      "ticker": "U",
-      "sector": "Technology Services",
-      "ema50_tv": 46.571638247154624,
-      "ema200_tv": 38.7070335975494,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NASDAQ:VTRS",
-      "ticker": "VTRS",
-      "sector": "Health Technology",
-      "ema50_tv": 19.21261142254175,
-      "ema200_tv": 16.759380297158696,
-      "nextEarnings": 1803902400
-    },
-    {
-      "tv": "NASDAQ:PFG",
-      "ticker": "PFG",
-      "sector": "Finance",
-      "ema50_tv": 110.65445080861411,
-      "ema200_tv": 105.86066503217003,
-      "nextEarnings": 1802260800
-    },
-    {
-      "tv": "NASDAQ:CHTR",
-      "ticker": "CHTR",
-      "sector": "Consumer Services",
-      "ema50_tv": 134.15677431885112,
-      "ema200_tv": 157.26566038789701,
-      "nextEarnings": 1801224000
-    },
-    {
-      "tv": "NASDAQ:CDW",
-      "ticker": "CDW",
-      "sector": "Technology Services",
-      "ema50_tv": 163.1338785670176,
-      "ema200_tv": 147.76434019766108,
-      "nextEarnings": 1802260800
-    },
-    {
-      "tv": "NYSE:Q",
-      "ticker": "Q",
-      "sector": "Electronic Technology",
-      "ema50_tv": 118.24957091816054,
-      "ema200_tv": 119.54325110340413,
-      "nextEarnings": 1804161600
-    },
-    {
-      "tv": "NASDAQ:GH",
-      "ticker": "GH",
-      "sector": "Health Technology",
-      "ema50_tv": 161.609496785227,
-      "ema200_tv": 141.4833107270307,
+      "tv": "NYSE:CNP",
+      "ticker": "CNP",
+      "sector": "Utilities",
+      "ema50_tv": 40.34350069428101,
+      "ema200_tv": 40.52604314606222,
       "nextEarnings": 1803556800
     },
     {
-      "tv": "NYSE:XYL",
-      "ticker": "XYL",
+      "tv": "NYSE:DOV",
+      "ticker": "DOV",
       "sector": "Producer Manufacturing",
-      "ema50_tv": 99.91838622962374,
-      "ema200_tv": 111.5615468610447,
+      "ema50_tv": 201.7097185022532,
+      "ema200_tv": 202.79653588437787,
+      "nextEarnings": 1801137600
+    },
+    {
+      "tv": "NYSE:ES",
+      "ticker": "ES",
+      "sector": "Utilities",
+      "ema50_tv": 69.92345058640696,
+      "ema200_tv": 69.55229321681794,
+      "nextEarnings": 1802865600
+    },
+    {
+      "tv": "NASDAQ:HBAN",
+      "ticker": "HBAN",
+      "sector": "Finance",
+      "ema50_tv": 14.686000632292245,
+      "ema200_tv": 15.940817194519532,
+      "nextEarnings": 1801137600
+    },
+    {
+      "tv": "NYSE:OTIS",
+      "ticker": "OTIS",
+      "sector": "Industrial Services",
+      "ema50_tv": 74.03569293555765,
+      "ema200_tv": 75.73705927793863,
+      "nextEarnings": 1801656000
+    },
+    {
+      "tv": "NASDAQ:CTSH",
+      "ticker": "CTSH",
+      "sector": "Technology Services",
+      "ema50_tv": 61.95007890472611,
+      "ema200_tv": 61.088628389913985,
+      "nextEarnings": 1802260800
+    },
+    {
+      "tv": "NYSE:VICI",
+      "ticker": "VICI",
+      "sector": "Finance",
+      "ema50_tv": 24.32390590446539,
+      "ema200_tv": 25.98111141851992,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NASDAQ:FISV",
+      "ticker": "FISV",
+      "sector": "Commercial Services",
+      "ema50_tv": 53.45786577339541,
+      "ema200_tv": 59.97597258514773,
       "nextEarnings": 1802174400
     },
     {
-      "tv": "NYSE:PHM",
-      "ticker": "PHM",
-      "sector": "Consumer Durables",
-      "ema50_tv": 125.27908897819917,
-      "ema200_tv": 123.72593957624191,
-      "nextEarnings": 1801135800
+      "tv": "NYSE:CHD",
+      "ticker": "CHD",
+      "sector": "Consumer Non-Durables",
+      "ema50_tv": 108.67038714386553,
+      "ema200_tv": 101.48606686660025,
+      "nextEarnings": 1801224000
+    },
+    {
+      "tv": "NASDAQ:LSCC",
+      "ticker": "LSCC",
+      "sector": "Electronic Technology",
+      "ema50_tv": 126.18087251722311,
+      "ema200_tv": 115.5453419993342,
+      "nextEarnings": 1802692800
+    },
+    {
+      "tv": "NYSE:FE",
+      "ticker": "FE",
+      "sector": "Utilities",
+      "ema50_tv": 46.16876082589814,
+      "ema200_tv": 46.44197004586697,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NYSE:EXPD",
+      "ticker": "EXPD",
+      "sector": "Transportation",
+      "ema50_tv": 196.68030057285424,
+      "ema200_tv": 177.8408338319878,
+      "nextEarnings": 1802779200
+    },
+    {
+      "tv": "NYSE:HPQ",
+      "ticker": "HPQ",
+      "sector": "Electronic Technology",
+      "ema50_tv": 29.88770134944036,
+      "ema200_tv": 27.769207351774256,
+      "nextEarnings": 1803988800
+    },
+    {
+      "tv": "NASDAQ:ZM",
+      "ticker": "ZM",
+      "sector": "Technology Services",
+      "ema50_tv": 91.51591675088865,
+      "ema200_tv": 91.8054549538125,
+      "nextEarnings": 1803902400
+    },
+    {
+      "tv": "NYSE:AER",
+      "ticker": "AER",
+      "sector": "Finance",
+      "ema50_tv": 165.309376024688,
+      "ema200_tv": 150.7084549097352,
+      "nextEarnings": 1804075200
+    },
+    {
+      "tv": "NYSE:PPG",
+      "ticker": "PPG",
+      "sector": "Process Industries",
+      "ema50_tv": 118.13035975603124,
+      "ema200_tv": 114.01596929746096,
+      "nextEarnings": 1800532800
+    },
+    {
+      "tv": "NYSE:IOT",
+      "ticker": "IOT",
+      "sector": "Technology Services",
+      "ema50_tv": 40.90007579754089,
+      "ema200_tv": 38.16303971054169,
+      "nextEarnings": 1804766400
+    },
+    {
+      "tv": "NYSE:RBRK",
+      "ticker": "RBRK",
+      "sector": "Technology Services",
+      "ema50_tv": 110.95086763978578,
+      "ema200_tv": 94.02468864839912,
+      "nextEarnings": 1805371200
+    },
+    {
+      "tv": "NASDAQ:MSTR",
+      "ticker": "MSTR",
+      "sector": "Finance",
+      "ema50_tv": 96.8448612864828,
+      "ema200_tv": 133.81736058668844,
+      "nextEarnings": 1802260800
+    },
+    {
+      "tv": "NYSE:PPL",
+      "ticker": "PPL",
+      "sector": "Utilities",
+      "ema50_tv": 34.583843755012175,
+      "ema200_tv": 35.22420163908289,
+      "nextEarnings": 1802433600
     },
     {
       "tv": "NASDAQ:ENTG",
       "ticker": "ENTG",
       "sector": "Producer Manufacturing",
-      "ema50_tv": 146.11500071090094,
-      "ema200_tv": 137.46274937434313,
+      "ema50_tv": 145.54575896813472,
+      "ema200_tv": 137.8688624995937,
       "nextEarnings": 1802779200
+    },
+    {
+      "tv": "NASDAQ:COIN",
+      "ticker": "COIN",
+      "sector": "Finance",
+      "ema50_tv": 124.8239102242936,
+      "ema200_tv": 167.65495023169976,
+      "nextEarnings": 1802952000
+    },
+    {
+      "tv": "NYSE:EIX",
+      "ticker": "EIX",
+      "sector": "Utilities",
+      "ema50_tv": 61.5511805571278,
+      "ema200_tv": 63.824750181459365,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NYSE:Q",
+      "ticker": "Q",
+      "sector": "Electronic Technology",
+      "ema50_tv": 115.66083420556751,
+      "ema200_tv": 118.73116246352112,
+      "nextEarnings": 1804161600
+    },
+    {
+      "tv": "NASDAQ:INCY",
+      "ticker": "INCY",
+      "sector": "Health Technology",
+      "ema50_tv": 118.65812055719702,
+      "ema200_tv": 112.11257666451267,
+      "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NASDAQ:GH",
+      "ticker": "GH",
+      "sector": "Health Technology",
+      "ema50_tv": 163.0607914619287,
+      "ema200_tv": 143.22127356188966,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NYSE:HAL",
+      "ticker": "HAL",
+      "sector": "Industrial Services",
+      "ema50_tv": 31.705459672959876,
+      "ema200_tv": 33.190531390033925,
+      "nextEarnings": 1800963900
+    },
+    {
+      "tv": "NYSE:BRO",
+      "ticker": "BRO",
+      "sector": "Finance",
+      "ema50_tv": 71.95314814960132,
+      "ema200_tv": 70.9649464116416,
+      "nextEarnings": 1800878400
+    },
+    {
+      "tv": "NASDAQ:ARXS",
+      "ticker": "ARXS",
+      "sector": "Electronic Technology",
+      "ema50_tv": 52.427659891551606,
+      "ema200_tv": null,
+      "nextEarnings": 1804075200
+    },
+    {
+      "tv": "NYSE:OMC",
+      "ticker": "OMC",
+      "sector": "Commercial Services",
+      "ema50_tv": 86.81359996861755,
+      "ema200_tv": 81.74178071802926,
+      "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NYSE:TPR",
+      "ticker": "TPR",
+      "sector": "Retail Trade",
+      "ema50_tv": 124.38247388480171,
+      "ema200_tv": 127.57469222869044,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NYSE:AMRZ",
+      "ticker": "AMRZ",
+      "sector": "Non-Energy Minerals",
+      "ema50_tv": 41.85916234330618,
+      "ema200_tv": 45.75610542937694,
+      "nextEarnings": 1803384000
+    },
+    {
+      "tv": "NYSE:FTI",
+      "ticker": "FTI",
+      "sector": "Industrial Services",
+      "ema50_tv": 63.819100363652915,
+      "ema200_tv": 65.10826220239123,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NYSE:USFD",
+      "ticker": "USFD",
+      "sector": "Distribution Services",
+      "ema50_tv": 107.55163168087093,
+      "ema200_tv": 98.3885017044553,
+      "nextEarnings": 1802952000
+    },
+    {
+      "tv": "NASDAQ:AFRM",
+      "ticker": "AFRM",
+      "sector": "Finance",
+      "ema50_tv": 66.52395088372617,
+      "ema200_tv": 68.43800702975012,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NYSE:STZ",
+      "ticker": "STZ",
+      "sector": "Consumer Non-Durables",
+      "ema50_tv": 138.45334605123375,
+      "ema200_tv": 139.4891236084945,
+      "nextEarnings": 1799269200
+    },
+    {
+      "tv": "NASDAQ:ALNY",
+      "ticker": "ALNY",
+      "sector": "Health Technology",
+      "ema50_tv": 183.7015394034462,
+      "ema200_tv": 247.66296453122828,
+      "nextEarnings": 1802952000
+    },
+    {
+      "tv": "NYSE:CFG",
+      "ticker": "CFG",
+      "sector": "Finance",
+      "ema50_tv": 61.211749474691175,
+      "ema200_tv": 63.285095267841896,
+      "nextEarnings": 1800012000
+    },
+    {
+      "tv": "NYSE:GPN",
+      "ticker": "GPN",
+      "sector": "Technology Services",
+      "ema50_tv": 89.55886958743238,
+      "ema200_tv": 83.99764130112257,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NASDAQ:CDW",
+      "ticker": "CDW",
+      "sector": "Technology Services",
+      "ema50_tv": 165.65225911642955,
+      "ema200_tv": 149.5004302827343,
+      "nextEarnings": 1802260800
+    },
+    {
+      "tv": "NASDAQ:VTRS",
+      "ticker": "VTRS",
+      "sector": "Health Technology",
+      "ema50_tv": 19.27006082083512,
+      "ema200_tv": 16.94167345496969,
+      "nextEarnings": 1803902400
+    },
+    {
+      "tv": "NASDAQ:CHTR",
+      "ticker": "CHTR",
+      "sector": "Consumer Services",
+      "ema50_tv": 144.1180410927187,
+      "ema200_tv": 158.470092582783,
+      "nextEarnings": 1801224000
+    },
+    {
+      "tv": "NYSE:NRG",
+      "ticker": "NRG",
+      "sector": "Utilities",
+      "ema50_tv": 99.56525614798093,
+      "ema200_tv": 118.4370588894,
+      "nextEarnings": 1804075200
+    },
+    {
+      "tv": "NYSE:LVS",
+      "ticker": "LVS",
+      "sector": "Consumer Services",
+      "ema50_tv": 38.38470320635754,
+      "ema200_tv": 44.359393350325014,
+      "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NASDAQ:GFS",
+      "ticker": "GFS",
+      "sector": "Electronic Technology",
+      "ema50_tv": 41.09748287493875,
+      "ema200_tv": 48.17165613465255,
+      "nextEarnings": 1802779200
+    },
+    {
+      "tv": "NASDAQ:MDB",
+      "ticker": "MDB",
+      "sector": "Technology Services",
+      "ema50_tv": 312.0589163125319,
+      "ema200_tv": 334.0102097364752,
+      "nextEarnings": 1804593600
+    },
+    {
+      "tv": "NYSE:XYL",
+      "ticker": "XYL",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 98.64459732683505,
+      "ema200_tv": 110.42964739490654,
+      "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NYSE:XPO",
+      "ticker": "XPO",
+      "sector": "Transportation",
+      "ema50_tv": 187.51870174621936,
+      "ema200_tv": 186.64200896289418,
+      "nextEarnings": 1801741500
     },
     {
       "tv": "NYSE:BR",
       "ticker": "BR",
       "sector": "Technology Services",
-      "ema50_tv": 180.8195602625354,
-      "ema200_tv": 177.06749014908934,
+      "ema50_tv": 183.85423944777892,
+      "ema200_tv": 178.16955150192027,
       "nextEarnings": 1801742400
     },
     {
       "tv": "NYSE:CMS",
       "ticker": "CMS",
       "sector": "Utilities",
-      "ema50_tv": 69.59885403905037,
-      "ema200_tv": 70.76742560633888,
+      "ema50_tv": 69.49690777647147,
+      "ema200_tv": 70.66323718918518,
       "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NASDAQ:SYM",
-      "ticker": "SYM",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 38.58017791708466,
-      "ema200_tv": 43.86154326176332,
-      "nextEarnings": 1802260800
-    },
-    {
-      "tv": "NYSE:RF",
-      "ticker": "RF",
-      "sector": "Finance",
-      "ema50_tv": 27.88675539299154,
-      "ema200_tv": 28.211457923144728,
-      "nextEarnings": 1800615600
-    },
-    {
-      "tv": "NASDAQ:CBRS",
-      "ticker": "CBRS",
-      "sector": "Technology Services",
-      "ema50_tv": 121.77649663561486,
-      "ema200_tv": null,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:WSM",
-      "ticker": "WSM",
-      "sector": "Retail Trade",
-      "ema50_tv": 228.69601805907192,
-      "ema200_tv": 220.9422016446364,
-      "nextEarnings": 1805284800
-    },
-    {
-      "tv": "NASDAQ:MDB",
-      "ticker": "MDB",
-      "sector": "Technology Services",
-      "ema50_tv": 328.4965232465614,
-      "ema200_tv": 339.29165199579876,
-      "nextEarnings": 1804593600
-    },
-    {
-      "tv": "NASDAQ:TROW",
-      "ticker": "TROW",
-      "sector": "Finance",
-      "ema50_tv": 105.63508691689727,
-      "ema200_tv": 105.64609817449814,
-      "nextEarnings": 1801137600
-    },
-    {
-      "tv": "NYSE:TSN",
-      "ticker": "TSN",
-      "sector": "Consumer Non-Durables",
-      "ema50_tv": 59.61137641431781,
-      "ema200_tv": 58.412138149535195,
-      "nextEarnings": 1802088000
-    },
-    {
-      "tv": "NYSE:LUV",
-      "ticker": "LUV",
-      "sector": "Transportation",
-      "ema50_tv": 44.38666433419074,
-      "ema200_tv": 42.64372929031812,
-      "nextEarnings": 1801051200
-    },
-    {
-      "tv": "NASDAQ:AFRM",
-      "ticker": "AFRM",
-      "sector": "Finance",
-      "ema50_tv": 67.02704278263684,
-      "ema200_tv": 68.69760231798163,
-      "nextEarnings": 1802347200
     },
     {
       "tv": "NASDAQ:PTC",
       "ticker": "PTC",
       "sector": "Technology Services",
-      "ema50_tv": 186.6822247668515,
-      "ema200_tv": 164.5943330330277,
+      "ema50_tv": 189.06875480595386,
+      "ema200_tv": 166.74811219527425,
       "nextEarnings": 1801656000
+    },
+    {
+      "tv": "NYSE:PHM",
+      "ticker": "PHM",
+      "sector": "Consumer Durables",
+      "ema50_tv": 123.95392526254373,
+      "ema200_tv": 123.48268947460615,
+      "nextEarnings": 1801135800
+    },
+    {
+      "tv": "NYSE:WSM",
+      "ticker": "WSM",
+      "sector": "Retail Trade",
+      "ema50_tv": 217.2263118413838,
+      "ema200_tv": 218.30135556440482,
+      "nextEarnings": 1805284800
+    },
+    {
+      "tv": "NYSE:TSN",
+      "ticker": "TSN",
+      "sector": "Consumer Non-Durables",
+      "ema50_tv": 60.41502776741931,
+      "ema200_tv": 58.715728254342096,
+      "nextEarnings": 1802088000
+    },
+    {
+      "tv": "NYSE:U",
+      "ticker": "U",
+      "sector": "Technology Services",
+      "ema50_tv": 47.374128963587694,
+      "ema200_tv": 39.47163461565206,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NASDAQ:MTSI",
+      "ticker": "MTSI",
+      "sector": "Electronic Technology",
+      "ema50_tv": 241.575538464158,
+      "ema200_tv": 256.948966019414,
+      "nextEarnings": 1801137600
     },
     {
       "tv": "NYSE:NI",
       "ticker": "NI",
       "sector": "Utilities",
-      "ema50_tv": 43.959475722513716,
-      "ema200_tv": 43.79293028087068,
+      "ema50_tv": 43.63488233242333,
+      "ema200_tv": 43.71733592684721,
       "nextEarnings": 1802865600
     },
     {
-      "tv": "NYSE:EFX",
-      "ticker": "EFX",
-      "sector": "Commercial Services",
-      "ema50_tv": 177.1809475944552,
-      "ema200_tv": 181.1750466060279,
-      "nextEarnings": 1802260800
+      "tv": "NYSE:RF",
+      "ticker": "RF",
+      "sector": "Finance",
+      "ema50_tv": 26.99100706177109,
+      "ema200_tv": 27.944262424055758,
+      "nextEarnings": 1800615600
     },
     {
-      "tv": "NYSE:BBY",
-      "ticker": "BBY",
-      "sector": "Retail Trade",
-      "ema50_tv": 97.92744588947295,
-      "ema200_tv": 85.31735976742155,
-      "nextEarnings": 1804161600
-    },
-    {
-      "tv": "NYSE:SW",
-      "ticker": "SW",
-      "sector": "Process Industries",
-      "ema50_tv": 42.36163571835821,
-      "ema200_tv": 43.18087601713869,
-      "nextEarnings": 1802865600
+      "tv": "NASDAQ:CRDO",
+      "ticker": "CRDO",
+      "sector": "Electronic Technology",
+      "ema50_tv": 129.88339242083723,
+      "ema200_tv": 163.83769848830377,
+      "nextEarnings": 1804593600
     },
     {
       "tv": "NYSE:DD",
       "ticker": "DD",
       "sector": "Process Industries",
-      "ema50_tv": 146.74120152773813,
-      "ema200_tv": 137.26694589530427,
+      "ema50_tv": 148.09517962941683,
+      "ema200_tv": 138.2917961992693,
       "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NYSE:LUV",
+      "ticker": "LUV",
+      "sector": "Transportation",
+      "ema50_tv": 43.80845786898785,
+      "ema200_tv": 42.60329798617692,
+      "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NASDAQ:PFG",
+      "ticker": "PFG",
+      "sector": "Finance",
+      "ema50_tv": 106.9295920512971,
+      "ema200_tv": 105.16650374942489,
+      "nextEarnings": 1802260800
+    },
+    {
+      "tv": "NASDAQ:TROW",
+      "ticker": "TROW",
+      "sector": "Finance",
+      "ema50_tv": 103.09753901016919,
+      "ema200_tv": 104.95356096427837,
+      "nextEarnings": 1801137600
     },
     {
       "tv": "NYSE:IFF",
       "ticker": "IFF",
       "sector": "Consumer Non-Durables",
-      "ema50_tv": 84.91926793172055,
-      "ema200_tv": 80.90260535265341,
+      "ema50_tv": 83.8068043327341,
+      "ema200_tv": 80.87193078373127,
       "nextEarnings": 1802260800
     },
     {
-      "tv": "NYSE:DOW",
-      "ticker": "DOW",
-      "sector": "Process Industries",
-      "ema50_tv": 30.402228282398752,
-      "ema200_tv": 30.96812825633634,
-      "nextEarnings": 1801134000
-    },
-    {
-      "tv": "NYSE:SYF",
-      "ticker": "SYF",
-      "sector": "Finance",
-      "ema50_tv": 71.23158796482315,
-      "ema200_tv": 73.05817700111862,
-      "nextEarnings": 1800619200
-    },
-    {
-      "tv": "NASDAQ:GFS",
-      "ticker": "GFS",
-      "sector": "Electronic Technology",
-      "ema50_tv": 42.29053394131323,
-      "ema200_tv": 48.9545827661318,
-      "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NASDAQ:SMMT",
-      "ticker": "SMMT",
-      "sector": "Health Technology",
-      "ema50_tv": 17.20659734671219,
-      "ema200_tv": 16.593714476456945,
-      "nextEarnings": 1805371200
-    },
-    {
-      "tv": "NYSE:NRG",
-      "ticker": "NRG",
-      "sector": "Utilities",
-      "ema50_tv": 99.03897097742076,
-      "ema200_tv": 119.69678832569438,
-      "nextEarnings": 1804075200
-    },
-    {
-      "tv": "NYSE:KEY",
-      "ticker": "KEY",
-      "sector": "Finance",
-      "ema50_tv": 20.538728041161313,
-      "ema200_tv": 20.93646741336303,
-      "nextEarnings": 1800444600
-    },
-    {
-      "tv": "NYSE:AMCR",
-      "ticker": "AMCR",
-      "sector": "Process Industries",
-      "ema50_tv": 44.49852700939231,
-      "ema200_tv": 43.7169671781662,
-      "nextEarnings": null
+      "tv": "NASDAQ:SYM",
+      "ticker": "SYM",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 37.02506918997488,
+      "ema200_tv": 43.076512523444734,
+      "nextEarnings": 1802260800
     },
     {
       "tv": "NYSE:ZBH",
       "ticker": "ZBH",
       "sector": "Health Technology",
-      "ema50_tv": 101.86046350949896,
-      "ema200_tv": 96.12508584303316,
+      "ema50_tv": 102.70359454162386,
+      "ema200_tv": 96.74964207058697,
       "nextEarnings": 1802347200
     },
     {
-      "tv": "NASDAQ:EVRG",
-      "ticker": "EVRG",
-      "sector": "Utilities",
-      "ema50_tv": 85.58880425403053,
-      "ema200_tv": 82.37178456268616,
-      "nextEarnings": 1803038400
+      "tv": "NYSE:SW",
+      "ticker": "SW",
+      "sector": "Process Industries",
+      "ema50_tv": 41.41026789244744,
+      "ema200_tv": 42.8660827406415,
+      "nextEarnings": 1802865600
     },
     {
-      "tv": "NYSE:TOST",
-      "ticker": "TOST",
-      "sector": "Technology Services",
-      "ema50_tv": 33.31139017478731,
-      "ema200_tv": 31.91769408991671,
-      "nextEarnings": 1802952000
+      "tv": "NYSE:BBY",
+      "ticker": "BBY",
+      "sector": "Retail Trade",
+      "ema50_tv": 97.32083892866207,
+      "ema200_tv": 86.01354274050219,
+      "nextEarnings": 1804161600
     },
     {
-      "tv": "NASDAQ:LSCC",
-      "ticker": "LSCC",
-      "sector": "Electronic Technology",
-      "ema50_tv": 116.35537088069455,
-      "ema200_tv": 112.6327618889798,
-      "nextEarnings": 1802692800
-    },
-    {
-      "tv": "NYSE:FTV",
-      "ticker": "FTV",
-      "sector": "Electronic Technology",
-      "ema50_tv": 64.03046281865026,
-      "ema200_tv": 60.06935547320837,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NASDAQ:GEN",
-      "ticker": "GEN",
-      "sector": "Technology Services",
-      "ema50_tv": 28.84232306547246,
-      "ema200_tv": 26.680746781164917,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NASDAQ:EXE",
-      "ticker": "EXE",
-      "sector": "Energy Minerals",
-      "ema50_tv": 87.66687965998639,
-      "ema200_tv": 93.36390504999794,
-      "nextEarnings": 1804075200
-    },
-    {
-      "tv": "NYSE:APG",
-      "ticker": "APG",
-      "sector": "Industrial Services",
-      "ema50_tv": 43.13245357388248,
-      "ema200_tv": 41.210954924548204,
-      "nextEarnings": 1804075200
-    },
-    {
-      "tv": "NASDAQ:LNT",
-      "ticker": "LNT",
-      "sector": "Utilities",
-      "ema50_tv": 71.15871944957858,
-      "ema200_tv": 69.98694860888278,
-      "nextEarnings": 1802952000
-    },
-    {
-      "tv": "NASDAQ:SBAC",
-      "ticker": "SBAC",
-      "sector": "Finance",
-      "ema50_tv": 180.0812048558624,
-      "ema200_tv": 187.05001904089715,
-      "nextEarnings": 1803902400
+      "tv": "NYSE:EFX",
+      "ticker": "EFX",
+      "sector": "Commercial Services",
+      "ema50_tv": 175.75794246254847,
+      "ema200_tv": 180.5296848615048,
+      "nextEarnings": 1802260800
     },
     {
       "tv": "NYSE:RDDT",
       "ticker": "RDDT",
       "sector": "Technology Services",
-      "ema50_tv": 114.61382519909809,
-      "ema200_tv": 146.8616688151433,
+      "ema50_tv": 110.13946584124288,
+      "ema200_tv": 143.43619505141126,
       "nextEarnings": 1802865600
     },
     {
-      "tv": "NASDAQ:CHKP",
-      "ticker": "CHKP",
+      "tv": "NYSE:NVT",
+      "ticker": "NVT",
+      "sector": "Electronic Technology",
+      "ema50_tv": 122.29648568923797,
+      "ema200_tv": 134.14677725583525,
+      "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NYSE:APG",
+      "ticker": "APG",
+      "sector": "Industrial Services",
+      "ema50_tv": 43.375452344016274,
+      "ema200_tv": 41.40751437809669,
+      "nextEarnings": 1804075200
+    },
+    {
+      "tv": "NYSE:SYF",
+      "ticker": "SYF",
+      "sector": "Finance",
+      "ema50_tv": 68.95792532826292,
+      "ema200_tv": 72.31132244352965,
+      "nextEarnings": 1800619200
+    },
+    {
+      "tv": "NASDAQ:EVRG",
+      "ticker": "EVRG",
+      "sector": "Utilities",
+      "ema50_tv": 84.72242954091269,
+      "ema200_tv": 82.35426779315655,
+      "nextEarnings": 1803038400
+    },
+    {
+      "tv": "NYSE:FTV",
+      "ticker": "FTV",
+      "sector": "Electronic Technology",
+      "ema50_tv": 63.92799095822811,
+      "ema200_tv": 60.3127622053077,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NYSE:KEY",
+      "ticker": "KEY",
+      "sector": "Finance",
+      "ema50_tv": 19.887006917043877,
+      "ema200_tv": 20.73081471952331,
+      "nextEarnings": 1800444600
+    },
+    {
+      "tv": "NASDAQ:EXE",
+      "ticker": "EXE",
+      "sector": "Energy Minerals",
+      "ema50_tv": 86.28743216086622,
+      "ema200_tv": 92.6026603950286,
+      "nextEarnings": 1804075200
+    },
+    {
+      "tv": "NYSE:TOST",
+      "ticker": "TOST",
       "sector": "Technology Services",
-      "ema50_tv": 153.0509298333328,
-      "ema200_tv": 148.2801313963644,
+      "ema50_tv": 33.111641070776955,
+      "ema200_tv": 31.960118018685154,
+      "nextEarnings": 1802952000
+    },
+    {
+      "tv": "NASDAQ:FTAI",
+      "ticker": "FTAI",
+      "sector": "Electronic Technology",
+      "ema50_tv": 177.8048950766121,
+      "ema200_tv": 197.02471583024902,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NASDAQ:SMMT",
+      "ticker": "SMMT",
+      "sector": "Health Technology",
+      "ema50_tv": 18.781879817400313,
+      "ema200_tv": 17.074689091476188,
+      "nextEarnings": 1805371200
+    },
+    {
+      "tv": "NYSE:AMCR",
+      "ticker": "AMCR",
+      "sector": "Process Industries",
+      "ema50_tv": 43.80780491919589,
+      "ema200_tv": 43.583578343007154,
+      "nextEarnings": null
+    },
+    {
+      "tv": "NYSE:DOW",
+      "ticker": "DOW",
+      "sector": "Process Industries",
+      "ema50_tv": 29.3171957727472,
+      "ema200_tv": 30.632850093820696,
+      "nextEarnings": 1801134000
+    },
+    {
+      "tv": "NASDAQ:TSCO",
+      "ticker": "TSCO",
+      "sector": "Retail Trade",
+      "ema50_tv": 35.734803399818965,
+      "ema200_tv": 37.42876249773305,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NASDAQ:SWKS",
+      "ticker": "SWKS",
+      "sector": "Electronic Technology",
+      "ema50_tv": 80.49245204297735,
+      "ema200_tv": 74.74103276472033,
+      "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NASDAQ:GEN",
+      "ticker": "GEN",
+      "sector": "Technology Services",
+      "ema50_tv": 29.415220084809075,
+      "ema200_tv": 26.988018019505816,
       "nextEarnings": 1801742400
     },
     {
       "tv": "NASDAQ:SSNC",
       "ticker": "SSNC",
       "sector": "Technology Services",
-      "ema50_tv": 78.83096914055353,
-      "ema200_tv": 77.33751133047139,
+      "ema50_tv": 78.11403175639599,
+      "ema200_tv": 77.24136845665484,
       "nextEarnings": 1802347200
     },
     {
-      "tv": "NASDAQ:TPG",
-      "ticker": "TPG",
-      "sector": "Finance",
-      "ema50_tv": 47.109419777527854,
-      "ema200_tv": 47.414467696973986,
-      "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NYSE:FDXF",
-      "ticker": "FDXF",
-      "sector": "Transportation",
-      "ema50_tv": 124.29822458428656,
-      "ema200_tv": null,
-      "nextEarnings": 1804075200
-    },
-    {
-      "tv": "NYSE:PR",
-      "ticker": "PR",
-      "sector": "Energy Minerals",
-      "ema50_tv": 22.42504416006223,
-      "ema200_tv": 20.79953855236011,
-      "nextEarnings": 1803988800
-    },
-    {
-      "tv": "NYSE:ROL",
-      "ticker": "ROL",
-      "sector": "Commercial Services",
-      "ema50_tv": 36.65061800880465,
-      "ema200_tv": 42.194237218810166,
-      "nextEarnings": 1802865600
-    },
-    {
-      "tv": "NASDAQ:TSCO",
-      "ticker": "TSCO",
-      "sector": "Retail Trade",
-      "ema50_tv": 35.97563906056595,
-      "ema200_tv": 37.60584084555527,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NYSE:LEN",
-      "ticker": "LEN",
-      "sector": "Consumer Durables",
-      "ema50_tv": 82.51019874012508,
-      "ema200_tv": 89.63549888413411,
-      "nextEarnings": 1797454800
-    },
-    {
-      "tv": "NASDAQ:FTAI",
-      "ticker": "FTAI",
-      "sector": "Electronic Technology",
-      "ema50_tv": 176.7525514498746,
-      "ema200_tv": 198.17748459451485,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:GFL",
-      "ticker": "GFL",
-      "sector": "Industrial Services",
-      "ema50_tv": 42.77131582372664,
-      "ema200_tv": 41.98218921130761,
-      "nextEarnings": 1803384000
-    },
-    {
-      "tv": "NASDAQ:SWKS",
-      "ticker": "SWKS",
-      "sector": "Electronic Technology",
-      "ema50_tv": 81.42059446368833,
-      "ema200_tv": 74.53431118211286,
-      "nextEarnings": 1802174400
-    },
-    {
-      "tv": "NASDAQ:HST",
-      "ticker": "HST",
-      "sector": "Finance",
-      "ema50_tv": 24.706556242480165,
-      "ema200_tv": 22.717268696868352,
-      "nextEarnings": 1802293200
-    },
-    {
-      "tv": "NYSE:NVT",
-      "ticker": "NVT",
-      "sector": "Electronic Technology",
-      "ema50_tv": 125.3972153445854,
-      "ema200_tv": 135.71156401577463,
-      "nextEarnings": 1802174400
-    },
-    {
-      "tv": "NASDAQ:WMG",
-      "ticker": "WMG",
-      "sector": "Commercial Services",
-      "ema50_tv": 31.279471895012733,
-      "ema200_tv": 29.65478449627657,
-      "nextEarnings": 1802347200
-    },
-    {
-      "tv": "NYSE:GIS",
-      "ticker": "GIS",
-      "sector": "Consumer Non-Durables",
-      "ema50_tv": 34.49834725679387,
-      "ema200_tv": 37.368915877961626,
-      "nextEarnings": 1797508800
-    },
-    {
-      "tv": "NYSE:PFGC",
-      "ticker": "PFGC",
-      "sector": "Transportation",
-      "ema50_tv": 105.35345515283464,
-      "ema200_tv": 100.51118733461604,
-      "nextEarnings": 1802260800
-    },
-    {
-      "tv": "NYSE:YUMC",
-      "ticker": "YUMC",
-      "sector": "Consumer Services",
-      "ema50_tv": 48.46043580571577,
-      "ema200_tv": 46.54821024609755,
-      "nextEarnings": 1802174400
-    },
-    {
-      "tv": "NYSE:AS",
-      "ticker": "AS",
-      "sector": "Consumer Durables",
-      "ema50_tv": 30.143770199291946,
-      "ema200_tv": 31.94146455632679,
-      "nextEarnings": 1803988800
-    },
-    {
-      "tv": "NYSE:LDOS",
-      "ticker": "LDOS",
-      "sector": "Technology Services",
-      "ema50_tv": 131.45396271307249,
-      "ema200_tv": 137.14793654714165,
-      "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NASDAQ:RIVN",
-      "ticker": "RIVN",
-      "sector": "Consumer Durables",
-      "ema50_tv": 12.864647663062685,
-      "ema200_tv": 14.534809722660235,
-      "nextEarnings": 1803556800
-    },
-    {
-      "tv": "NYSE:RVTY",
-      "ticker": "RVTY",
-      "sector": "Health Technology",
-      "ema50_tv": 151.05298876447378,
-      "ema200_tv": 127.49446399159385,
-      "nextEarnings": 1801742400
+      "tv": "NASDAQ:LNT",
+      "ticker": "LNT",
+      "sector": "Utilities",
+      "ema50_tv": 70.89410728385961,
+      "ema200_tv": 69.99719472008368,
+      "nextEarnings": 1802952000
     },
     {
       "tv": "NASDAQ:BBIO",
       "ticker": "BBIO",
       "sector": "Health Technology",
-      "ema50_tv": 78.67337574340247,
-      "ema200_tv": 72.93073370332831,
+      "ema50_tv": 81.5880336679013,
+      "ema200_tv": 74.12210790706037,
       "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NYSE:FDXF",
+      "ticker": "FDXF",
+      "sector": "Transportation",
+      "ema50_tv": 122.9564531215696,
+      "ema200_tv": null,
+      "nextEarnings": 1804075200
+    },
+    {
+      "tv": "NYSE:RVTY",
+      "ticker": "RVTY",
+      "sector": "Health Technology",
+      "ema50_tv": 150.98319615149276,
+      "ema200_tv": 129.05724662903015,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NYSE:PFGC",
+      "ticker": "PFGC",
+      "sector": "Transportation",
+      "ema50_tv": 106.8940744677715,
+      "ema200_tv": 101.2668375652173,
+      "nextEarnings": 1802260800
+    },
+    {
+      "tv": "NYSE:ROL",
+      "ticker": "ROL",
+      "sector": "Commercial Services",
+      "ema50_tv": 36.6994898527194,
+      "ema200_tv": 41.834105776257,
+      "nextEarnings": 1802865600
+    },
+    {
+      "tv": "NYSE:AS",
+      "ticker": "AS",
+      "sector": "Consumer Durables",
+      "ema50_tv": 30.079823577824676,
+      "ema200_tv": 31.80342435054825,
+      "nextEarnings": 1803988800
+    },
+    {
+      "tv": "NYSE:YUMC",
+      "ticker": "YUMC",
+      "sector": "Consumer Services",
+      "ema50_tv": 49.321091782326995,
+      "ema200_tv": 46.916384198106265,
+      "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NASDAQ:RIVN",
+      "ticker": "RIVN",
+      "sector": "Consumer Durables",
+      "ema50_tv": 12.547154005371537,
+      "ema200_tv": 14.332911559163325,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NASDAQ:TPG",
+      "ticker": "TPG",
+      "sector": "Finance",
+      "ema50_tv": 46.35398599077824,
+      "ema200_tv": 47.18770977144495,
+      "nextEarnings": 1802779200
+    },
+    {
+      "tv": "NASDAQ:WMG",
+      "ticker": "WMG",
+      "sector": "Commercial Services",
+      "ema50_tv": 31.75405952591854,
+      "ema200_tv": 29.89734816612848,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NASDAQ:TSEM",
+      "ticker": "TSEM",
+      "sector": "Electronic Technology",
+      "ema50_tv": 155.37166922767264,
+      "ema200_tv": 180.11254964542832,
+      "nextEarnings": 1802865600
+    },
+    {
+      "tv": "NYSE:GFL",
+      "ticker": "GFL",
+      "sector": "Industrial Services",
+      "ema50_tv": 42.17651380846176,
+      "ema200_tv": 41.87471733483366,
+      "nextEarnings": 1803384000
+    },
+    {
+      "tv": "NASDAQ:CHKP",
+      "ticker": "CHKP",
+      "sector": "Technology Services",
+      "ema50_tv": 157.02570005061872,
+      "ema200_tv": 149.7139890130205,
+      "nextEarnings": 1801742400
+    },
+    {
+      "tv": "NASDAQ:CHRW",
+      "ticker": "CHRW",
+      "sector": "Transportation",
+      "ema50_tv": 141.78046231262923,
+      "ema200_tv": 152.31847080701965,
+      "nextEarnings": 1801656000
+    },
+    {
+      "tv": "NYSE:BG",
+      "ticker": "BG",
+      "sector": "Process Industries",
+      "ema50_tv": 95.83574748087537,
+      "ema200_tv": 105.62800004522177,
+      "nextEarnings": 1802260800
+    },
+    {
+      "tv": "NASDAQ:SMCI",
+      "ticker": "SMCI",
+      "sector": "Electronic Technology",
+      "ema50_tv": 27.684450850492496,
+      "ema200_tv": 32.340420998418544,
+      "nextEarnings": 1801569600
+    },
+    {
+      "tv": "NASDAQ:EXEL",
+      "ticker": "EXEL",
+      "sector": "Health Technology",
+      "ema50_tv": 66.09644403047804,
+      "ema200_tv": 57.01678679097232,
+      "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NYSE:GIS",
+      "ticker": "GIS",
+      "sector": "Consumer Non-Durables",
+      "ema50_tv": 33.69197585308163,
+      "ema200_tv": 36.95389936472023,
+      "nextEarnings": 1805889600
+    },
+    {
+      "tv": "NASDAQ:HST",
+      "ticker": "HST",
+      "sector": "Finance",
+      "ema50_tv": 24.667084929385673,
+      "ema200_tv": 22.843472935735466,
+      "nextEarnings": 1802293200
+    },
+    {
+      "tv": "NYSE:LDOS",
+      "ticker": "LDOS",
+      "sector": "Technology Services",
+      "ema50_tv": 133.1355528270421,
+      "ema200_tv": 137.24277712108045,
+      "nextEarnings": 1802779200
+    },
+    {
+      "tv": "NASDAQ:NBIX",
+      "ticker": "NBIX",
+      "sector": "Health Technology",
+      "ema50_tv": 160.3180738285687,
+      "ema200_tv": 153.03587593873934,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NASDAQ:SOFI",
+      "ticker": "SOFI",
+      "sector": "Finance",
+      "ema50_tv": 14.326140250301554,
+      "ema200_tv": 16.845512688516298,
+      "nextEarnings": 1801483200
+    },
+    {
+      "tv": "NYSE:CRL",
+      "ticker": "CRL",
+      "sector": "Commercial Services",
+      "ema50_tv": 328.94845284280024,
+      "ema200_tv": 267.9629728877906,
+      "nextEarnings": 1803470400
+    },
+    {
+      "tv": "NYSE:PR",
+      "ticker": "PR",
+      "sector": "Energy Minerals",
+      "ema50_tv": 21.76908751733594,
+      "ema200_tv": 20.73113080456735,
+      "nextEarnings": 1803988800
+    },
+    {
+      "tv": "NYSE:KIM",
+      "ticker": "KIM",
+      "sector": "Finance",
+      "ema50_tv": 24.72099234025255,
+      "ema200_tv": 23.877470394782954,
+      "nextEarnings": 1801828200
+    },
+    {
+      "tv": "NASDAQ:AKAM",
+      "ticker": "AKAM",
+      "sector": "Technology Services",
+      "ema50_tv": 99.94131242119612,
+      "ema200_tv": 104.43283594936518,
+      "nextEarnings": 1802779200
     },
     {
       "tv": "NYSE:BALL",
       "ticker": "BALL",
       "sector": "Process Industries",
-      "ema50_tv": 64.36124988875011,
-      "ema200_tv": 61.207219166129256,
+      "ema50_tv": 64.17993417524102,
+      "ema200_tv": 61.374740644410025,
       "nextEarnings": 1801742400
     },
     {
-      "tv": "NASDAQ:CRDO",
-      "ticker": "CRDO",
-      "sector": "Electronic Technology",
-      "ema50_tv": 142.34977491750683,
-      "ema200_tv": 169.11222748797974,
-      "nextEarnings": 1804593600
+      "tv": "NASDAQ:HAS",
+      "ticker": "HAS",
+      "sector": "Consumer Durables",
+      "ema50_tv": 111.71494890502818,
+      "ema200_tv": 98.15126458551735,
+      "nextEarnings": 1802779200
     },
     {
-      "tv": "NYSE:LYB",
-      "ticker": "LYB",
-      "sector": "Process Industries",
-      "ema50_tv": 59.80246632056821,
-      "ema200_tv": 61.439498145289605,
-      "nextEarnings": 1801224000
+      "tv": "NASDAQ:SITM",
+      "ticker": "SITM",
+      "sector": "Electronic Technology",
+      "ema50_tv": 155.96320291432028,
+      "ema200_tv": 168.591466220174,
+      "nextEarnings": 1801656000
     },
     {
       "tv": "NYSE:BEN",
       "ticker": "BEN",
       "sector": "Finance",
-      "ema50_tv": 33.52288194286224,
-      "ema200_tv": 31.29607079949151,
+      "ema50_tv": 33.00249723501291,
+      "ema200_tv": 31.306125394229095,
       "nextEarnings": 1801483200
     },
     {
       "tv": "NYSE:GPC",
       "ticker": "GPC",
       "sector": "Distribution Services",
-      "ema50_tv": 124.66342519493826,
-      "ema200_tv": 123.46815529993259,
+      "ema50_tv": 123.16250186655252,
+      "ema200_tv": 123.15136166361494,
       "nextEarnings": 1802952000
-    },
-    {
-      "tv": "NYSE:CF",
-      "ticker": "CF",
-      "sector": "Process Industries",
-      "ema50_tv": 119.41639297231394,
-      "ema200_tv": 115.34858087215612,
-      "nextEarnings": 1802865600
-    },
-    {
-      "tv": "NYSE:BG",
-      "ticker": "BG",
-      "sector": "Process Industries",
-      "ema50_tv": 98.47911196577566,
-      "ema200_tv": 106.9280422561232,
-      "nextEarnings": 1802260800
-    },
-    {
-      "tv": "NASDAQ:SOFI",
-      "ticker": "SOFI",
-      "sector": "Finance",
-      "ema50_tv": 14.910000331026401,
-      "ema200_tv": 17.157925242716193,
-      "nextEarnings": 1801483200
-    },
-    {
-      "tv": "NASDAQ:MTSI",
-      "ticker": "MTSI",
-      "sector": "Electronic Technology",
-      "ema50_tv": 242.79663741215612,
-      "ema200_tv": 258.3978240389323,
-      "nextEarnings": 1801137600
-    },
-    {
-      "tv": "NASDAQ:CHRW",
-      "ticker": "CHRW",
-      "sector": "Transportation",
-      "ema50_tv": 141.7934322355986,
-      "ema200_tv": 153.08200536047678,
-      "nextEarnings": 1801656000
-    },
-    {
-      "tv": "NYSE:KIM",
-      "ticker": "KIM",
-      "sector": "Finance",
-      "ema50_tv": 24.719297929353004,
-      "ema200_tv": 23.814792223334425,
-      "nextEarnings": 1802347200
-    },
-    {
-      "tv": "NASDAQ:EXEL",
-      "ticker": "EXEL",
-      "sector": "Health Technology",
-      "ema50_tv": 65.58094723519638,
-      "ema200_tv": 56.24094133272322,
-      "nextEarnings": 1802174400
-    },
-    {
-      "tv": "NASDAQ:NBIX",
-      "ticker": "NBIX",
-      "sector": "Health Technology",
-      "ema50_tv": 158.84713957705716,
-      "ema200_tv": 152.1671496969336,
-      "nextEarnings": 1802347200
-    },
-    {
-      "tv": "NYSE:OVV",
-      "ticker": "OVV",
-      "sector": "Energy Minerals",
-      "ema50_tv": 63.43741935846214,
-      "ema200_tv": 58.92223821717487,
-      "nextEarnings": 1803902400
-    },
-    {
-      "tv": "NASDAQ:DOCU",
-      "ticker": "DOCU",
-      "sector": "Technology Services",
-      "ema50_tv": 77.17375837242697,
-      "ema200_tv": 65.86547514536632,
-      "nextEarnings": 1804766400
-    },
-    {
-      "tv": "NYSE:MAS",
-      "ticker": "MAS",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 80.82139486596346,
-      "ema200_tv": 74.42169444108839,
-      "nextEarnings": 1802174400
-    },
-    {
-      "tv": "NASDAQ:AKAM",
-      "ticker": "AKAM",
-      "sector": "Technology Services",
-      "ema50_tv": 96.61972789843557,
-      "ema200_tv": 104.01368308202802,
-      "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NASDAQ:HAS",
-      "ticker": "HAS",
-      "sector": "Consumer Durables",
-      "ema50_tv": 109.84018115453632,
-      "ema200_tv": 96.74196473272445,
-      "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NYSE:CRL",
-      "ticker": "CRL",
-      "sector": "Commercial Services",
-      "ema50_tv": 328.1924601804414,
-      "ema200_tv": 263.3777428203347,
-      "nextEarnings": 1803470400
-    },
-    {
-      "tv": "NYSE:IP",
-      "ticker": "IP",
-      "sector": "Process Industries",
-      "ema50_tv": 33.45809646548999,
-      "ema200_tv": 36.481569772753716,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NYSE:ARMK",
-      "ticker": "ARMK",
-      "sector": "Consumer Services",
-      "ema50_tv": 56.477683927618585,
-      "ema200_tv": 52.440725481496045,
-      "nextEarnings": 1802174400
-    },
-    {
-      "tv": "NYSE:SWK",
-      "ticker": "SWK",
-      "sector": "Consumer Durables",
-      "ema50_tv": 104.87434179351762,
-      "ema200_tv": 92.58403643228681,
-      "nextEarnings": 1801742400
-    },
-    {
-      "tv": "NYSE:ALLE",
-      "ticker": "ALLE",
-      "sector": "Consumer Durables",
-      "ema50_tv": 179.5522943600437,
-      "ema200_tv": 161.48918157458203,
-      "nextEarnings": 1803384000
-    },
-    {
-      "tv": "NYSE:INVH",
-      "ticker": "INVH",
-      "sector": "Finance",
-      "ema50_tv": 27.302786699024136,
-      "ema200_tv": 28.014427792247027,
-      "nextEarnings": 1802779200
-    },
-    {
-      "tv": "NYSE:GKOS",
-      "ticker": "GKOS",
-      "sector": "Health Technology",
-      "ema50_tv": 224.52608995361584,
-      "ema200_tv": 170.90195263023455,
-      "nextEarnings": 1803556800
     },
     {
       "tv": "NASDAQ:FSLR",
       "ticker": "FSLR",
       "sector": "Electronic Technology",
-      "ema50_tv": 169.41674492709808,
-      "ema200_tv": 199.23359501882732,
+      "ema50_tv": 162.996607418865,
+      "ema200_tv": 195.4406297933258,
       "nextEarnings": 1803988800
     },
     {
-      "tv": "NYSE:JHX",
-      "ticker": "JHX",
-      "sector": "Non-Energy Minerals",
-      "ema50_tv": 27.442592298439607,
-      "ema200_tv": 25.801702591210745,
-      "nextEarnings": 1802692800
+      "tv": "NYSE:LEN",
+      "ticker": "LEN",
+      "sector": "Consumer Durables",
+      "ema50_tv": 80.12110545885595,
+      "ema200_tv": 88.50863573403356,
+      "nextEarnings": 1805284800
+    },
+    {
+      "tv": "NYSE:CF",
+      "ticker": "CF",
+      "sector": "Process Industries",
+      "ema50_tv": 116.92490750753295,
+      "ema200_tv": 114.94851153807035,
+      "nextEarnings": 1802865600
+    },
+    {
+      "tv": "NYSE:INVH",
+      "ticker": "INVH",
+      "sector": "Finance",
+      "ema50_tv": 27.270479768415118,
+      "ema200_tv": 27.95727795585674,
+      "nextEarnings": 1802779200
+    },
+    {
+      "tv": "NYSE:IP",
+      "ticker": "IP",
+      "sector": "Process Industries",
+      "ema50_tv": 32.597950264842595,
+      "ema200_tv": 36.041065021297236,
+      "nextEarnings": 1801569600
+    },
+    {
+      "tv": "NYSE:ARMK",
+      "ticker": "ARMK",
+      "sector": "Consumer Services",
+      "ema50_tv": 56.907314372206244,
+      "ema200_tv": 52.833234855206044,
+      "nextEarnings": 1802174400
+    },
+    {
+      "tv": "NYSE:GKOS",
+      "ticker": "GKOS",
+      "sector": "Health Technology",
+      "ema50_tv": 233.08383409880312,
+      "ema200_tv": 176.87733400582863,
+      "nextEarnings": 1803556800
+    },
+    {
+      "tv": "NASDAQ:QNT",
+      "ticker": "QNT",
+      "sector": "Electronic Technology",
+      "ema50_tv": 44.0371446516714,
+      "ema200_tv": null,
+      "nextEarnings": 1802952000
+    },
+    {
+      "tv": "NYSE:IONQ",
+      "ticker": "IONQ",
+      "sector": "Electronic Technology",
+      "ema50_tv": 31.16103383446668,
+      "ema200_tv": 38.303664895910956,
+      "nextEarnings": 1804075200
+    },
+    {
+      "tv": "NYSE:ALLE",
+      "ticker": "ALLE",
+      "sector": "Consumer Durables",
+      "ema50_tv": 180.25905785786162,
+      "ema200_tv": 162.91732914580612,
+      "nextEarnings": 1803384000
+    },
+    {
+      "tv": "NYSE:LYB",
+      "ticker": "LYB",
+      "sector": "Process Industries",
+      "ema50_tv": 56.85221663951307,
+      "ema200_tv": 60.52110618310722,
+      "nextEarnings": 1801224000
+    },
+    {
+      "tv": "NYSE:MTZ",
+      "ticker": "MTZ",
+      "sector": "Industrial Services",
+      "ema50_tv": 185.304082268745,
+      "ema200_tv": 241.31146458549784,
+      "nextEarnings": 1803556800
     },
     {
       "tv": "NASDAQ:NTSK",
       "ticker": "NTSK",
       "sector": "Technology Services",
-      "ema50_tv": 24.403605776965094,
-      "ema200_tv": 18.519298713847565,
+      "ema50_tv": 26.859124014634116,
+      "ema200_tv": 19.59431612201976,
       "nextEarnings": 1804766400
     },
     {
-      "tv": "NASDAQ:VNOM",
-      "ticker": "VNOM",
-      "sector": "Miscellaneous",
-      "ema50_tv": 42.41456806871917,
-      "ema200_tv": 43.0564785228039,
-      "nextEarnings": 1803902400
+      "tv": "NYSE:MAIR",
+      "ticker": "MAIR",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 24.52952776252554,
+      "ema200_tv": null,
+      "nextEarnings": 1804075200
     },
     {
-      "tv": "NASDAQ:NWS",
-      "ticker": "NWS",
-      "sector": "Consumer Services",
-      "ema50_tv": 30.49666082270431,
-      "ema200_tv": 30.933082487974968,
-      "nextEarnings": 1802347200
+      "tv": "NYSE:MAS",
+      "ticker": "MAS",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 80.6589175623979,
+      "ema200_tv": 74.82136497887817,
+      "nextEarnings": 1802174400
     },
     {
-      "tv": "NASDAQ:APA",
-      "ticker": "APA",
-      "sector": "Energy Minerals",
-      "ema50_tv": 45.826995683264194,
-      "ema200_tv": 39.949614997117486,
-      "nextEarnings": 1803470400
+      "tv": "NYSE:AHR",
+      "ticker": "AHR",
+      "sector": "Finance",
+      "ema50_tv": 58.15825693012052,
+      "ema200_tv": 53.2166644415742,
+      "nextEarnings": 1804161600
     },
     {
-      "tv": "NYSE:DINO",
-      "ticker": "DINO",
-      "sector": "Energy Minerals",
-      "ema50_tv": 99.67802042349732,
-      "ema200_tv": 87.15351057400358,
-      "nextEarnings": 1803470400
+      "tv": "NYSE:WPC",
+      "ticker": "WPC",
+      "sector": "Finance",
+      "ema50_tv": 65.66009192080242,
+      "ema200_tv": 68.01612383589445,
+      "nextEarnings": 1801828800
     },
     {
       "tv": "NASDAQ:SAIL",
       "ticker": "SAIL",
       "sector": "Technology Services",
-      "ema50_tv": 21.556933658941908,
-      "ema200_tv": 18.744721055861962,
+      "ema50_tv": 22.23269251935069,
+      "ema200_tv": 19.12018238003622,
       "nextEarnings": 1806494400
     },
     {
       "tv": "NASDAQ:FROG",
       "ticker": "FROG",
       "sector": "Technology Services",
-      "ema50_tv": 103.40747724926148,
-      "ema200_tv": 84.21421052158655,
+      "ema50_tv": 104.73340175682723,
+      "ema200_tv": 85.86621547801056,
       "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NASDAQ:MKSI",
+      "ticker": "MKSI",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 214.98547636961442,
+      "ema200_tv": 242.08398244838546,
+      "nextEarnings": 1801051200
+    },
+    {
+      "tv": "NYSE:OVV",
+      "ticker": "OVV",
+      "sector": "Energy Minerals",
+      "ema50_tv": 61.57540737525454,
+      "ema200_tv": 58.72226679058069,
+      "nextEarnings": 1803902400
     },
     {
       "tv": "NYSE:SOLV",
       "ticker": "SOLV",
       "sector": "Health Services",
-      "ema50_tv": 86.69241556298495,
-      "ema200_tv": 82.32421517535471,
+      "ema50_tv": 86.46110943397242,
+      "ema200_tv": 82.5531871901879,
       "nextEarnings": 1804161600
     },
     {
-      "tv": "NYSE:CRBG",
-      "ticker": "CRBG",
-      "sector": "Finance",
-      "ema50_tv": 34.58816077968211,
-      "ema200_tv": 32.23077295325455,
-      "nextEarnings": 1802952000
-    },
-    {
-      "tv": "NYSE:WPC",
-      "ticker": "WPC",
-      "sector": "Finance",
-      "ema50_tv": 65.81972576266021,
-      "ema200_tv": 68.22215768000073,
-      "nextEarnings": 1801828800
-    },
-    {
-      "tv": "NYSE:TRU",
-      "ticker": "TRU",
-      "sector": "Commercial Services",
-      "ema50_tv": 76.77385680607898,
-      "ema200_tv": 76.45484673659237,
-      "nextEarnings": 1802779200
+      "tv": "NYSE:DINO",
+      "ticker": "DINO",
+      "sector": "Energy Minerals",
+      "ema50_tv": 95.73191948800768,
+      "ema200_tv": 86.91258731849696,
+      "nextEarnings": 1803470400
     },
     {
       "tv": "NYSE:OHI",
       "ticker": "OHI",
       "sector": "Finance",
-      "ema50_tv": 46.98840430367769,
-      "ema200_tv": 46.29356931225887,
+      "ema50_tv": 47.24400065814146,
+      "ema200_tv": 46.411409543890365,
       "nextEarnings": 1801742400
     },
     {
-      "tv": "NASDAQ:SMCI",
-      "ticker": "SMCI",
-      "sector": "Electronic Technology",
-      "ema50_tv": 29.298130240432624,
-      "ema200_tv": 33.04205415615738,
-      "nextEarnings": 1801569600
-    },
-    {
-      "tv": "NYSE:MAIR",
-      "ticker": "MAIR",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 24.309171887521696,
-      "ema200_tv": null,
-      "nextEarnings": 1804075200
-    },
-    {
-      "tv": "NYSE:SGI",
-      "ticker": "SGI",
+      "tv": "NYSE:SWK",
+      "ticker": "SWK",
       "sector": "Consumer Durables",
-      "ema50_tv": 63.53788308722828,
-      "ema200_tv": 68.97377666865508,
-      "nextEarnings": 1802347200
+      "ema50_tv": 103.51077227755528,
+      "ema200_tv": 93.04917600856068,
+      "nextEarnings": 1801742400
     },
     {
-      "tv": "NYSE:AHR",
-      "ticker": "AHR",
-      "sector": "Finance",
-      "ema50_tv": 56.903314382686915,
-      "ema200_tv": 52.57927979113678,
-      "nextEarnings": 1804161600
-    },
-    {
-      "tv": "NYSE:WY",
-      "ticker": "WY",
-      "sector": "Finance",
-      "ema50_tv": 20.557301877359485,
-      "ema200_tv": 22.467410415077183,
-      "nextEarnings": 1800619200
-    },
-    {
-      "tv": "NYSE:CNH",
-      "ticker": "CNH",
-      "sector": "Producer Manufacturing",
-      "ema50_tv": 11.899732693437008,
-      "ema200_tv": 11.55182158357947,
-      "nextEarnings": 1802777400
-    },
-    {
-      "tv": "NYSE:SJM",
-      "ticker": "SJM",
-      "sector": "Consumer Non-Durables",
-      "ema50_tv": 129.15512356662822,
-      "ema200_tv": 118.66829710372735,
-      "nextEarnings": 1803988800
+      "tv": "NASDAQ:DOCU",
+      "ticker": "DOCU",
+      "sector": "Technology Services",
+      "ema50_tv": 78.12619769092834,
+      "ema200_tv": 66.90097893585532,
+      "nextEarnings": 1804766400
     },
     {
       "tv": "NYSE:DT",
       "ticker": "DT",
       "sector": "Technology Services",
-      "ema50_tv": 50.715216292665296,
-      "ema200_tv": 48.47300682169976,
+      "ema50_tv": 50.10212461702967,
+      "ema200_tv": 48.450469530239396,
       "nextEarnings": 1801656000
     },
     {
-      "tv": "NYSE:DOC",
-      "ticker": "DOC",
-      "sector": "Finance",
-      "ema50_tv": 19.997666043563427,
-      "ema200_tv": 19.620252986675975,
-      "nextEarnings": 1802088000
+      "tv": "NASDAQ:NWS",
+      "ticker": "NWS",
+      "sector": "Consumer Services",
+      "ema50_tv": 30.21509973015784,
+      "ema200_tv": 30.827174702564147,
+      "nextEarnings": 1802347200
+    },
+    {
+      "tv": "NYSE:CNH",
+      "ticker": "CNH",
+      "sector": "Producer Manufacturing",
+      "ema50_tv": 11.81570377900484,
+      "ema200_tv": 11.552733664699726,
+      "nextEarnings": 1802777400
+    },
+    {
+      "tv": "NASDAQ:TIGO",
+      "ticker": "TIGO",
+      "sector": "Communications",
+      "ema50_tv": 83.05229102231237,
+      "ema200_tv": 81.11725972754782,
+      "nextEarnings": 1801828800
     },
     {
       "tv": "NYSE:SUI",
       "ticker": "SUI",
       "sector": "Finance",
-      "ema50_tv": 117.90601041570449,
-      "ema200_tv": 120.62991723772295,
+      "ema50_tv": 118.13295383761361,
+      "ema200_tv": 120.50969835950421,
       "nextEarnings": 1803384000
     },
     {
-      "tv": "NASDAQ:TSEM",
-      "ticker": "TSEM",
-      "sector": "Electronic Technology",
-      "ema50_tv": 163.09912915633316,
-      "ema200_tv": 183.66884245012466,
-      "nextEarnings": 1802865600
-    },
-    {
-      "tv": "NYSE:ELAN",
-      "ticker": "ELAN",
-      "sector": "Health Technology",
-      "ema50_tv": 25.308843907549903,
-      "ema200_tv": 23.68829603645352,
-      "nextEarnings": 1803988800
+      "tv": "NYSE:DOC",
+      "ticker": "DOC",
+      "sector": "Finance",
+      "ema50_tv": 19.98167708327188,
+      "ema200_tv": 19.64159224325513,
+      "nextEarnings": 1802088000
     },
     {
       "tv": "NASDAQ:WSE",
       "ticker": "WSE",
       "sector": "Commercial Services",
-      "ema50_tv": 11.509310622436601,
-      "ema200_tv": 12.031749489548465,
+      "ema50_tv": 11.583186751656482,
+      "ema200_tv": 12.016928231880826,
       "nextEarnings": 1814270400
     },
     {
-      "tv": "NASDAQ:KYMR",
-      "ticker": "KYMR",
-      "sector": "Health Technology",
-      "ema50_tv": 137.78533550223895,
-      "ema200_tv": 109.0270714549267,
-      "nextEarnings": 1803556800
+      "tv": "NYSE:FN",
+      "ticker": "FN",
+      "sector": "Electronic Technology",
+      "ema50_tv": 352.9737488318914,
+      "ema200_tv": 432.2590110788009,
+      "nextEarnings": 1802088000
     },
     {
-      "tv": "NYSE:EQH",
-      "ticker": "EQH",
+      "tv": "NYSE:JBS",
+      "ticker": "JBS",
+      "sector": "Consumer Non-Durables",
+      "ema50_tv": 12.62339446081779,
+      "ema200_tv": 13.177044386037554,
+      "nextEarnings": 1806494400
+    },
+    {
+      "tv": "NYSE:JHX",
+      "ticker": "JHX",
+      "sector": "Non-Energy Minerals",
+      "ema50_tv": 26.849729902123965,
+      "ema200_tv": 25.75152499267891,
+      "nextEarnings": 1802692800
+    },
+    {
+      "tv": "NYSE:WY",
+      "ticker": "WY",
       "sector": "Finance",
-      "ema50_tv": 53.39165294324605,
-      "ema200_tv": 49.7532365810318,
-      "nextEarnings": 1802260800
+      "ema50_tv": 20.380771094144258,
+      "ema200_tv": 22.291282818406756,
+      "nextEarnings": 1800619200
     }
   ]
 }
