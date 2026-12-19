@@ -343,13 +343,18 @@
     "tv": "NYSE:CARR",
     "sector": "Producer Manufacturing",
     "strategy": "WeeklySwing",
-    "status": "open",
+    "status": "closed",
     "signalT": 1788148800,
     "entryT": 1788148800,
     "entryPx": 59.7399,
     "stop": 48.9867,
     "riskPct": 18,
-    "setupLow": 56.438
+    "setupLow": 56.438,
+    "exitT": 1797224400,
+    "exitPx": 48.9622,
+    "exitReason": "STOP",
+    "retPct": -18.04,
+    "weeksHeld": 14
   },
   {
     "id": "W:AMRZ:1788148800",
@@ -1489,13 +1494,18 @@
     "tv": "NYSE:BA",
     "sector": "Electronic Technology",
     "strategy": "WeeklySwing",
-    "status": "open",
+    "status": "closed",
     "signalT": 1792382400,
     "entryT": 1792382400,
     "entryPx": 188.4442,
     "stop": 154.5242,
     "riskPct": 18,
-    "setupLow": 182.4
+    "setupLow": 182.4,
+    "exitT": 1797224400,
+    "exitPx": 153.7331,
+    "exitReason": "STOP",
+    "retPct": -18.42,
+    "weeksHeld": 7
   },
   {
     "id": "W:LVS:1792382400",
@@ -1704,13 +1714,18 @@
     "tv": "NYSE:UBER",
     "sector": "Transportation",
     "strategy": "WeeklySwing",
-    "status": "open",
+    "status": "closed",
     "signalT": 1793595600,
     "entryT": 1793595600,
     "entryPx": 68.6243,
     "stop": 56.2719,
     "riskPct": 18,
-    "setupLow": 64.04
+    "setupLow": 64.04,
+    "exitT": 1797224400,
+    "exitPx": 56.2438,
+    "exitReason": "STOP",
+    "retPct": -18.04,
+    "weeksHeld": 5
   },
   {
     "id": "W:IBKR:1793595600",
@@ -2136,5 +2151,19 @@
     "stop": 105.7098,
     "riskPct": 18,
     "setupLow": 111
+  },
+  {
+    "id": "W:TWLO:1797224400",
+    "ticker": "TWLO",
+    "tv": "NYSE:TWLO",
+    "sector": "Technology Services",
+    "strategy": "WeeklySwing",
+    "status": "open",
+    "signalT": 1797224400,
+    "entryT": 1797224400,
+    "entryPx": 168.9945,
+    "stop": 138.5755,
+    "riskPct": 18,
+    "setupLow": 164.47
   }
 ]
