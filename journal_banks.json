@@ -749,14 +749,20 @@
     "tv": "NYSE:MMM",
     "sector": "Producer Manufacturing",
     "strategy": "BanksSwing",
-    "status": "open",
+    "status": "closed",
     "signalT": 1795410000,
     "entryT": 1795410000,
     "entryPx": 191.23,
     "stop": 177.07,
     "target": 233.71,
     "riskPct": 7.4,
-    "theme": null
+    "theme": null,
+    "exitT": 1797224400,
+    "exitPx": 176.9815,
+    "exitReason": "STOP (bajo pullback/8EMA)",
+    "retPct": -7.45,
+    "r": -1.01,
+    "weeksHeld": 2
   },
   {
     "id": "BK:COR:1796619600",
@@ -786,6 +792,21 @@
     "stop": 57.45,
     "target": 68.175,
     "riskPct": 9.1,
+    "theme": null
+  },
+  {
+    "id": "BK:AMT:1797224400",
+    "ticker": "AMT",
+    "tv": "NYSE:AMT",
+    "sector": "Finance",
+    "strategy": "BanksSwing",
+    "status": "open",
+    "signalT": 1797224400,
+    "entryT": 1797224400,
+    "entryPx": 198.26,
+    "stop": 185.21,
+    "target": 214.79,
+    "riskPct": 6.6,
     "theme": null
   }
 ]
