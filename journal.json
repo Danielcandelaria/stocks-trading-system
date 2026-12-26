@@ -476,5 +476,35 @@
     "tp": 346.1016,
     "risk": 11.7054,
     "riskPct": 3.76
+  },
+  {
+    "id": "LLY:1797949800:TP2",
+    "ticker": "LLY",
+    "tv": "NYSE:LLY",
+    "sector": "Health Technology",
+    "variant": "TP2",
+    "status": "open",
+    "signalT": 1797949800,
+    "entryT": 1798036200,
+    "entryPx": 1330.0747,
+    "sl": 1285.35,
+    "tp": 1419.5243,
+    "risk": 44.7248,
+    "riskPct": 3.36
+  },
+  {
+    "id": "LLY:1797949800:TP3",
+    "ticker": "LLY",
+    "tv": "NYSE:LLY",
+    "sector": "Health Technology",
+    "variant": "TP3",
+    "status": "open",
+    "signalT": 1797949800,
+    "entryT": 1798036200,
+    "entryPx": 1330.0747,
+    "sl": 1285.35,
+    "tp": 1464.249,
+    "risk": 44.7248,
+    "riskPct": 3.36
   }
 ]
