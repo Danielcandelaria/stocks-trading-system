@@ -2165,5 +2165,33 @@
     "stop": 138.5755,
     "riskPct": 18,
     "setupLow": 164.47
+  },
+  {
+    "id": "W:CRM:1797829200",
+    "ticker": "CRM",
+    "tv": "NYSE:CRM",
+    "sector": "Technology Services",
+    "strategy": "WeeklySwing",
+    "status": "open",
+    "signalT": 1797829200,
+    "entryT": 1797829200,
+    "entryPx": 156.7483,
+    "stop": 128.5336,
+    "riskPct": 18,
+    "setupLow": 152.72
+  },
+  {
+    "id": "W:NOW:1797829200",
+    "ticker": "NOW",
+    "tv": "NYSE:NOW",
+    "sector": "Technology Services",
+    "strategy": "WeeklySwing",
+    "status": "open",
+    "signalT": 1797829200,
+    "entryT": 1797829200,
+    "entryPx": 80.3001,
+    "stop": 65.8461,
+    "riskPct": 18,
+    "setupLow": 74.24
   }
 ]
